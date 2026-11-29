@@ -46,6 +46,9 @@ Statuses: `not started` / `draft` / `confirmed`
 - [decision] O21 Wat telt als "het werkt"? — vastleggen met Pardo.
 - [missing-data] O22 Schenking privé of via de BV; fiscalist.
 - [decision] O23 Wil de stichting de proef, los van de schenking? — bestuur zonder ontwerper.
+- [assumption] O24 Willen coaches Pam & Sam tussen de sessies? — gesprekken via Caren.
+- [decision] O25 Carens methode of de methode van elke coach?
+- [missing-data] O26 Aantal coaches in NL en wat ze betalen — stap 4.
 - [assumption] O14 Wie ziet Pardo als gebruiker en koper? — zijn beeld vastleggen, toetsen in stap 2. Zekerheid: middel.
 
 ## Connected sources
