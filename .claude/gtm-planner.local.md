@@ -13,7 +13,7 @@
 |------|--------|--------------|-----------------|
 | 1. Intake — Business Snapshot | confirmed | 2026-11-24 | analyse/61-marktplan-1-momentopname.md (+ PDF) |
 | 2. Market Map | confirmed | 2026-11-25 | analyse/62-marktplan-2-marktkaart.md (+ PDF); case 63 (bewijs en stichting) |
-| 3. Positioning Architecture | draft | | |
+| 3. Positioning Architecture | draft | | analyse/66-marktplan-3-positionering.md (+ PDF); schetsen 64, 65 |
 | 4. Demand Plan | not started | | |
 | 5. Roadmap + GTM Plan | not started | | |
 
@@ -50,6 +50,9 @@ Statuses: `not started` / `draft` / `confirmed`
 - [assumption] O24 Ziet Caren de kennismaking voor haar eigen praktijk zitten? — voorleggen.
 - [decision] O25 Carens methode of de methode van elke coach?
 - [missing-data] O26 Aantal coaches in NL en wat ze betalen — stap 4.
+- [missing-data] O27 Welke werkgevers kent Pardo als launch partner?
+- [assumption] O28 Klinkt "voordat ze vastlopen" goed of dreigend bij HR?
+- [missing-data] O29 Aantoonbare anonimiteit klaar vóór de pilot?
 - [assumption] O14 Wie ziet Pardo als gebruiker en koper? — zijn beeld vastleggen, toetsen in stap 2. Zekerheid: middel.
 
 ## Connected sources
@@ -65,5 +68,6 @@ Statuses: `not started` / `draft` / `confirmed`
 - Werk in het Nederlands, helder en zonder jargon (zie CLAUDE.md).
 - Vaste peiler van de ontwerper: vraag bij elke groep wat ze nu doen zonder Pam & Sam.
 - Onderscheid (63): de logische route versus wat binnen handbereik ligt. Stichting = aanvullend bewijs (zorgvuldigheid), kerngroep = bewijs dat het werkt.
+- Besluit ontwerper (29-11-2026): richten op organisaties; particulieren te moeilijk. Eerste verkoop via een betaalde pilot met launch partners (66, sectie 8).
 - Fase: product eerst, nog geen marktbewijs. De eerste verkoop is ook het bewijs.
 - Nooit "therapie" naar buiten; geen verzonnen reviews.
