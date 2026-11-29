@@ -194,6 +194,23 @@ Het equivalent van een voorverkoop bij organisaties. Het telt pas als het de org
 - **Let op de begroting.** Organisaties begroten vaak in het najaar voor het jaar erna. Een toezegging voor volgend jaar telt ook.
 - **Ethiek:** de pilot is voor medewerkers vrijwillig. Niemand wordt aangemeld zonder het zelf te kiezen.
 
+**Hoe het betalen eruitziet** (de bedragen volgen in stap 4, met bronnen):
+1. **Een vast bedrag per organisatie, niet per gebruiker.**
+   - Eén bedrag en één factuur; eventueel op basis van het aantal medewerkers in dienst.
+   - Per gebruiker afrekenen betekent mensen tellen en volgen. Dat botst met aantoonbare anonimiteit.
+2. **Een prijs voor launch partners.**
+   - Lager dan de latere prijs, in ruil voor meedenken en, als het goed gaat, een vermelding als referentie, met toestemming.
+   - Vooraf betaald, of de helft vooraf. Die toezegging maakt de pilot tot bewijs.
+3. **Vooraf vastgelegd wat er daarna gebeurt.**
+   - Gelukt: dan gaat het over in een jaarafspraak, tegen een prijs die nu al vaststaat.
+   - Niet gelukt: dan stopt het zonder verplichting. Eventueel kan een deel terug, zodat "ja" zeggen makkelijker wordt.
+   - Wanneer het gelukt is, staat vooraf vast (O21).
+4. **Wat eronder moet kloppen.**
+   - Het bedrag dekt de AI-kosten (O12).
+   - Een korte pilotovereenkomst, en een verwerkersovereenkomst voor de AVG, die een werkgever bijna altijd vraagt.
+
+**Voorwaarde vooraf (de ontwerper neemt deze zeer serieus):** aantoonbaar dat de werkgever niets ziet, gebouwd en uit te leggen vóórdat de pilot begint.
+
 ## 9. Toets op samenhang
 - **Klopt de categorie met de kaart?** Ja: de stap vóór de hulp is het open vlak uit 62, getoetst als gap-hypothese.
 - **Klopt de belofte met bewijs van klanten?** Nee, dat bewijs is er nog niet. Daarom is de pilot de eerste stap, en staat "voordat ze vastlopen" onder voorbehoud.
