@@ -113,6 +113,9 @@ Een proef met mensen die precies de klus hebben waarvoor Pam & Sam gemaakt is. B
 
 Zo vult het bewijs elkaar aan. De stichting hoeft dan niet de vraag te beantwoorden die bij de kern hoort.
 
+## Bijgewerkt (29 november 2026)
+De route via praktijken en coaches is onzeker geworden. Caren gelooft niet in Pam & Sam als huiswerk tussen de sessies: het neemt te veel weg van de geloofwaardigheid van de coach. Ze gelooft wel in AI. De kennismaking vóór het traject is nog niet aan haar voorgelegd. Zie 65.
+
 ## Kritische lezing
 - **Misschien is de kerngroep minder dichtbij dan gedacht.** Als Pardo en Caren geen 20 mensen met die klus kunnen vinden, is dat zelf een belangrijke uitkomst over de bereikbaarheid.
 - **De stichting kan meer opleveren dan hier gesteld.** Mensen die 's nachts alleen zitten met wat ze dragen, kunnen veel aan Pam & Sam hebben. Dat blijkt alleen uit een zorgvuldige proef.
