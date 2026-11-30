@@ -19,7 +19,7 @@ Bouwt op de momentopname (61), de marktkaart (62), de case over bewijs (63) en d
   4. een methode van een echte begeleider.
   - Pijler 3 en 4 zijn nog niet bewezen.
 - **Vertalingen:** de praktijk (kennismaking) en de mediator (voorbereiding) krijgen dezelfde belofte, in hun eigen woorden.
-- **De eerste verkoop:** een betaalde pilot met een paar launch partners.
+- **De eerste verkoop:** een betaalde hoofdpilot bij werkgevers, met een paar launch partners. Daarnaast een kleine pilot bij Carens eigen praktijk, als zij wil.
 - **Wat we niet zeggen:** minder verzuim, therapie, 24/7, coach.
 
 ## 1. De categorie
@@ -184,7 +184,15 @@ Het equivalent van een voorverkoop bij organisaties. Het telt pas als het de org
 | Betaalde pilot | Drie maanden tegen betaling, met vooraf afgesproken wanneer het geslaagd is, en de prijs daarna | het sterkst |
 
 **Voor Pam & Sam:**
-- **Drie tot vijf launch partners,** uit het netwerk van Pardo: werkgevers in het midden- en kleinbedrijf, en als Caren wil, haar eigen praktijk.
+**Twee pilots, niet gelijk (besluit 30 november 2026):**
+1. **De hoofdpilot: werkgevers.** Daar draait de positionering om, en daar zit het geld. Deze pilot bewijst dat het de werknemer helpt en dat een werkgever ervoor betaalt.
+2. **De kleine pilot: Carens eigen praktijk,** met de kennismaking (vijf vragen, dan een afspraak). Alleen als zij die ziet zitten (O24). Klein gehouden, zodat hij de hoofdpilot niet vertraagt.
+- **Voor de pitch:** de werkgevers zijn de route, en Caren is de snelle test ernaast.
+- **Het kost meer dan data.** Naast de AI-kosten moet er voor elke pilot iets gebouwd worden: de anonimiteit voor werkgevers, de kennismaking voor de praktijk. Daarnaast kost het tijd om deelnemers te vinden en te begeleiden.
+- **De stichting** valt buiten deze pilots. Ze is onzeker: Brian is erg voorzichtig. De afspraken uit 53 en 63 blijven gelden als het later toch doorgaat.
+
+**De hoofdpilot:**
+- **Drie tot vijf launch partners,** uit het netwerk van Pardo: werkgevers in het midden- en kleinbedrijf.
 - **Een betaalde pilot van drie maanden,** met 20 tot 50 gebruikers per organisatie.
 - **Vooraf vastgelegd:**
   - wat "het werkt" betekent (O21);
