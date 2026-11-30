@@ -13,7 +13,7 @@
 |------|--------|--------------|-----------------|
 | 1. Intake — Business Snapshot | confirmed | 2026-11-24 | analyse/61-marktplan-1-momentopname.md (+ PDF) |
 | 2. Market Map | confirmed | 2026-11-25 | analyse/62-marktplan-2-marktkaart.md (+ PDF); case 63 (bewijs en stichting) |
-| 3. Positioning Architecture | draft | | analyse/66-marktplan-3-positionering.md (+ PDF); schetsen 64, 65 |
+| 3. Positioning Architecture | confirmed | 2026-11-30 | analyse/66-marktplan-3-positionering.md (+ PDF); schetsen 64, 65 |
 | 4. Demand Plan | not started | | |
 | 5. Roadmap + GTM Plan | not started | | |
 
