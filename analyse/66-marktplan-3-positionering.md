@@ -11,7 +11,8 @@ Bouwt op de momentopname (61), de marktkaart (62), de case over bewijs (63) en d
 ## Samenvatting
 - **Categorie:** preventie voor medewerkers, en daarbinnen een eigen plek: **de stap vóór de hulp.** Werkgevers kennen preventie al als budget en als woord, onder duurzame inzetbaarheid. De bedrijfsarts, de vertrouwenspersoon en OpenUp helpen pas als iemand om hulp vraagt. Pam & Sam is er eerder.
 - **Eerste koper:** een werkgever in het midden- en kleinbedrijf zonder eigen platform. Dit is een aanname, die de pilot moet toetsen.
-- **Belofte:** *Je mensen komen zelf op het antwoord, voordat ze vastlopen.*
+- **Belofte:** *Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf.* Met eronder: *De stap vóór de hulp.*
+- **Urgentie:** komt niet uit de belofte, maar uit een spanning ervoor, per moment een andere (sectie 5).
 - **Pijlers:**
   1. het gesprek rondt af;
   2. zelf op het antwoord, geen advies;
@@ -48,17 +49,24 @@ Bouwt op de momentopname (61), de marktkaart (62), de case over bewijs (63) en d
 - **Waarom het midden- en kleinbedrijf eerst (aanname):** grote werkgevers hebben vaak al een platform, met AI erbij. Kleinere werkgevers vaak niet, en ze beslissen sneller.
 
 ## 2. De belofte
-**Vast:** *Je mensen komen zelf op het antwoord, voordat ze vastlopen.*
+**Vast (keuze ontwerper, 30 november 2026):** *Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf.*
 
-**Reserve:** *Een plek waar je mensen zelf uit hun hoofd komen, zonder dat iemand meekijkt.*
+**De regel eronder:** *De stap vóór de hulp.*
+
+**Waarom deze vorm:**
+- **Vervallen:** "Je mensen komen zelf op het antwoord, voordat ze vastlopen." De ontwerper vond "vastlopen" krampachtig. Het werkt via angst, en dat botst met een merk dat niemand opjaagt.
+- **De ontwerper koos de rust van "ruimte".** "Zelf nadenken" was te breed; "zelf op het antwoord komen" is de vaste essentie van Pam & Sam (08).
+- **De taakverdeling:** de ruimte geeft de werkgever, het antwoord vindt de medewerker zelf.
 
 **Toets:**
-- **Een uitkomst, geen activiteit?** Ja: zelf op het antwoord komen, en niet vastlopen.
+- **Een uitkomst, geen activiteit?** Grotendeels. Zelf op het antwoord komen is een uitkomst; "ruimte" is wat de werkgever biedt. Een bewuste ruil voor rust.
 - **Anders dan de kaart (62)?**
   - Ja. OpenUp helpt na de vraag om hulp.
   - ChatGPT geeft antwoorden en stopt nooit.
   - Coaches en AI-coaches sturen.
-- **Geloofwaardig?** Het eerste deel wel: zo werkt het product. "Voordat ze vastlopen" is nog een verwachting. Dat bewijst de pilot, of niet.
+- **Geloofwaardig?** Ja: zo werkt het product. Of medewerkers het gebruiken, bewijst de pilot.
+
+**Het spanningsveld:** de belofte is rustig, en daardoor minder dringend. De urgentie komt van de spanning ervoor (sectie 5). Zoals een stille kamer in een druk gebouw: hoe harder het gebouw, hoe meer je de kamer wilt.
 
 ## 3. De pijlers
 
@@ -96,7 +104,7 @@ Bouwt op de momentopname (61), de marktkaart (62), de case over bewijs (63) en d
 
 **Eerste koper: HR of de directeur, midden- en kleinbedrijf**
 - **Wat hen wakker houdt:** iemand valt uit, en niemand zag het aankomen. Medewerkers zeggen pas iets als het te laat is.
-- **De belofte in hun woorden:** *Je mensen komen zelf op het antwoord, voordat ze vastlopen.*
+- **De belofte in hun woorden:** *Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf.*
 - **Zwaarste pijlers:** 3, 2, 1.
 - **Hun woorden:** preventie, duurzame inzetbaarheid, eerder in gesprek, drempel, vertrouwelijk.
 
@@ -116,24 +124,52 @@ Bouwt op de momentopname (61), de marktkaart (62), de case over bewijs (63) en d
 Alle drie dragen dezelfde belofte: zelf op het antwoord komen, in een gesprek dat afrondt. Het zijn vertalingen, geen andere markten.
 
 ## 5. Boodschappen per fase (voor de werkgever)
+**Principe:** de spanning draagt de urgentie, de belofte draagt de rust. Per moment één spanning, nooit drie in één tekst. Daarna steeds dezelfde rust:
+> *Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf.*
+> De stap vóór de hulp.
 
-**Kennismaken: de categorie laten zien**
-- Hoofdboodschap: *Er is hulp voor wie hulp vraagt. Maar wat doe je voor wie dat nog niet doet?*
-- Varianten:
-  - *De meeste uitval begint met iets wat niemand hardop zei.*
-  - *Je medewerkers praten al met ChatGPT over wat hen bezighoudt. Weet jij hoe dat gesprek gaat?*
+| Moment | Spanning | Waarom hier |
+|---|---|---|
+| **Kennismaken** (eerste indruk, een post, de kop van de pagina voor organisaties) | *Wat je mensen niet hardop zeggen, nemen ze mee naar huis.* | Herkenning raakt eerst het gevoel en opent de deur. Gericht aan HR, over hun mensen |
+| **Overwegen** (de pagina zelf, een mail na het eerste contact) | *Je mensen praten al met ChatGPT over wat hen dwarszit. Een gesprek zonder einde.* | Het feit maakt het concreet: het gebeurt al. Het wijst naar wat ontbreekt (afronden), niet naar meekijken |
+| **Het verkoopgesprek** (de opening) | *Er is hulp voor wie hulp vraagt. Wat doe je voor wie dat nog niet doet?* | Dit is de peiler: HR ontdekt het gat zelf |
 
-**Overwegen: naar het gesprek toe**
-- Hoofdboodschap: *Een gesprek dat je medewerker zelf laat nadenken, en afrondt als hij klaar is.*
-- Varianten:
-  - *Geen advies van een AI. Vragen, tot je zelf weet wat je wilt.*
-  - *Probeer het zelf, in vijf minuten.*
+**Bij het feit:** 20% van de werkende Nederlanders praat met AI over gedachten en gevoelens. Dat komt uit eigen onderzoek van OpenUp (62, bron 1); noem de bron erbij.
 
-**Beslissen: bezwaren wegnemen**
-- Hoofdboodschap: *Jij ziet geen gesprekken en geen namen. Alleen hoeveel mensen het gebruiken.*
-- Varianten:
-  - *Naast je bedrijfsarts en vertrouwenspersoon, niet in plaats ervan.*
-  - *Een vaste prijs, zonder offertetraject. Begin met een pilot van drie maanden.*
+**Om bezwaren weg te nemen (beslissen):**
+- *Jij ziet geen gesprekken en geen namen. Alleen hoeveel mensen het gebruiken.*
+- *Naast je bedrijfsarts en vertrouwenspersoon, niet in plaats ervan.*
+- *Een vaste prijs, zonder offertetraject. Begin met een pilot van drie maanden.*
+
+**Wat niet mag:** nooit aftellen of nepschaarste. Een echte reden om nu te beginnen mag wel: de begroting voor volgend jaar, of een beperkt aantal plekken als launch partner als dat echt zo is.
+
+## 5b. De pitch aan HR in vijf stappen
+**Uitgangspunt:** urgentie werkt het best als HR haar zelf ontdekt. Je vertelt niet dat er een probleem is; je laat het gat zien.
+1. **De vraag (de peiler):** *Wat doen jullie nu voor iemand die ergens mee zit?* HR noemt wat er is: een bedrijfsarts, een vertrouwenspersoon, een hulplijn.
+2. **Het gat:** *En wat doen jullie voor wie dat nog niet doet?* Alles wat ze noemden, begint pas als iemand om hulp vraagt.
+3. **Het feit:** *Ondertussen praten je mensen al met ChatGPT over wat hen dwarszit. Een gesprek zonder einde.*
+4. **De rust:** *Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf.* Laat daarna één gesprek zien dat afrondt.
+5. **Een kleine eerste stap:** een pilot van drie maanden, met een vaste prijs en zonder offertetraject.
+
+**Waarom dit helpt tegen "geen budget":**
+- Het verkoopt geen vervanging, maar iets wat ontbrak. Dan concurreer je niet met wat ze al betalen.
+- Een kleine pilot met een vaste prijs past misschien in een bestaand budget, zonder nieuwe begrotingsronde (aanname, uitzoeken in stap 4).
+- De vraag stel je zonder het woord AI. AI komt pas bij het laten zien: eerlijk, maar niet als etiket.
+
+## 5c. Echte input: de pitch bij Philips
+Pardo pitchte Pam & Sam bij HR van Philips als "een AI-agent die je helpt met je problemen". Het antwoord: geen budget. De ontwerper leest dat als: de urgentie was niet groot genoeg.
+
+**Wat "geen budget" ook kan betekenen:** al geregeld (een groot bedrijf heeft vrijwel zeker al een hulplijn of platform; niet nagegaan), het verkeerde moment in de begroting, de verkeerde persoon, of een beleefd nee uit twijfel over AI of privacy.
+
+**Waarom die pitch niet werkte:**
+- "AI-agent" zet het in het volle vakje, naast ChatGPT en de AI-coaches.
+- "Helpt met je problemen" klinkt als hulp of advies; dan is het overbodig naast wat er al is.
+- Niets van wat alleen Pam & Sam heeft, kwam erin voor, en er zat geen peiler-vraag in.
+- Het verhaal begon bij het product, niet bij hun situatie.
+
+**Wat het bevestigt:** grote werkgevers zijn niet de eerste koper (sectie 1), en de positionering moet de pitch dragen.
+
+**Om meer te leren, vragen aan Pardo:** met wie hij sprak, wat Philips nu al heeft, en wat er letterlijk gezegd werd.
 
 ## 6. Wat we niet zeggen
 
@@ -159,11 +195,9 @@ Alle drie dragen dezelfde belofte: zelf op het antwoord komen, in een gesprek da
 | De methode van Caren | Haar toestemming en rol (O9) |
 
 ## 7. Wat dit morgen verandert
-- **Op de site:** een eigen pagina voor organisaties, met de kop *Er is hulp voor wie hulp vraagt. Maar wat doe je voor wie dat nog niet doet?* De site voor particulieren blijft zoals hij is.
+- **Op de site:** een eigen pagina voor organisaties, met de kop *Wat je mensen niet hardop zeggen, nemen ze mee naar huis.*, en daaronder de belofte De site voor particulieren blijft zoals hij is.
 - **De eerste twee minuten van een verkoopgesprek:**
-  - Begin met de peiler: wat doen jullie nu als iemand vastloopt, en wat doen jullie vóórdat dat gebeurt?
-  - Laat daarna één gesprek zien dat afrondt.
-  - Bied dan de pilot aan.
+  - Volg de pitch in vijf stappen (5b).
 - **Onderwerpen die passen:**
   - wat er gebeurt voordat iemand uitvalt;
   - waarom een gesprek moet kunnen eindigen;
@@ -221,12 +255,12 @@ Het equivalent van een voorverkoop bij organisaties. Het telt pas als het de org
 
 ## 9. Toets op samenhang
 - **Klopt de categorie met de kaart?** Ja: de stap vóór de hulp is het open vlak uit 62, getoetst als gap-hypothese.
-- **Klopt de belofte met bewijs van klanten?** Nee, dat bewijs is er nog niet. Daarom is de pilot de eerste stap, en staat "voordat ze vastlopen" onder voorbehoud.
+- **Klopt de belofte met bewijs van klanten?** Nee, dat bewijs is er nog niet. Daarom is de pilot de eerste stap.
 - **Doorstaat elke pijler de drie toetsen?** Pijler 1 en 2 helemaal. Pijler 3 en 4 zijn relevant en anders, maar nog niet bewezen. Ze staan gemarkeerd, met wat ervoor nodig is.
 
 ## Kritische lezing
 - **De stap vóór de hulp verkoopt iets wat je niet ziet:** de uitval die niet gebeurt. Dat is lastig te bewijzen, en lastig om voor te betalen. De pilot moet dus iets meten wat een werkgever wel ziet, zoals gebruik en een vrijwillige vraag na afloop. Zonder claims over verzuim.
-- **"Voordat ze vastlopen" kan dreigend klinken** in een verkoopgesprek, alsof je de angst van de werkgever bespeelt. Toets het met de eerste kopers.
+- **De belofte is rustig, en daardoor minder dringend.** De urgentie moet uit de spanning komen. Of dat werkt bij HR, blijkt pas in de eerste gesprekken. Philips laat zien wat er gebeurt als er geen spanning is.
 - **Pijler 3 is nog niet gebouwd,** terwijl de verkoop ervan afhangt. Zonder aantoonbare anonimiteit valt het verhaal om. Dit is technisch werk dat vóór de pilot klaar moet zijn.
 - **Het midden- en kleinbedrijf eerst is een aanname.** Het kan ook blijken dat juist grotere organisaties met een HR-afdeling sneller kopen. De launch partners laten het zien.
 
@@ -235,6 +269,7 @@ Het equivalent van een voorverkoop bij organisaties. Het telt pas als het de org
 |---|---|---|---|
 | O4 | besluit | Welke groep eerst? Voorstel: werkgevers in het midden- en kleinbedrijf | Bevestigen door de ontwerper |
 | O27 | ontbreekt | Welke werkgevers kent Pardo die launch partner willen zijn? | Vragen aan Pardo |
-| O28 | aanname | Klinkt "voordat ze vastlopen" goed bij HR, of dreigend? | Toetsen in de eerste gesprekken |
+| O28 | aanname | Werken de spanning en de rust samen bij HR, en welke spanning landt het best? | Bijhouden in de eerste gesprekken |
+| O30 | ontbreekt | Wat zei Philips letterlijk, tegen wie sprak Pardo, en wat heeft Philips al? | Vragen aan Pardo |
 | O29 | ontbreekt | Kan aantoonbare anonimiteit (39, punt 10) klaar zijn vóór de pilot? | Uitzoeken met Pardo |
 | O21 | besluit | Wat telt als "het werkt" in de pilot? | Vastleggen met Pardo vóór de pilot |

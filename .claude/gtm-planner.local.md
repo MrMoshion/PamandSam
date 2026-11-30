@@ -51,7 +51,8 @@ Statuses: `not started` / `draft` / `confirmed`
 - [decision] O25 Carens methode of de methode van elke coach?
 - [missing-data] O26 Aantal coaches in NL en wat ze betalen — stap 4.
 - [missing-data] O27 Welke werkgevers kent Pardo als launch partner?
-- [assumption] O28 Klinkt "voordat ze vastlopen" goed of dreigend bij HR?
+- [assumption] O28 Werken spanning en rust samen bij HR; welke spanning landt? — bijhouden in gesprekken.
+- [missing-data] O30 Philips: letterlijke reactie, gesprekspartner, wat ze al hebben — vragen aan Pardo.
 - [missing-data] O29 Aantoonbare anonimiteit klaar vóór de pilot?
 - [assumption] O14 Wie ziet Pardo als gebruiker en koper? — zijn beeld vastleggen, toetsen in stap 2. Zekerheid: middel.
 
