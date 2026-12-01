@@ -8,13 +8,13 @@
 
 ## Samenvatting
 - **De vraag van deze stap:** hoe komen werkgevers bij Pam & Sam terecht, steeds opnieuw en niet bij toeval?
-- **Vier motoren.** Een motor is een vaste manier waarop vraag ontstaat, die je kunt herhalen:
+- **Vier routes naar klanten.** Een route is een vaste weg waarlangs een werkgever bij ons komt, die je steeds opnieuw kunt gebruiken:
   1. **Netwerk en launch partners:** Pardo benadert werkgevers die hij kent, persoonlijk en in kleine bijeenkomsten.
   2. **Bewijs en doorverwijzing:** tevreden launch partners brengen andere ondernemers mee.
-  3. **De stem:** Pardo, en als ze wil Caren, vertellen het verhaal van de stap vóór de hulp.
+  3. **De stem:** het verhaal van de stap vóór de hulp wordt verteld. Wie het vertelt, is nog open.
   4. **Partners:** adviseurs en ondernemersnetwerken die kleinere werkgevers al als klant hebben.
-- **De eerste 90 dagen** draaien om motor 1, ondersteund door een pagina voor organisaties waarop HR zelf een gesprek kan proberen. Motor 3 begint rustig mee.
-- **Motor 2 en 4 starten pas met bewijs uit de pilot.**
+- **De eerste 90 dagen** draaien om route 1, ondersteund door een pagina voor organisaties waarop HR zelf een gesprek kan proberen. Route 3 begint rustig mee.
+- **Route 2 en 4 starten pas met bewijs uit de pilot.**
 - **Geen advertenties en geen zoekmachine-aanpak.** Pas als een boodschap bewezen werkt.
 - **Wat eerst af moet,** vóór de eerste pilot:
   - de aantoonbare anonimiteit;
@@ -34,41 +34,41 @@
 - **Kosten per gebruiker:** onbekend (O12, van Pardo).
 
 ## 2. Drie ontwerpregels
-1. **Persoonlijk vóór schaal.** De eerste klanten komen uit mensen die Pardo kent. Een motor die vreemden op afstand moet overtuigen, past niet bij een product zonder bewijs.
-2. **Bewijs voedt de volgende motor.** Elke motor die later start, draait op wat de vorige opleverde: een referentie, een uitkomst, een citaat met toestemming.
+1. **Persoonlijk vóór schaal.** De eerste klanten komen uit mensen die Pardo kent. Een route die vreemden op afstand moet overtuigen, past niet bij een product zonder bewijs.
+2. **Bewijs voedt de volgende route.** Elke route die later start, draait op wat de vorige opleverde: een referentie, een uitkomst, een citaat met toestemming.
 3. **Het merk jaagt niemand na.** Geen nagestuurde reeksen, geen nepschaarste, geen druk. Dat geldt ook voor de verkoop aan werkgevers (24, 66).
 
-## 3. Welke motoren wel en niet
-| Motor | Past bij de positionering | Kan Pardo het draaien | Snel iets zichtbaar | Oordeel |
+## 3. Welke routes wel en niet
+| Route | Past bij de positionering | Is het te draaien | Snel iets zichtbaar | Oordeel |
 |---|---|---|---|---|
 | Netwerk en persoonlijk benaderen | ja: de pitch begint bij hun situatie, en dat werkt in een gesprek | ja | ja, binnen weken | **gekozen (1)** |
-| Kleine bijeenkomsten (een tafel, een ontbijt) | ja: de peiler-vraag werkt goed in een kleine groep | ja | ja | **onderdeel van motor 1** |
+| Kleine bijeenkomsten (een tafel, een ontbijt) | ja: de peiler-vraag werkt goed in een kleine groep | ja | ja | **onderdeel van route 1** |
 | Doorverwijzing door klanten | ja | ja | nee, pas na de pilot | **gekozen (2), later** |
-| Een herkenbare stem (Pardo, Caren) | ja: de stap vóór de hulp is een nieuw verhaal dat iemand moet vertellen | ja, met discipline | nee, traag | **gekozen (3), rustig** |
+| Een herkenbare stem | ja: de stap vóór de hulp is een nieuw verhaal dat iemand moet vertellen | ja, met discipline | nee, traag | **gekozen (3), rustig** |
 | Partners (adviseurs, netwerken) | ja | ja | nee, partners willen eerst bewijs | **gekozen (4), later** |
 | Gevonden worden in Google | nee: HR zoekt niet op een plek die nog geen naam heeft | ja | nee | valt af |
 | Advertenties | nee, nog niet: er is geen bewezen boodschap | onbekend (budget) | ja | valt af, tot er bewijs is |
 | Beurzen en sponsoring | matig | onbekend (budget) | ja | valt af, voor nu |
 | Een eigen gemeenschap | ja | nee: te zwaar voor één persoon | nee | valt af |
 
-**Geen motor, wel een hulpmiddel:** HR laat zelf een gesprek voeren met Pam of Sam, in vijf minuten. Dit hoort bij motor 1, als bewijs in het gesprek.
+**Geen route, wel een hulpmiddel:** HR laat zelf een gesprek voeren met Pam of Sam, in vijf minuten. Dit hoort bij route 1, als bewijs in het gesprek.
 
-## 4. Hoe de motoren samenwerken
-- **Motor 1 (netwerk)** levert de launch partners en de eerste pilots.
+## 4. Hoe de routes samenwerken
+- **Route 1 (netwerk)** levert de launch partners en de eerste pilots.
 - **De pilots** leveren bewijs: gebruik, de eigen woorden van medewerkers, en de vraag of de werkgever doorgaat.
-- **Dat bewijs** voedt motor 2 (doorverwijzing) en motor 4 (partners).
-- **Motor 3 (de stem)** draait ernaast en maakt het verhaal bekend, zodat een gesprek uit motor 1, 2 of 4 niet bij nul begint.
+- **Dat bewijs** voedt route 2 (doorverwijzing) en route 4 (partners).
+- **Route 3 (de stem)** draait ernaast en maakt het verhaal bekend, zodat een gesprek uit route 1, 2 of 4 niet bij nul begint.
 
-| Fase in de trechter | Motor |
+| Fase in de trechter | Route |
 |---|---|
 | Kennismaken (ze horen ervan) | 3 de stem, later 4 partners |
 | Overwegen (ze kijken serieus) | 1 kleine bijeenkomsten, het proefgesprek |
 | Beslissen (ze tekenen) | 1 het persoonlijke gesprek en het pilotaanbod |
 | Toetsen of het past | de peiler-vraag in het eerste gesprek |
 
-## 5. De motoren in detail
+## 5. De routes in detail
 
-**Motor 1: netwerk en launch partners**
+**Route 1: netwerk en launch partners**
 - **Wat:** Pardo benadert werkgevers die hij kent, één voor één, en nodigt een paar uit aan een kleine tafel. Het doel is drie tot vijf launch partners voor de betaalde pilot.
 - **Hoe het werkt:**
   1. een lijst van werkgevers in Pardo's netwerk, met de persoon die over budget gaat;
@@ -93,7 +93,7 @@
   - Hoeveel gesprekken tot een pilot leiden: onbekend; dat meten we zelf.
 - **Eerste resultaat:** binnen de eerste 90 dagen.
 
-**Motor 2: bewijs en doorverwijzing**
+**Route 2: bewijs en doorverwijzing**
 - **Wat:** launch partners die tevreden zijn, introduceren andere ondernemers. Dat gebeurt niet bij toeval: aan het eind van een geslaagde pilot vraag je het expliciet.
 - **Hoe het werkt:**
   1. vooraf in de pilotafspraak: toestemming om als referentie genoemd te worden als het slaagt;
@@ -107,8 +107,8 @@
   - geen verzonnen of opgepoetste uitspraken.
 - **Eerste resultaat:** na de eerste pilots, dus niet in de eerste 90 dagen.
 
-**Motor 3: de stem**
-- **Wat:** Pardo, en als ze wil Caren, vertellen op één plek het verhaal van de stap vóór de hulp. De logische plek is LinkedIn, waar HR en ondernemers zitten.
+**Route 3: de stem**
+- **Wat:** het verhaal van de stap vóór de hulp wordt verteld, op één plek. De logische plek is LinkedIn, waar HR en ondernemers zitten. Wie het vertelt, is nog open (besluit ontwerper, 1 december 2026).
 - **Hoe het werkt:**
   - Een vast ritme van korte stukken over de drie spanningen (66, 5):
     - wat mensen niet hardop zeggen;
@@ -116,13 +116,13 @@
     - wat je doet voor wie nog geen hulp vraagt.
   - Daarnaast wat de pilot leert, met toestemming.
 - **Nodig:**
-  - **Discipline.** Hoe vaak Pardo kan schrijven, is onbekend; dat bepaalt hij zelf.
-  - **Zijn eigen verhaal.** Mag zijn eigen weg (de zelfhulpboeken) in het merk? Dat is nog open (08).
+  - **Discipline.** Hoe vaak het verhaal verteld kan worden, is onbekend; dat bepaalt wie het vertelt.
+  - **Het eigen verhaal van Pardo.** Of zijn weg (de zelfhulpboeken) erin mag, is nog open (08).
 - **Wat we tellen:** reacties van de juiste mensen (HR, ondernemers), en gesprekken die eruit volgen. Geen bereikcijfers als doel.
 - **Grens:** geen claims over verzuim, geen "AI-agent" als etiket, nooit "therapie" (66, 6).
-- **Eerste resultaat:** traag. Het helpt motor 1 vooral doordat mensen het verhaal al kennen.
+- **Eerste resultaat:** traag. Het helpt route 1 vooral doordat mensen het verhaal al kennen.
 
-**Motor 4: partners**
+**Route 4: partners**
 - **Wat:** adviseurs voor verzuim en inzetbaarheid, HR- en salarisdienstverleners voor het midden- en kleinbedrijf, en ondernemersnetwerken die Pam & Sam aanbieden aan hun klanten of leden.
 - **Hoe het werkt:**
   1. met het bewijs uit de pilot naar één of twee partners die Pardo kent;
@@ -135,12 +135,12 @@
 - **Eerste resultaat:** pas na bewijs. Verzekeraars en arbodiensten komen nog later (66).
 
 ## 6. De kanalen
-| Kanaal | Motor | Functie | Gewicht | Fase | Betaald of niet |
+| Kanaal | Route | Functie | Gewicht | Fase | Betaald of niet |
 |---|---|---|---|---|---|
 | Persoonlijk contact (telefoon, mail, afspraak) | 1 | van contact naar gesprek | hoog | eerste 90 dagen | niet betaald: het netwerk is er al |
 | Kleine bijeenkomsten | 1 | overwegen en toetsen | middel | eerste 90 dagen | kosten onbekend (locatie) |
 | Pagina voor organisaties, met proefgesprek | 1, 2, 3, 4 | overwegen | hoog | eerste 90 dagen (moet gebouwd worden) | niet betaald |
-| LinkedIn, via Pardo (en Caren) | 3 | kennismaken | middel | rustig vanaf de eerste 90 dagen | niet betaald; adverteren pas met een bewezen boodschap |
+| LinkedIn | 3 | kennismaken | middel | rustig vanaf de eerste 90 dagen | niet betaald; adverteren pas met een bewezen boodschap |
 | Referenties van launch partners | 2 | overwegen | hoog | het kwartaal daarna | niet betaald |
 | Partners | 4 | kennismaken en van contact naar gesprek | middel | daarna, met bewijs | afspraak per partner, onbekend |
 
@@ -160,21 +160,22 @@
 5. de pagina voor organisaties, met het proefgesprek.
 
 **De eerste 90 dagen:**
-- motor 1: de lijst, de gesprekken, de kleine bijeenkomsten, en drie tot vijf launch partners;
+- route 1: de lijst, de gesprekken, de kleine bijeenkomsten, en drie tot vijf launch partners;
 - de kleine pilot bij een praktijk (Carens praktijk of een andere uit de kennissenkring);
-- motor 3: rustig beginnen.
+- route 3: rustig beginnen.
 
 **Het kwartaal daarna, als er minstens één geslaagde pilot is:**
-- motor 2: referenties en introducties.
+- route 2: referenties en introducties.
 
 **Daarna, als er bewijs is van meerdere werkgevers:**
-- motor 4: één of twee partners;
+- route 4: één of twee partners;
 - pas dan overwegen of adverteren de bewezen boodschap kan versterken.
 
 ## 8. Wat ervoor nodig is
 | Wat | Wie | Stand |
 |---|---|---|
-| Tijd voor gesprekken, bijeenkomsten en schrijven | Pardo | genoeg tijd; hoeveel per week: onbekend |
+| Tijd voor gesprekken en bijeenkomsten | Pardo | genoeg tijd; hoeveel per week: onbekend |
+| Het verhaal vertellen (de stem) | nog open | onbekend (O31) |
 | De lijst met werkgevers | Pardo | onbekend (O27) |
 | Pitch, pagina voor organisaties, boodschappen | Studio.Edu | pitch en boodschappen staan (66); de pagina moet ontworpen worden |
 | Anonimiteit en proefgesprek | Pardo (bouw) | nog te bouwen |
@@ -202,14 +203,14 @@ Niets hiervan is geschat. Per getal staat waar het vandaan moet komen.
 Deze punten horen bij stap 5, het plan.
 
 ## 11. Toets op samenhang
-- **Passen de motoren bij de positionering?** Ja. Alle vier vertellen het verhaal van de stap vóór de hulp, en geen enkele jaagt iemand na.
-- **Kan Pardo het draaien?** Motor 1 en 3 wel. Motor 2 en 4 pas met bewijs, en dat staat zo in de volgorde.
+- **Passen de routes bij de positionering?** Ja. Alle vier vertellen het verhaal van de stap vóór de hulp, en geen enkele jaagt iemand na.
+- **Is het te draaien?** Route 1 wel, door Pardo. Route 3 hangt af van wie het verhaal vertelt (O31). Route 2 en 4 pas met bewijs, en dat staat zo in de volgorde.
 - **Is de trechter gedekt?** Ja: kennismaken (3), overwegen (1, de pagina), beslissen (1), toetsen (de peiler-vraag).
 - **Is elk getal onderbouwd of gemarkeerd?** Ja. Er staat geen enkel geschat getal in; alles wat ontbreekt, staat in sectie 9.
 
 ## Kritische lezing
-- **Alles hangt aan Pardo's netwerk.** Als hij minder werkgevers kent dan nodig, of ze de verkeerde grootte hebben, staat motor 1 stil. Dan schuift motor 4 (partners) naar voren, maar die wil bewijs. Dit is het grootste risico van dit plan.
-- **Motor 3 vraagt discipline,** en het is de motor die het makkelijkst wordt overgeslagen. Liever klein en vol te houden dan groot en na drie weken gestopt.
+- **Alles hangt aan Pardo's netwerk.** Als hij minder werkgevers kent dan nodig, of ze de verkeerde grootte hebben, staat route 1 stil. Dan schuift route 4 (partners) naar voren, maar die wil bewijs. Dit is het grootste risico van dit plan.
+- **Route 3 vraagt discipline,** en het is de route die het makkelijkst wordt overgeslagen. Liever klein en vol te houden dan groot en na drie weken gestopt.
 - **De voorwaarden vóór de pilot zijn veel werk.** Vooral de anonimiteit. Dat kan de eerste 90 dagen vertragen.
 
 ## Open vragen
@@ -218,6 +219,6 @@ Deze punten horen bij stap 5, het plan.
 | O27 | ontbreekt | Welke werkgevers kent Pardo, en wie gaat daar over budget? | De lijst maken met Pardo |
 | O12 | ontbreekt | AI-kosten per gebruiker per maand | Van Pardo |
 | O11 | ontbreekt | Budget en terugverdientijd | Van Pardo |
-| O31 | besluit | Wil Pardo een herkenbare stem zijn op LinkedIn, en wil Caren meedoen? | Vragen aan Pardo en Caren |
+| O31 | besluit | Wie vertelt het verhaal? | Later beslissen; nu nog geen namen |
 | O32 | besluit | Mag Pardo's eigen verhaal (de zelfhulpboeken) in het merk? (staat al open in 08) | Vragen aan Pardo |
 | O33 | toestemming | Mogen we prijzen van vergelijkbaar aanbod opzoeken, zodra de kosten bekend zijn? | Toestemming van de ontwerper |

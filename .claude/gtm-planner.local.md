@@ -54,7 +54,7 @@ Statuses: `not started` / `draft` / `confirmed`
 - [assumption] O28 Werken spanning en rust samen bij HR; welke spanning landt? — bijhouden in gesprekken.
 - [missing-data] O30 Philips: letterlijke reactie, gesprekspartner, wat ze al hebben — vragen aan Pardo.
 - [missing-data] O29 Aantoonbare anonimiteit klaar vóór de pilot?
-- [decision] O31 Pardo (en Caren) als stem op LinkedIn?
+- [decision] O31 Wie vertelt het verhaal (de stem)? — nog geen namen (besluit ontwerper).
 - [decision] O32 Pardo's eigen verhaal in het merk? (08)
 - [permission] O33 Prijzen van vergelijkbaar aanbod opzoeken zodra kosten bekend zijn?
 - [assumption] O14 Wie ziet Pardo als gebruiker en koper? — zijn beeld vastleggen, toetsen in stap 2. Zekerheid: middel.
@@ -75,5 +75,6 @@ Statuses: `not started` / `draft` / `confirmed`
 - Besluit ontwerper (29-11-2026): richten op organisaties; particulieren te moeilijk. Eerste verkoop via een betaalde pilot met launch partners (66, sectie 8).
 - Besluit ontwerper (1-12-2026): kleine pilot bij Carens praktijk of een andere praktijk uit de kennissenkring. Pitchversie voor Pardo geparkeerd; Philips niet in de pitch.
 - Bronnen stap 4 (1-12-2026): niets opgezocht, niets geschat (afspraak ontwerper). Netwerk naar HubSpot/Similarweb/Ahrefs opengezet; koppelingen verbinden nog niet in deze sessie en vragen login (Ahrefs/Similarweb betaald).
+- Taal stap 4: "routes naar klanten" in plaats van "motoren" (besluit ontwerper, 1-12-2026).
 - Fase: product eerst, nog geen marktbewijs. De eerste verkoop is ook het bewijs.
 - Nooit "therapie" naar buiten; geen verzonnen reviews.
