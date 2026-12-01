@@ -73,7 +73,7 @@ Presentaties, borden en voorstellen voor klanten maak je in de stijl van Studio.
 - **Opbouw als een casepagina:** een grote titel linksboven, een korte inleiding op leesbare grootte, daarna beeld op volle breedte en gewone lopende tekst.
 - **Geen kleine kapitalen-labels** met letterspatiëring, geen mini-ondertitels, geen grijze tag-blokjes. Gewone zinnen op gewone grootte.
 - Bijschriften zijn gewone zinnen onder het beeld, niet in het klein.
-- **Drie lettergroottes, niet meer:** koppen 44 px, lopende tekst Hanken Grotesk 24, subtekst Hanken Grotesk 18 (bijschriften, kleurnamen, namen van letters). Wat in een ontwerp zelf staat (logo, voorbeeldtekst in een venster), hoort bij het ontwerp en valt hierbuiten.
+- **Drie lettergroottes per document, niet meer.** De groottes kies je per document; het zijn geen vaste getallen. Voor een presentatie op scherm werkte eerder bijvoorbeeld: koppen 44 px, lopende tekst 24, subtekst 18. Alles valt binnen de drie: tabellen, bijschriften, labels, kop- en voetregels, en de labels in illustraties. Binnen één grootte orden je met letter, kleur of plaats, niet met een extra grootte. Wat in een ontwerp zelf staat (logo, voorbeeldtekst in een venster), hoort bij het ontwerp en valt hierbuiten. Een uitzondering mag alleen als ze een functie heeft, en die functie benoem je (zie 6c en analyse 72 van Pam & Sam).
 - **Geen tekst die beschrijft wat je al ziet** (zoals "donker · cursor · licht"). Vertrouw op de kijker. De ontwerper licht mondeling toe: per slide alleen wat je niet kunt zien.
 - Zwart is nooit hard zwart: gebruik donkergrijs (#262626).
 - Veel wit, weinig elementen. Het werk spreekt.
@@ -94,6 +94,9 @@ Elke keuze in de vormgeving is een keuze, geen gewoonte. Deze principes komen ui
 - **Witruimte is een middel, geen restruimte.** Wat belangrijk is, krijgt ruimte om zich heen (Crouwel, Müller-Brockmann).
 - **Nabijheid ordent.** Wat bij elkaar hoort, staat bij elkaar; wat los staat, is iets anders.
 - **Beeld en tekst concurreren niet.** Per pagina is er één held. Is de boodschap de held, dan ondersteunt het beeld. Een sterk beeld mag de hoofdboodschap niet overstemmen.
+- **Een schaal, geen losse maten** (Bringhurst: "don't compose without a scale"). Kies per document drie groottes die samenhangen, met grote sprongen ertussen. Een verschil van één of twee punten maakt geen hiërarchie (Vignelli: één of twee groottes; Müller-Brockmann: één voor koppen, één voor tekst).
+- **Regels mogen gebroken worden, maar verantwoord.** Een uitzondering heeft een functie die je kunt benoemen. "Mooier" is geen functie.
+- **Eerst onderzoeken, dan toepassen.** Een principe dat je opschrijft, pas je ook toe en toets je op elke pagina. Weet je niet precies wat een vormgevingsprincipe inhoudt, bestudeer het dan eerst bij de bron, voordat je het gebruikt.
 - **De knijptoets.** Knijp je ogen half dicht: wat je dan nog ziet, is wat de lezer als eerste leest. Klopt dat niet met de bedoeling, dan klopt de hiërarchie niet.
 
 **Beeld en bijschrift.**

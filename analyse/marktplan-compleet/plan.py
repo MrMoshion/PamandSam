@@ -17,15 +17,15 @@ P.append(dict(cover=True,date="december 2026",kick="Het marktplan",title="Pam &a
   intro="Wie we kiezen, wat we beloven, en hoe we beginnen.",vis=ill.cover()))
 
 P.append(dict(id="kort",label="in het kort",kick="In het kort",title="Pam &amp; Sam is er altijd, en eerder",
-  body=f'''<p class="big" style="max-width:600px">Werkgevers helpen wie om hulp vraagt. Pam &amp; Sam is er voor iedereen daarvóór.</p>
+  body=f'''<p style="max-width:560px">Werkgevers helpen wie om hulp vraagt. Pam &amp; Sam is er voor iedereen daarvóór.</p>
 <div class="two"><div><h3>Voor wie</h3><p>Werkgevers in het midden- en kleinbedrijf, zonder eigen platform voor mentale gezondheid.</p></div>
 <div><h3>De belofte</h3><p>{BELOFTE}</p></div>
 <div><h3>Hoe we beginnen</h3><p>Een betaalde pilot van drie maanden met drie tot vijf werkgevers uit het netwerk van Pardo. Ernaast een kleine pilot bij een praktijk.</p></div>
 <div><h3>Wat het vraagt</h3><p>Zes stappen in 90 dagen. Studio.Edu begroot 80 uur, Pardo 70 uur plus het bouwwerk.</p></div></div>'''))
 
 P.append(dict(id="stap1",label="stap 1 van 5",kick="Waar we staan",title="Een sterk product, nog zonder klanten",vis=ill.hier(),
-  body=f'''<div class="cards"><div class="card pam"><div class="who">Pam</div><p class="pam-t u" style="font-size:1.25em">Warm en empathisch.</p></div>
-<div class="card sam"><div class="who">Sam</div><p class="u" style="font-size:1.15em">Direct en nuchter.</p></div></div>
+  body=f'''<div class="cards"><div class="card pam"><div class="who">Pam</div><p class="pam-t u">Warm en empathisch.</p></div>
+<div class="card sam"><div class="who">Sam</div><p class="u">Direct en nuchter.</p></div></div>
 {ul(["Je komt zelf op het antwoord. Dat is de kern, en die verandert niet.","Geïnspireerd door de methode van begeleider Caren Pardovitch.","Positief ontvangen door onder andere psychologen en onze kennissenkring.","Nog geen klanten en geen omzet. De eerste verkoop is ook het bewijs.","Het doel: Pam &amp; Sam betaalt zichzelf terug."])}''',
   deck_body=ul(["Je komt zelf op het antwoord.","Geïnspireerd door de methode van Caren Pardovitch.","Positief ontvangen door onder andere psychologen en onze kennissenkring.","Nog geen klanten. De eerste verkoop is ook het bewijs."])))
 
@@ -42,7 +42,7 @@ P.append(dict(id="afronden",label="stap 2 van 5",kick="Wat niemand biedt",title=
 <div><h3>Wat moeilijk is</h3>{ul(["Particulieren zijn duur om te bereiken, en de concurrent is gratis.","Grote werkgevers hebben vaak al een platform."])}</div>''',
   deck_body=ul(["Bijna iedereen verdient aan gesprekken die doorgaan.","Een gesprek dat afrondt, biedt niemand. Ook niet in het Nederlands.","Chatbots zijn te meegaand en maken afhankelijk. Pam &amp; Sam doet het omgekeerde.","Particulieren zijn duur om te bereiken; grote werkgevers hebben al een platform."])))
 
-P.append(dict(id="keuze",label="stap 3 van 5",kick="De keuze",title="Altijd, en eerder dan de hulp",
+P.append(dict(id="keuze",label="stap 3 van 5",kick="De keuze",title="De plek vóór de hulp",
   intro="Werkgevers hebben hulp voor wie erom vraagt. Pam &amp; Sam is er altijd, en voor iedereen daarvóór. Naast de bedrijfsarts en de vertrouwenspersoon, niet in plaats ervan.",
   body=table(["",""],[
    ["Voor wie","Werkgevers in het midden- en kleinbedrijf, zonder eigen platform. Grote werkgevers hebben vaak al iets."],
@@ -54,9 +54,9 @@ P.append(dict(id="keuze",label="stap 3 van 5",kick="De keuze",title="Altijd, en 
    '<p class="small">Praktijken en mediators krijgen dezelfde belofte, in hun eigen woorden.</p>'))
 
 P.append(dict(id="belofte",label="stap 3 van 5",kick="De belofte",title=BELOFTE,h1cls="xl",
-  body='<p class="big" style="font-size:22px;max-width:560px">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
+  body='<p class="u" style="max-width:520px">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
    '<div class="vis" style="max-width:520px;opacity:.95">'+ill.noise_room([])+'</div>',
-  deck_body='<p class="big" style="font-size:26px;max-width:900px">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
+  deck_body='<p class="u" style="max-width:760px">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
    '<div class="vis" style="max-width:520px">'+ill.noise_room([])+'</div>'))
 
 P.append(dict(id="pijlers",label="stap 3 van 5",kick="Waarom je het kunt geloven",title="Drie pijlers",

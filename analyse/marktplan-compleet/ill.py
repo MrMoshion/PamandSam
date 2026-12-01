@@ -74,7 +74,7 @@ def routes(interactive=False):
 {S(540,266,"eerste partner","Een adviseur of netwerk biedt Pam &amp; Sam aan zijn klanten aan.",500,294)}
 {S(608,190,"terugkijken","Welke route werkt, en heeft adverteren nu zin?",600,172,9,"end")}
 {S(110,300,"het verhaal begint","De stap vóór de hulp wordt verteld, rustig, vanaf week 6.",80,328)}'''
-    return svg(630,390,i)
+    return svg(620,390,i)
 
 def door():
     i=f'''<path d="M20 120 H330" stroke="{YEL}" stroke-width="10" stroke-linecap="round"/>

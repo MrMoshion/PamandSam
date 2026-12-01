@@ -22,7 +22,17 @@ table.t{font-size:11.5px;line-height:1.45} table.t th{font-size:10px;padding:5px
 .note{font-size:10.5px}
 .small{font-size:12px}
 .deck-only{display:none}
-h1.xl{font-size:50px;line-height:1.06;max-width:640px}
+
+/* Typografisch systeem, analyse 72: drie groottes per document. Kop 40, tekst 13,5, klein 11. */
+:root{--k:40px;--t:13.5px;--s:11px}
+body,p,li,.intro,.big,.card,h3,.small,.card p,.pam-t{font-size:var(--t)}
+h1,h1.xl,.cover h1{font-size:var(--k)}
+.kick,.top,.foot,.mono,.note,table.t,table.t th,table.t td,.rows .row .n,.rows .row .w,.card .who,.hint,.src{font-size:var(--s)!important}
+.big{font-family:var(--sans);font-weight:300;color:var(--ink);letter-spacing:0;line-height:1.55}
+h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
+.ill text{font-size:10.8px}
+.page h1.xl{margin-top:10mm}
+h1.xl{line-height:1.06;max-width:640px}
 '''
 def doc(title, pages, doclabel):
     pages=[p for p in pages if not p.get('deck_only')]
@@ -68,7 +78,7 @@ table.t{font-size:14px;line-height:1.4} table.t th{font-size:12px;padding:6px 12
 .note{font-size:12.5px}
 .small{font-size:15px}
 .doc-only{display:none}
-h1.xl{font-size:60px;line-height:1.05;max-width:900px}
+h1.xl{line-height:1.05;max-width:900px}
 .vis{min-width:0}
 .ui{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));font-family:var(--mono);font-size:12.5px;pointer-events:none}
 .ui > *{pointer-events:auto}
@@ -88,6 +98,16 @@ h1.xl{font-size:60px;line-height:1.05;max-width:900px}
 .tip{position:absolute;max-width:300px;background:var(--paper);padding:10px 12px;font-size:14px;color:var(--ink);box-shadow:0 1px 0 var(--line);opacity:0;transition:opacity .3s ease;pointer-events:none}
 .tip.on{opacity:1}
 .hint{font-family:var(--mono);font-size:12.5px;color:var(--soft)}
+
+/* Typografisch systeem, analyse 72: kop 46, tekst 18, klein 13. */
+:root{--k:46px;--t:18px;--s:13px}
+.stage,.stage p,.stage li,.intro,.big,.card,h3,.small,.card p,.pam-t{font-size:var(--t)}
+h1,h1.xl,.cover h1{font-size:var(--k)}
+.kick,.top,.mono,.note,table.t,table.t th,table.t td,.rows .row .n,.rows .row .w,.card .who,.hint,.src,.ui,.toc a span{font-size:var(--s)!important}
+.toc a,.toc a .tt{font-size:var(--t)!important}
+.big{font-family:var(--sans);font-weight:300;color:var(--ink);letter-spacing:0;line-height:1.55}
+h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
+.vis .ill text{font-size:14.3px}
 '''
 DECK_JS='''
 const deck=document.querySelector('.deck'),slides=[...document.querySelectorAll('.slide')],cnt=document.getElementById('cnt'),toc=document.getElementById('toc');
