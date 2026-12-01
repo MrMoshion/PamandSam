@@ -84,6 +84,29 @@ Presentaties, borden en voorstellen voor klanten maak je in de stijl van Studio.
 - **Uitnodigend openen.** Begin een beoordeling met meer sterke punten dan kritiekpunten (bijvoorbeeld twee tegen één), en formuleer kritiek vooruitwijzend.
 - **Prijzen in een voorstel:** eerst wat het kan opleveren, dan wat de klant krijgt, en dan pas de prijs. Splits werk uit in soorten werk, niet in dagen. Geef een scenario, geen terugverdiensom.
 
+## 6c. Vormgevingsprincipes (toetsen bij elke keuze)
+Elke keuze in de vormgeving is een keuze, geen gewoonte. Deze principes komen uit het werk van vormgevers als Josef Müller-Brockmann (raster en ordening), Jan Tschichold (asymmetrische typografie, contrast van grootte), Massimo Vignelli (*The Vignelli Canon*: weinig maten, weinig letters, discipline), Robert Bringhurst (*The Elements of Typographic Style*), Karl Gerstner (ontwerpen als systeem), Wim Crouwel (witruimte als bouwmateriaal) en Edward Tufte (elk element moet iets tonen).
+
+**Hiërarchie: de lezer ziet eerst wat het belangrijkst is.** Dit is geen regel om letterlijk "groot boven klein" te zetten. Het gaat om de leesvolgorde die je ontwerpt.
+- **Eén ingang per pagina.** Bepaal vóór het ontwerpen wat de lezer als eerste, als tweede en als derde moet zien. Op een pagina over de belofte is dat de belofte, niet de titel of de illustratie.
+- **Contrast moet duidelijk zijn.** Twee maten die bijna gelijk zijn, geven onrust en geen ordening (Tschichold, Bringhurst). Kies weinig maten met duidelijke stappen (Vignelli).
+- **Gebruik zo weinig mogelijk middelen tegelijk.** Grootte, gewicht, positie, witruimte, kleur en markering zijn elk een middel. Eén of twee volstaan. Als alles benadrukt is, is niets benadrukt.
+- **Witruimte is een middel, geen restruimte.** Wat belangrijk is, krijgt ruimte om zich heen (Crouwel, Müller-Brockmann).
+- **Nabijheid ordent.** Wat bij elkaar hoort, staat bij elkaar; wat los staat, is iets anders.
+- **Beeld en tekst concurreren niet.** Per pagina is er één held. Is de boodschap de held, dan ondersteunt het beeld. Een sterk beeld mag de hoofdboodschap niet overstemmen.
+- **De knijptoets.** Knijp je ogen half dicht: wat je dan nog ziet, is wat de lezer als eerste leest. Klopt dat niet met de bedoeling, dan klopt de hiërarchie niet.
+
+**Beeld en bijschrift.**
+- **Elke toevoeging is een keuze.** Een label in een illustratie staat er alleen als de lezer het beeld zonder dat label niet begrijpt (Tufte: alles wat niets toont, weg). Begrijpt de lezer het beeld al, laat de tekst dan weg. Begrijpt hij het niet, zet dan alleen het woord dat ontbreekt.
+- **Een beeldidee legt iets uit.** Elk beeld komt voort uit wat er al in het verhaal staat. Een metafoor die uit het niets komt, is versiering.
+
+**De lezer als denker.** Studio.Edu behandelt de lezer zoals Pam & Sam de gebruiker behandelt: als iemand die zelf nadenkt (besluit ontwerper, 2 december 2026).
+- **Leg niet uit wat de lezer al begrijpt.** Geen zinnen die vertellen hoe je de pagina moet lezen, en geen uitleg onder een titel die al duidelijk is.
+- **Zeg het één keer.** Herhaling onderschat de lezer. Een voorwaarde die bekend is, noem je kort en op één plek.
+- **Concrete woorden boven vage.** "Koffie" in plaats van "kleine bijeenkomsten", "een sectie op de website" in plaats van "een pagina voor organisaties", en geen titels als "de open plek" die de lezer moet ontcijferen.
+- **Zelfverzekerd.** Formuleer krachtig wat we weten. Twijfel hoort bij wat echt open is, en staat dan bij de open vragen.
+- **Geen kinderachtige beelden.** Een beeld mag een voorwaarde niet groter maken dan zij is.
+
 ## 6. Rolverdeling en eerlijkheid
 - **Claude verbreedt:** onderzoek, schetsen, richtingen, uitwerking. **De ontwerper kiest:** smaak en oordeel. **De klant en echte gebruikers corrigeren.**
 - Zeg wanneer iets een aanname is, wanneer je iets niet hebt kunnen controleren, en wanneer smaak of praktijkervaring nodig is.

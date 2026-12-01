@@ -24,11 +24,8 @@ def hier():
 <rect x="20" y="30" width="250" height="190"/><rect x="270" y="30" width="330" height="190"/>
 <line x1="270" y1="100" x2="270" y2="150" stroke="{PAPER}" stroke-width="4"/></g>
 <rect x="40" y="70" width="100" height="56" fill="url(#gP)"/><rect x="40" y="132" width="100" height="56" fill="url(#gS)"/>
-{tx(50,92,"Pam")}{tx(50,154,"Sam")}
 <path d="M170 125 H520" stroke="url(#uPS)" stroke-width="6" stroke-dasharray="2 9" stroke-linecap="round" fill="none"/>
-<circle cx="170" cy="125" r="9" fill="{YEL}" stroke="{INK}" stroke-width="1.4"/>{st(520,125,9)}
-{tx(170,248,"je bent hier: een sterk product",INK,"middle")}{tx(520,248,"de markt: de eerste klant",INK,"middle")}
-{tx(20,20,"het product",SOFT)}{tx(270,20,"de weg die nog voor je ligt",SOFT)}'''
+<circle cx="170" cy="125" r="9" fill="{YEL}" stroke="{INK}" stroke-width="1.4"/>{st(520,125,9)}'''
     return svg(620,262,i)
 
 def open_closed():
@@ -40,8 +37,7 @@ def open_closed():
     i+=f'''<path d="M20 250 H316" stroke="url(#uP)" stroke-width="8" stroke-linecap="round"/>
 <circle cx="360" cy="250" r="44" fill="none" stroke="url(#gS)" stroke-width="8"/>
 <circle cx="316" cy="250" r="5" fill="{YEL}" stroke="{INK}" stroke-width="1.4"/>
-{tx(20,240,"Pam &amp; Sam",INK)}{tx(424,246,"het gesprek rondt af",INK)}{tx(424,262,"je neemt iets mee",SOFT)}
-{tx(608,30,"gaat door",SOFT,"end")}'''
+{tx(20,240,"Pam &amp; Sam",INK)}'''
     return svg(620,310,i)
 
 def noise_room(text_lines):
@@ -58,7 +54,7 @@ def noise_room(text_lines):
     yy=ry+50
     for t in text_lines:
         i+=f'<text x="{rx+rw/2}" y="{yy}" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="25" font-weight="300" fill="{INK}">{t}</text>'; yy+=30
-    i+=tx(rx+rw/2,ry+rh-14,"de stap vóór de hulp",SOFT,"middle")
+    if text_lines: i+=tx(rx+rw/2,ry+rh-14,"de stap vóór de hulp",SOFT,"middle")
     return svg(W,H,i)
 
 def routes(interactive=False):
@@ -96,10 +92,9 @@ def layers():
     i=f'''<rect x="10" y="10" width="600" height="300" fill="none" stroke="{INK}" stroke-width="1.2"/>
 <rect x="110" y="60" width="400" height="200" fill="none" stroke="{INK}" stroke-width="1.2"/>
 <rect x="210" y="110" width="200" height="100" fill="url(#gPS)"/>
-{tx(24,34,"1 wat ze nu doen: ChatGPT, de bedrijfsarts, een boek, of niets")}
-{tx(124,84,"2 ander aanbod, dezelfde klus: platforms, apps")}
-{tx(310,152,"3 hetzelfde aanbod:",INK,"middle")}{tx(310,170,"AI die je laat reflecteren",INK,"middle")}
-{tx(24,296,"de grootste concurrent zit buiten: wat mensen al doen",SOFT)}'''
+{tx(24,34,"wat mensen nu doen")}
+{tx(124,84,"ander aanbod voor dezelfde vraag")}
+{tx(310,164,"AI om te reflecteren",INK,"middle")}'''
     return svg(620,320,i)
 
 def reach():
@@ -113,14 +108,13 @@ def reach():
     return svg(620,320,i)
 
 def timeline90():
-    rows=[("A anonimiteit",1,10,True),("B pilotaanbod",1,6,False),("C pagina",3,8,False),("D launch partners",1,12,False),("E praktijk",4,12,False),("F het verhaal",6,12,False)]
+    rows=[("A anonimiteit",1,10,False),("B pilotaanbod",1,6,False),("C pagina",3,8,False),("D launch partners",1,12,False),("E praktijk",4,12,False),("F het verhaal",6,12,False)]
     x0,x1=150,600; u=(x1-x0)/12; i=""
     for k in range(13):
         if k%3==0: i+=f'<line x1="{x0+k*u:.0f}" y1="10" x2="{x0+k*u:.0f}" y2="226" stroke="{LINE}"/>'+tx(x0+k*u,244,f"week {k if k else 1}",SOFT,"middle" if k else "start")
     y=30
     for lab,a,b,crit in rows:
         i+=tx(0,y+5,lab,INK)
-        i+=f'<rect x="{x0+(a-1)*u:.0f}" y="{y-6}" width="{(b-a+1)*u:.0f}" height="12" fill="{YEL if crit else "#DCEAE7"}"/>'
+        i+=f'<rect x="{x0+(a-1)*u:.0f}" y="{y-6}" width="{(b-a+1)*u:.0f}" height="12" fill="#CFE3DE"/>'
         y+=36
-    i+=tx(x0+10*u,22,"kritiek pad",INK,"end")
     return svg(620,256,i)

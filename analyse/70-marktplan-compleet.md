@@ -7,7 +7,7 @@ Het marktplan en het onderzoek staan als opgemaakte stukken in de huisstijl van 
 ## De stukken
 | Stuk | PDF | Presentatie |
 |---|---|---|
-| Het marktplan, stap 1 tot en met 5 (18 pagina's) | `Marktplan Pam & Sam, stap 1 tot en met 5.pdf` | `marktplan-compleet/marktplan-presentatie.html`, online: https://claude.ai/artifact/8bUBHnuPtg6Sj9XcnFsfsH |
+| Het marktplan, stap 1 tot en met 5 (17 pagina's, herzien 2 december 2026, zie 71) | `Marktplan Pam & Sam, stap 1 tot en met 5.pdf` | `marktplan-compleet/marktplan-presentatie.html`, online: https://claude.ai/artifact/8bUBHnuPtg6Sj9XcnFsfsH |
 | Het onderzoek: wat de markt ons vertelt (13 pagina's) | `Onderzoek Pam & Sam, wat de markt ons vertelt.pdf` | `marktplan-compleet/onderzoek-presentatie.html`, online: https://claude.ai/artifact/Sa2TvKm3x5w4Q3QMEEyv2S |
 
 De bron van de inhoud en de opmaak staat in `marktplan-compleet/` (`plan.py`, `onderzoek.py`, `ill.py`, `render.py`). Opnieuw bouwen: `python3 build.py`, daarna `node pdf.js`.
@@ -21,9 +21,8 @@ Elk beeld legt iets uit wat tekst niet kan.
 | Stap 1 | Een plattegrond met "je bent hier" | Een sterk product, met de weg naar de markt nog voor je |
 | Stap 2 | Lijnen die doorgaan, en één die zich sluit tot een cirkel | Iedereen gaat door; Pam & Sam rondt af |
 | Stap 2 | Drie kamers in elkaar | De drie lagen van concurrentie; de grootste zit buiten |
-| Stap 3 | Een druk veld met een stille kamer, met de belofte erin | Spanning en rust |
+| Stap 3 | Een druk veld met een lege ruimte, onder de belofte | Ruimte in je hoofd |
 | Stap 4 | De lijnenkaart van de routes | Hoe de routes elkaar voeden |
-| Stap 5 | Pilots die wachten voor een deur | De anonimiteit als kritiek pad |
 | Onderzoek | Logisch tegenover binnen handbereik | Waarom de pilot bij werkgevers, en niet de stichting |
 
 **In de presentaties:** bladeren met de pijltjes of de spatie, "Inhoud" met de knop of de letter i. Op de routekaart geeft elke halte uitleg als je hem aanwijst.
@@ -50,7 +49,7 @@ Elk beeld legt iets uit wat tekst niet kan.
 - **O18:** OpenUp? Aanvullen, niet vervangen.
 - **O20, O25 en O26:** vervallen. Tussen de sessies is van tafel (Caren gelooft er niet in), en de proef met de kerngroep is vervangen door de pilot bij werkgevers.
 
-### Wat nog geregeld moet worden
+### Wat nog geregeld moet worden (uit het marktplan gehaald op verzoek van Edu, 2 december 2026)
 Dit plan kiest de positie en de routes. Het bouwt niet de manier van werken die ze laat draaien. Drie dingen blijven over:
 
 1. **Van gesprek naar handtekening.**

@@ -22,19 +22,21 @@ table.t{font-size:11.5px;line-height:1.45} table.t th{font-size:10px;padding:5px
 .note{font-size:10.5px}
 .small{font-size:12px}
 .deck-only{display:none}
+h1.xl{font-size:50px;line-height:1.06;max-width:640px}
 '''
 def doc(title, pages, doclabel):
+    pages=[p for p in pages if not p.get('deck_only')]
     out=[f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>{title}</title>{FONTS}<style>{DOC_CSS}</style></head><body>{ICONS}']
     for n,p in enumerate(pages,1):
         if p.get("cover"):
             out.append(f'<section class="page cover"><div class="band"></div><div class="top"><span class="logo" style="font-size:17px">Pam &amp; Sam</span><span>{p["date"]}</span></div>'
-                       f'<div class="body" style="margin-top:62mm"><div class="kick">{p["kick"]}</div><h1>{p["title"]}</h1><p class="intro">{p["intro"]}</p></div>'
+                       f'<div class="body" style="margin-top:62mm"><div class="kick">{p["kick"]}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1><p class="intro">{p["intro"]}</p></div>'
                        f'<div style="margin-top:auto">{p["vis"]}</div></section>'); continue
         vis=f'<div class="vis">{p["vis"]}</div>' if p.get("vis") else ""
         intro=f'<p class="intro">{p["intro"]}</p>' if p.get("intro") else ""
         order=[intro,vis,p.get("body","")] if p.get("vis_first",True) else [intro,p.get("body",""),vis]
         out.append(f'<section class="page" id="p{n}"><div class="band"></div><div class="top"><span>Pam &amp; Sam · {doclabel}</span><span>{p.get("label","")}</span></div>'
-                   f'<div class="body"><div><div class="kick">{p.get("kick","")}</div></div><h1>{p["title"]}</h1>{"".join(order)}</div>'
+                   f'<div class="body"><div><div class="kick">{p.get("kick","")}</div></div>{p.get("hero","")}<h1 class="{p.get("h1cls","")}">{p["title"]}</h1>{"".join(order)}</div>'
                    f'<div class="foot"><span>{p.get("label","")}</span><span>{n}</span></div></section>')
     out.append('</body></html>')
     return "\n".join(out)
@@ -66,6 +68,7 @@ table.t{font-size:14px;line-height:1.4} table.t th{font-size:12px;padding:6px 12
 .note{font-size:12.5px}
 .small{font-size:15px}
 .doc-only{display:none}
+h1.xl{font-size:60px;line-height:1.05;max-width:900px}
 .vis{min-width:0}
 .ui{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));font-family:var(--mono);font-size:12.5px;pointer-events:none}
 .ui > *{pointer-events:auto}
@@ -104,21 +107,22 @@ document.querySelectorAll('.slide').forEach(sl=>{const tip=sl.querySelector('.ti
  g.addEventListener('mouseenter',show);g.addEventListener('focus',show);g.addEventListener('click',show);g.addEventListener('mouseleave',()=>tip.classList.remove('on'));g.addEventListener('blur',()=>tip.classList.remove('on'))})});
 '''
 def deck(title, pages, doclabel):
+    pages=[p for p in pages if not p.get('doc_only')]
     out=[f'<title>{title}</title>{FONTS}<style>{DECK_CSS}</style>{ICONS}<main class="deck" aria-label="{title}">']
     toc=[]
     for n,p in enumerate(pages,1):
         sid=p.get("id",f"s{n}")
         if p.get("cover"):
             out.append(f'<section class="slide cover" id="{sid}"><div class="stage"><div class="band"></div><div class="top"><span class="logo" style="font-size:20px">Pam &amp; Sam</span><span>{p["date"]}</span></div>'
-                       f'<div class="grid"><div class="txt" style="margin-top:120px"><div class="kick">{p["kick"]}</div><h1>{p["title"]}</h1><p class="intro">{p["intro"]}</p><p class="hint">pijltjes of spatie om te bladeren · i voor de inhoud</p></div><div class="vis" style="margin-top:250px">{p["vis"]}</div></div></div></section>')
+                       f'<div class="grid"><div class="txt" style="margin-top:120px"><div class="kick">{p["kick"]}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1><p class="intro">{p["intro"]}</p><p class="hint">pijltjes of spatie om te bladeren · i voor de inhoud</p></div><div class="vis" style="margin-top:250px">{p["vis"]}</div></div></div></section>')
             toc.append((n,"Omslag","")); continue
         body=p.get("deck_body",p.get("body",""))
         vis=p.get("deck_vis",p.get("vis"))
         intro=f'<p class="intro">{p["intro"]}</p>' if p.get("intro") else ""
         if vis:
-            g=f'<div class="grid"><div class="txt"><div class="kick">{p.get("kick","")}</div><h1>{p["title"]}</h1>{intro}{body if p.get("body_left",True) else ""}</div><div class="vis">{vis}{"" if p.get("body_left",True) else body}</div></div>'
+            g=f'<div class="grid"><div class="txt"><div class="kick">{p.get("kick","")}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1>{intro}{body if p.get("body_left",True) else ""}</div><div class="vis">{vis}{"" if p.get("body_left",True) else body}</div></div>'
         else:
-            g=f'<div class="grid one"><div class="txt"><div class="kick">{p.get("kick","")}</div><h1>{p["title"]}</h1>{intro}{body}</div></div>'
+            g=f'<div class="grid one"><div class="txt"><div class="kick">{p.get("kick","")}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1>{intro}{body}</div></div>'
         tip='<div class="tip" role="status"></div>' if 'class="stop"' in (vis or "") else ""
         out.append(f'<section class="slide" id="{sid}" aria-label="{p["title"]}"><div class="stage"><div class="band"></div><div class="top"><span>Pam &amp; Sam · {doclabel}</span><span>{p.get("label","")}</span></div>{g}{tip}</div></section>')
         toc.append((n,p["title"],p.get("label","")))
