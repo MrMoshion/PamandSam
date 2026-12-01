@@ -30,8 +30,28 @@ h1,h1.xl,.cover h1{font-size:var(--k)}
 .kick,.top,.foot,.mono,.note,table.t,table.t th,table.t td,.rows .row .n,.rows .row .w,.card .who,.hint,.src{font-size:var(--s)!important}
 .big{font-family:var(--sans);font-weight:300;color:var(--ink);letter-spacing:0;line-height:1.55}
 h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
-.ill text{font-size:10.8px}
+.ill text{font-size:10.6px}
 .page h1.xl{margin-top:10mm}
+
+/* Raster, analyse 73: A4, marges boven 18, zijkant 20, onder 27 mm. 12 kolommen van 9,58 mm, goot 5 mm. Tekstmaat 8 kolommen. */
+:root{--g:5mm;--col:calc((170mm - 11 * var(--g)) / 12);--m8:calc(8 * var(--col) + 7 * var(--g));--m6:calc(6 * var(--col) + 5 * var(--g))}
+.page{padding:18mm 20mm 27mm 20mm}
+.band{width:3mm}
+.body{margin-top:14mm;gap:6mm}
+.body > p,.body > ul,.intro,.m8{max-width:var(--m8)}
+.two,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--g);row-gap:5mm}
+.rows .row{grid-template-columns:var(--col) var(--col) minmax(0,1fr) auto;column-gap:var(--g)}
+.rows .row .w{text-align:right}
+p,li,td{hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.fig{margin:0}
+.fig img{display:block;width:100%;height:auto}
+.fig.shot img{outline:1px solid rgba(34,35,33,.16);outline-offset:0}
+.cap{font-family:var(--mono);font-size:var(--s);color:var(--ink);margin-top:2mm}
+.fig.small{max-width:var(--m6)}
+.fig.small img{max-height:40mm;object-fit:cover;object-position:center 30%}
+/* Uitzondering met functie: de omslag is de ingang van het hele document. 64 = 40 x 1,6. */
+.cover h1{font-size:64px;line-height:1.02}
+.cover .fig.photo img{max-height:118mm;object-fit:cover}
 h1.xl{line-height:1.06;max-width:640px}
 '''
 def doc(title, pages, doclabel):
@@ -40,8 +60,8 @@ def doc(title, pages, doclabel):
     for n,p in enumerate(pages,1):
         if p.get("cover"):
             out.append(f'<section class="page cover"><div class="band"></div><div class="top"><span class="logo" style="font-size:17px">Pam &amp; Sam</span><span>{p["date"]}</span></div>'
-                       f'<div class="body" style="margin-top:62mm"><div class="kick">{p["kick"]}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1><p class="intro">{p["intro"]}</p></div>'
-                       f'<div style="margin-top:auto">{p["vis"]}</div></section>'); continue
+                       f'<div style="margin-top:12mm">{p["vis"]}</div>'
+                       f'<div class="body" style="margin-top:auto"><div class="kick">{p["kick"]}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1><p class="intro">{p["intro"]}</p></div></section>'); continue
         vis=f'<div class="vis">{p["vis"]}</div>' if p.get("vis") else ""
         intro=f'<p class="intro">{p["intro"]}</p>' if p.get("intro") else ""
         order=[intro,vis,p.get("body","")] if p.get("vis_first",True) else [intro,p.get("body",""),vis]
@@ -107,7 +127,19 @@ h1,h1.xl,.cover h1{font-size:var(--k)}
 .toc a,.toc a .tt{font-size:var(--t)!important}
 .big{font-family:var(--sans);font-weight:300;color:var(--ink);letter-spacing:0;line-height:1.55}
 h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
-.vis .ill text{font-size:14.3px}
+.vis .ill text{font-size:14.6px}
+
+/* Raster: 1280 x 720, marges 64, 12 kolommen, goot 24. Tekst 6 kolommen, beeld 6 kolommen. */
+.stage{padding:56px 64px 52px 64px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.two,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+p,li,td{hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.fig{margin:0}
+.fig img{display:block;width:100%;height:auto;max-height:470px;object-fit:contain;object-position:left top}
+.fig.shot img{outline:1px solid rgba(34,35,33,.16)}
+.cap{font-family:var(--mono);font-size:var(--s);color:var(--ink);margin-top:8px}
+.cover h1{font-size:74px;line-height:1.02}
+.cover .fig.photo img{max-height:520px;object-fit:cover}
 '''
 DECK_JS='''
 const deck=document.querySelector('.deck'),slides=[...document.querySelectorAll('.slide')],cnt=document.getElementById('cnt'),toc=document.getElementById('toc');
@@ -128,13 +160,13 @@ document.querySelectorAll('.slide').forEach(sl=>{const tip=sl.querySelector('.ti
 '''
 def deck(title, pages, doclabel):
     pages=[p for p in pages if not p.get('doc_only')]
-    out=[f'<title>{title}</title>{FONTS}<style>{DECK_CSS}</style>{ICONS}<main class="deck" aria-label="{title}">']
+    out=[f'<title>{title}</title>{FONTS}<style>{DECK_CSS}</style>{ICONS}<main class="deck" lang="nl" aria-label="{title}">']
     toc=[]
     for n,p in enumerate(pages,1):
         sid=p.get("id",f"s{n}")
         if p.get("cover"):
             out.append(f'<section class="slide cover" id="{sid}"><div class="stage"><div class="band"></div><div class="top"><span class="logo" style="font-size:20px">Pam &amp; Sam</span><span>{p["date"]}</span></div>'
-                       f'<div class="grid"><div class="txt" style="margin-top:120px"><div class="kick">{p["kick"]}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1><p class="intro">{p["intro"]}</p><p class="hint">pijltjes of spatie om te bladeren · i voor de inhoud</p></div><div class="vis" style="margin-top:250px">{p["vis"]}</div></div></div></section>')
+                       f'<div class="grid"><div class="txt" style="margin-top:auto;align-self:end"><div class="kick">{p["kick"]}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1><p class="intro">{p["intro"]}</p><p class="hint">pijltjes of spatie om te bladeren · i voor de inhoud</p></div><div class="vis">{p["vis"]}</div></div></div></section>')
             toc.append((n,"Omslag","")); continue
         body=p.get("deck_body",p.get("body",""))
         vis=p.get("deck_vis",p.get("vis"))

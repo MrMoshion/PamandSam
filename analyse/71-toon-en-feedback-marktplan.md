@@ -87,3 +87,30 @@ Sectie 6c, vormgevingsprincipes:
 - de lezer als denker.
 
 Gebaseerd op Müller-Brockmann, Tschichold, Vignelli, Bringhurst, Gerstner, Crouwel en Tufte. Ook bijgewerkt in `skills-export/studio-edu-ontwerpproces.zip`.
+
+## Ronde 3 (2 december 2026): toegepast na de studie (73)
+1. **Kleur met één betekenis:**
+   - het verloop van lavendel naar mint betekent alleen Pam & Sam (de band, het logo, de lijn en de cirkel van Pam & Sam);
+   - geel betekent alleen "nu" (de markering, route 1 in de eerste 90 dagen);
+   - al het andere is inkt.
+
+   De kaart "een praktijk" is niet meer mint.
+2. **Contrast:** alle lijnen en vormen in de beelden zijn nu inkt (13,9:1). Kleur ligt er alleen als vulling onder. De oude lijnen haalden 1,1 tot 1,7.
+3. **Eén beeldtaal:** lijnen in inkt, haltes als rondjes, gestippeld voor "later", en een cirkel voor Pam & Sam (het gesprek dat afrondt). De plattegrond is vervangen door schermbeelden.
+4. **Raster:**
+   - A4 met marges van 18 mm boven, 20 mm aan de zijkant en 27 mm onder;
+   - 12 kolommen, met een goot van 5 mm;
+   - de tekstmaat is 8 kolommen (ongeveer 70 tekens);
+   - twee kolommen zijn 6 en 6.
+
+   In de presentatie: marges van 64 px, met tekst en beeld elk een helft. De losse breedtes zijn weg.
+5. **De presentatie** blijft ook een document (besluit Edu).
+6. **Het detail:** afbreken in het Nederlands, geen los woord op de laatste regel (text-wrap: pretty), en geen rechte aanhalingstekens in de tekst.
+7. **De omslag is een uitzondering:** 64 px (40 × 1,6), in de presentatie 74 px. De functie: de ingang van het hele document.
+
+**Foto's (besluit Edu):**
+- schermbeelden uit het ontwerp van de registersite: de opening en een voorbeeldgesprek met Pam, met de vermelding "voorbeeldgesprek";
+- de knop op de omslag;
+- de twijg (twee blaadjes aan één stengel) bij de twee pilots.
+
+Caren staat er niet in, omdat haar rol naar buiten nog open is (O9).

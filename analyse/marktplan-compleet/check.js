@@ -11,7 +11,7 @@ const { chromium } = require('playwright');
     const r = await p.$$eval('.page', ps => ps.map((e, i) => {
       const f = e.querySelector('.foot');
       const over = f ? f.getBoundingClientRect().bottom > e.getBoundingClientRect().bottom + 1 : false;
-      const ov = e.scrollHeight > e.clientHeight + 1;
+      const b2 = e.querySelector('.body'); let lb = 0; if (b2) b2.querySelectorAll('*').forEach(x => { const r = x.getBoundingClientRect(); if (r.height && r.bottom > lb) lb = r.bottom; }); const ov = e.scrollHeight > e.clientHeight + 1 || (f && lb > f.getBoundingClientRect().top - 4);
       return (over || ov) ? i + 1 : null;
     }).filter(x => x));
     console.log('overflow pages', r.join(',') || 'none');

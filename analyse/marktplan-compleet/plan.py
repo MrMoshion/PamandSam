@@ -1,5 +1,7 @@
 from base import ic
-import ill
+import ill, ill2
+from img import IMG
+from figs import fig
 def rows(items):  # (nr, icoon, titel, tekst, rechts)
     return '<div class="rows">'+"".join(f'<div class="row"><span class="n">{n}</span>{ic(i) if i else "<span></span>"}<div><h3>{t}</h3>{f"<p>{x}</p>" if x else ""}</div><span class="w">{w}</span></div>' for n,i,t,x,w in items)+'</div>'
 def table(head, body, cols=None, cls="t"):
@@ -14,29 +16,29 @@ BELOFTE="Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf."
 
 P=[]
 P.append(dict(cover=True,date="december 2026",kick="Het marktplan",title="Pam &amp; Sam<br>aan de man brengen",
-  intro="Wie we kiezen, wat we beloven, en hoe we beginnen.",vis=ill.cover()))
+  intro="Wie we kiezen, wat we beloven, en hoe we beginnen.",vis=fig(IMG["bloem"],"Een knop aan een gebogen stengel","",cls="photo")))
 
 P.append(dict(id="kort",label="in het kort",kick="In het kort",title="Pam &amp; Sam is er altijd, en eerder",
-  body=f'''<p style="max-width:560px">Werkgevers helpen wie om hulp vraagt. Pam &amp; Sam is er voor iedereen daarvóór.</p>
+  body=f'''<p>Werkgevers helpen wie om hulp vraagt. Pam &amp; Sam is er voor iedereen daarvóór.</p>
 <div class="two"><div><h3>Voor wie</h3><p>Werkgevers in het midden- en kleinbedrijf, zonder eigen platform voor mentale gezondheid.</p></div>
 <div><h3>De belofte</h3><p>{BELOFTE}</p></div>
 <div><h3>Hoe we beginnen</h3><p>Een betaalde pilot van drie maanden met drie tot vijf werkgevers uit het netwerk van Pardo. Ernaast een kleine pilot bij een praktijk.</p></div>
 <div><h3>Wat het vraagt</h3><p>Zes stappen in 90 dagen. Studio.Edu begroot 80 uur, Pardo 70 uur plus het bouwwerk.</p></div></div>'''))
 
-P.append(dict(id="stap1",label="stap 1 van 5",kick="Waar we staan",title="Een sterk product, nog zonder klanten",vis=ill.hier(),
-  body=f'''<div class="cards"><div class="card pam"><div class="who">Pam</div><p class="pam-t u">Warm en empathisch.</p></div>
-<div class="card sam"><div class="who">Sam</div><p class="u">Direct en nuchter.</p></div></div>
-{ul(["Je komt zelf op het antwoord. Dat is de kern, en die verandert niet.","Geïnspireerd door de methode van begeleider Caren Pardovitch.","Positief ontvangen door onder andere psychologen en onze kennissenkring.","Nog geen klanten en geen omzet. De eerste verkoop is ook het bewijs.","Het doel: Pam &amp; Sam betaalt zichzelf terug."])}''',
-  deck_body=ul(["Je komt zelf op het antwoord.","Geïnspireerd door de methode van Caren Pardovitch.","Positief ontvangen door onder andere psychologen en onze kennissenkring.","Nog geen klanten. De eerste verkoop is ook het bewijs."])))
+P.append(dict(id="stap1",label="stap 1 van 5",kick="Waar we staan",title="Een sterk product, nog zonder klanten",
+  vis='<div class="two">'+fig(IMG["site"],"De opening van de site van Pam &amp; Sam","De site, zoals ontworpen.",cls="shot")+fig(IMG["gesprek"],"Een voorbeeldgesprek met Pam","Een voorbeeldgesprek met Pam.",cls="shot")+'</div>',
+  deck_vis=fig(IMG["site"],"De opening van de site van Pam &amp; Sam","De site, zoals ontworpen.",cls="shot"),
+  body=ul(["Pam is warm en empathisch, Sam is direct en nuchter.","Je komt zelf op het antwoord. Dat is de kern, en die verandert niet.","Geïnspireerd door de methode van begeleider Caren Pardovitch.","Positief ontvangen door onder andere psychologen en onze kennissenkring.","Nog geen klanten en geen omzet. De eerste verkoop is ook het bewijs.","Het doel: Pam &amp; Sam betaalt zichzelf terug."]),
+  deck_body=ul(["Pam is warm, Sam is direct.","Je komt zelf op het antwoord.","Geïnspireerd door de methode van Caren Pardovitch.","Positief ontvangen door onder andere psychologen en onze kennissenkring.","Nog geen klanten. De eerste verkoop is ook het bewijs."])))
 
-P.append(dict(id="markt",label="stap 2 van 5",kick="Wat de markt vertelt",title="Wat mensen nu doen, zonder Pam &amp; Sam",vis=ill.layers(),
+P.append(dict(id="markt",label="stap 2 van 5",kick="Wat de markt vertelt",title="Wat mensen nu doen, zonder Pam &amp; Sam",vis=ill2.layers(),
   body=table(["Groep","Wat ze nu doen","Wat dat voor ons betekent"],[
    ["Werkenden","Een op de vijf praat al met AI over gedachten en gevoelens. Verder een collega, een boek, of ze houden het voor zich.","We winnen op hoe het gesprek werkt, niet op slimmere AI."],
    ["Werkgevers","Een bedrijfsarts, een vertrouwenspersoon, een hulplijn of een platform. Alles begint pas als iemand om hulp vraagt.","Vóór de hulp is er niets."],
    ["Praktijken","Een gratis kennismaking.","Een kennismaking van vijf vragen verlaagt de drempel."]],["18%","47%","35%"]),
   deck_body=table(["Groep","Wat ze nu doen"],[["Werkenden","AI (een op de vijf), een collega, een boek, of niets"],["Werkgevers","Hulp voor wie erom vraagt. Daarvóór niets"],["Praktijken","Een gratis kennismaking"]],["30%","70%"])))
 
-P.append(dict(id="afronden",label="stap 2 van 5",kick="Wat niemand biedt",title="Een gesprek dat afrondt",vis=ill.open_closed(),
+P.append(dict(id="afronden",label="stap 2 van 5",kick="Wat niemand biedt",title="Een gesprek dat afrondt",vis=ill2.open_closed(),
   body=f'''<div class="two"><div><h3>Iedereen gaat door</h3><p>Bijna de hele markt verdient aan gesprekken die doorgaan: altijd aan, elke dag, steeds meer inhoud. Een gesprek dat afrondt en waarin je zelf nadenkt, biedt niemand. Ook niet in het Nederlands.</p></div>
 <div><h3>Precies waar chatbots zwak zijn</h3><p>De Universiteit Leiden en de Autoriteit Persoonsgegevens waarschuwen: chatbots zijn te meegaand, maken afhankelijk en verwijzen slecht door. Pam &amp; Sam doet het omgekeerde.</p></div></div>
 <div><h3>Wat moeilijk is</h3>{ul(["Particulieren zijn duur om te bereiken, en de concurrent is gratis.","Grote werkgevers hebben vaak al een platform."])}</div>''',
@@ -54,10 +56,10 @@ P.append(dict(id="keuze",label="stap 3 van 5",kick="De keuze",title="De plek vó
    '<p class="small">Praktijken en mediators krijgen dezelfde belofte, in hun eigen woorden.</p>'))
 
 P.append(dict(id="belofte",label="stap 3 van 5",kick="De belofte",title=BELOFTE,h1cls="xl",
-  body='<p class="u" style="max-width:520px">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
-   '<div class="vis" style="max-width:520px;opacity:.95">'+ill.noise_room([])+'</div>',
-  deck_body='<p class="u" style="max-width:760px">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
-   '<div class="vis" style="max-width:520px">'+ill.noise_room([])+'</div>'))
+  body='<p class="u">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
+   '<div class="vis m8">'+ill.noise_room([])+'</div>',
+  deck_body='<p class="u">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
+   '<div class="vis" style="max-width:470px">'+ill.noise_room([])+'</div>'))
 
 P.append(dict(id="pijlers",label="stap 3 van 5",kick="Waarom je het kunt geloven",title="Drie pijlers",
   body=rows([("01","p2","Zelf op het antwoord","Pam en Sam stellen vragen. Ze geven geen advies, en een werkgever hoeft niet in te staan voor wat een AI aanraadt.","werkt nu"),
@@ -69,7 +71,7 @@ P.append(dict(id="pijlers",label="stap 3 van 5",kick="Waarom je het kunt geloven
   deck_body=rows([("01","p2","Zelf op het antwoord","","werkt nu"),("02","p1","Het gesprek rondt af","","werkt nu"),("03","w2","Altijd, en eerder","","werkt nu")])+
    '<p class="small">Voorwaarde voor werkgevers: zij zien geen gesprekken en geen namen.</p>'))
 
-P.append(dict(id="pitch",label="stap 3 van 5",kick="De pitch aan HR",title="HR ontdekt het gat zelf",
+P.append(dict(id="pitch",label="stap 3 van 5",kick="De pitch aan HR",title="HR ontdekt het gat zelf",deck_vis=fig(IMG["gesprek"],"Een voorbeeldgesprek met Pam","Eén gesprek laten zien: een voorbeeld met Pam.",cls="shot"),
   body=rows([("1","","De vraag","<i>Wat doen jullie nu voor iemand die ergens mee zit?</i>",""),
              ("2","","Het gat","<i>En voor wie nog niet om hulp vraagt?</i> Alles wat ze noemen, begint pas daarna.",""),
              ("3","","Wat er nu gebeurt","Mensen hebben nog geen plek waar ze terechtkunnen vóór de hulp. Ze zoeken het zelf uit: bij een collega, in ChatGPT of een andere app, of ze houden het voor zich.",""),
@@ -82,11 +84,11 @@ P.append(dict(id="pitch",label="stap 3 van 5",kick="De pitch aan HR",title="HR o
 
 P.append(dict(id="routes",label="stap 4 van 5",kick="Vraag creëren",title="Vier routes naar klanten",
   intro="Een route is een vaste weg waarlangs een werkgever bij ons komt. We beginnen bij wie Pardo kent. Het bewijs uit de pilots opent de andere routes.",
-  vis=ill.routes(), deck_vis=ill.routes(True),
-  body=rows([("01","r1","Netwerk","Werkgevers die Pardo kent, persoonlijk benaderd.",H("eerste 90 dagen")),
-             ("02","r2","Doorverwijzing","Tevreden launch partners brengen andere ondernemers mee.","na de pilot"),
+  vis=ill2.routes(), deck_vis=ill2.routes(True),
+  body=rows([("01","r1","Netwerk","",H("eerste 90 dagen")),
+             ("02","r2","Doorverwijzing","","na de pilot"),
              ("03","r3","Het verhaal","We vertellen naar buiten dat er een plek ontbreekt vóór de hulp, en dat Pam &amp; Sam die plek is.",H("vanaf week 6")),
-             ("04","r4","Partners","Adviseurs en ondernemersnetwerken bieden Pam &amp; Sam aan hun klanten aan.","maand 9 tot 12")]),
+             ("04","r4","Partners","","maand 9 tot 12")]),
   deck_body=rows([("01","r1","Netwerk","",H("eerste 90 dagen")),("02","r2","Doorverwijzing","","na de pilot"),("03","r3","Het verhaal","",H("vanaf week 6")),("04","r4","Partners","","maand 9 tot 12")])+'<p class="hint">Wijs een halte aan voor uitleg.</p>'))
 
 P.append(dict(id="kanalen",label="stap 4 van 5",kick="Waar de routes lopen",title="Kanalen",
@@ -120,16 +122,16 @@ P.append(dict(id="aanpak",label="stap 5 van 5",kick="Het plan van aanpak",title=
   '<p class="note">Uren. Dit is een begroting, geen meting. Edu en Pardo stellen haar vast. Externe kosten, zoals een jurist en de AI, staan er niet in.</p>',
   deck_body=table(["","Resultaat","Wie","Wanneer","Edu","Pardo"],AANPAK,["4%","46%","17%","11%","9%","13%"])+'<p class="note" style="margin-top:6px">Een begroting, geen meting. Bouwwerk begroot Pardo zelf. Externe kosten staan er niet in.</p>'))
 
-P.append(dict(id="tijdlijn",label="stap 5 van 5",kick="90 dagen, en het jaar",title="Eerst de basis, dan het bewijs",vis=ill.timeline90(),
+P.append(dict(id="tijdlijn",label="stap 5 van 5",kick="90 dagen, en het jaar",title="Eerst de basis, dan het bewijs",vis=ill2.timeline90(),
   body=table(["Periode","Wat"],[["Maand 4 tot 6","De pilots lopen. Halverwege en aan het eind halen we de uitkomst op."],["Maand 6 tot 7","Een jaarafspraak, of stoppen met een reden die we kennen."],["Maand 7 tot 9","Doorverwijzing: referenties en introducties."],["Maand 9 tot 12","Partners: één of twee adviseurs of netwerken."],["Maand 12","Terugkijken: welke route werkt, en heeft adverteren nu zin?"]],["24%","76%"])+
    '<p class="small"><b>Geparkeerd:</b> adverteren, Google, beurzen, verzekeraars en arbodiensten, mediators, de stichting, particulieren werven, een nieuwe categorie.</p>',
   deck_body='<p class="small">Daarna lopen de pilots drie maanden. Dan volgen jaarafspraken, referenties en de eerste partners. Na een jaar kijken we terug.</p>'))
 
-P.append(dict(id="pilots",label="de pilots",kick="De eerste verkoop",title="De pilots",
-  body='<div class="cards"><div class="card plain"><div class="who">werkgevers</div><h3>Bewijs dat het werkt, en dat het verkoopt</h3><p>Drie tot vijf launch partners uit het netwerk van Pardo. Drie maanden, 20 tot 50 medewerkers per organisatie, op vrijwillige basis.</p></div><div class="card sam"><div class="who">een praktijk</div><h3>Snel leren van vreemden</h3><p>Carens praktijk of een andere uit onze kennissenkring. Een kennismaking van vijf vragen, waarna een twijfelaar een afspraak maakt.</p></div></div>'+
+P.append(dict(id="pilots",label="de pilots",kick="De eerste verkoop",title="De pilots",vis=fig(IMG["twijg"],"Twee blaadjes aan één stengel","",cls="photo small"),deck_vis=fig(IMG["twijg"],"Twee blaadjes aan één stengel","",cls="photo"),vis_first=True,
+  body='<div class="cards"><div class="card plain"><div class="who">werkgevers</div><h3>Bewijs dat het werkt, en dat het verkoopt</h3><p>Drie tot vijf launch partners uit het netwerk van Pardo. Drie maanden, 20 tot 50 medewerkers per organisatie, op vrijwillige basis.</p></div><div class="card plain"><div class="who">een praktijk</div><h3>Snel leren van vreemden</h3><p>Carens praktijk of een andere uit onze kennissenkring. Een kennismaking van vijf vragen, waarna een twijfelaar een afspraak maakt.</p></div></div>'+
    '<h3>Hoe het betalen werkt</h3>'+rows([("1","","Een vast bedrag per organisatie","Niet per gebruiker. Zo wordt niemand geteld of gevolgd.",""),("2","","Een prijs voor launch partners","Lager, vooraf betaald of de helft vooraf.",""),("3","","Vooraf vastgelegd","Wanneer het geslaagd is, en wat het daarna kost.",""),("4","","Wat eronder klopt","Het bedrag dekt de AI-kosten. Een pilotovereenkomst en een verwerkersovereenkomst.","")])+
    '<p class="small">Een gratis pilot bewijst dat het werkt. Een betaalde pilot bewijst ook dat het verkoopt.</p>',
-  deck_body='<div class="cards"><div class="card plain"><div class="who">werkgevers</div><h3>Bewijs dat het werkt, en verkoopt</h3><p>Drie tot vijf launch partners, drie maanden, 20 tot 50 medewerkers.</p></div><div class="card sam"><div class="who">een praktijk</div><h3>Snel leren van vreemden</h3><p>Een kennismaking van vijf vragen, dan een afspraak.</p></div></div>'+
+  deck_body='<div class="cards"><div class="card plain"><div class="who">werkgevers</div><h3>Bewijs dat het werkt, en verkoopt</h3><p>Drie tot vijf launch partners, drie maanden, 20 tot 50 medewerkers.</p></div><div class="card plain"><div class="who">een praktijk</div><h3>Snel leren van vreemden</h3><p>Een kennismaking van vijf vragen, dan een afspraak.</p></div></div>'+
    '<h3>Hoe het betalen werkt</h3>'+ul(["Een vast bedrag per organisatie, niet per gebruiker.","Een lagere prijs voor launch partners, vooraf betaald.","Vooraf vastgelegd: wanneer het geslaagd is, en wat het daarna kost."])))
 
 OV=[["O12","AI-kosten per gebruiker per maand","Pardo"],["O21","Wanneer is de pilot geslaagd?","Pardo"],["O27","Welke werkgevers kent Pardo?","Pardo"],["O29","Hoe lang duurt het bouwen van de anonimiteit?","Pardo"],
