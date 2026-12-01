@@ -15,7 +15,7 @@
 | 2. Market Map | confirmed | 2026-11-25 | analyse/62-marktplan-2-marktkaart.md (+ PDF); case 63 (bewijs en stichting) |
 | 3. Positioning Architecture | confirmed | 2026-11-30 | analyse/66-marktplan-3-positionering.md (+ PDF); schetsen 64, 65 |
 | 4. Demand Plan | confirmed | 2026-12-01 | analyse/68-marktplan-4-vraag-creeren.md (+ PDF) |
-| 5. Roadmap + GTM Plan | draft | | analyse/69-marktplan-5-plan-van-aanpak.md (plan van aanpak; volledig plan volgt) |
+| 5. Roadmap + GTM Plan | draft | | analyse/69 (plan van aanpak), analyse/70 (compleet, PDF en presentatie) |
 
 Statuses: `not started` / `draft` / `confirmed`
 
