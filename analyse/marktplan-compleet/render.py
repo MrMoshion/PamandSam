@@ -51,7 +51,12 @@ p,li,td{hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
 .fig.small img{max-height:40mm;object-fit:cover;object-position:center 30%}
 /* Uitzondering met functie: de omslag is de ingang van het hele document. 64 = 40 x 1,6. */
 .cover h1{font-size:64px;line-height:1.02}
-.cover .fig.photo img{max-height:118mm;object-fit:cover}
+.page.cover{padding:0}
+.coverphoto{height:168mm;overflow:hidden}
+.coverphoto .fig,.coverphoto img{height:100%;width:100%}
+.coverphoto img{object-fit:cover;object-position:center}
+.coverinner{flex:1;display:flex;flex-direction:column;padding:10mm 20mm 27mm 20mm}
+.cover .band{z-index:2}
 h1.xl{line-height:1.06;max-width:640px}
 '''
 def doc(title, pages, doclabel):
@@ -59,9 +64,9 @@ def doc(title, pages, doclabel):
     out=[f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>{title}</title>{FONTS}<style>{DOC_CSS}</style></head><body>{ICONS}']
     for n,p in enumerate(pages,1):
         if p.get("cover"):
-            out.append(f'<section class="page cover"><div class="band"></div><div class="top"><span class="logo" style="font-size:17px">Pam &amp; Sam</span><span>{p["date"]}</span></div>'
-                       f'<div style="margin-top:12mm">{p["vis"]}</div>'
-                       f'<div class="body" style="margin-top:auto"><div class="kick">{p["kick"]}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1><p class="intro">{p["intro"]}</p></div></section>'); continue
+            out.append(f'<section class="page cover"><div class="band"></div><div class="coverphoto">{p["vis"]}</div>'
+                       f'<div class="coverinner"><div class="top"><span class="logo" style="font-size:17px">Pam &amp; Sam</span><span>{p["date"]}</span></div>'
+                       f'<div class="body" style="margin-top:auto"><div class="kick">{p["kick"]}</div><h1>{p["title"]}</h1><p class="intro">{p["intro"]}</p></div></div></section>'); continue
         vis=f'<div class="vis">{p["vis"]}</div>' if p.get("vis") else ""
         intro=f'<p class="intro">{p["intro"]}</p>' if p.get("intro") else ""
         order=[intro,vis,p.get("body","")] if p.get("vis_first",True) else [intro,p.get("body",""),vis]
@@ -139,7 +144,10 @@ p,li,td{hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
 .fig.shot img{outline:1px solid rgba(34,35,33,.16)}
 .cap{font-family:var(--mono);font-size:var(--s);color:var(--ink);margin-top:8px}
 .cover h1{font-size:74px;line-height:1.02}
-.cover .fig.photo img{max-height:520px;object-fit:cover}
+.coverbg{position:absolute;top:0;right:0;bottom:0;width:50%}
+.coverbg .fig,.coverbg img{height:100%;width:100%;max-height:none}
+.coverbg img{object-fit:cover;object-position:center}
+.slide.cover .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 '''
 DECK_JS='''
 const deck=document.querySelector('.deck'),slides=[...document.querySelectorAll('.slide')],cnt=document.getElementById('cnt'),toc=document.getElementById('toc');
@@ -165,8 +173,8 @@ def deck(title, pages, doclabel):
     for n,p in enumerate(pages,1):
         sid=p.get("id",f"s{n}")
         if p.get("cover"):
-            out.append(f'<section class="slide cover" id="{sid}"><div class="stage"><div class="band"></div><div class="top"><span class="logo" style="font-size:20px">Pam &amp; Sam</span><span>{p["date"]}</span></div>'
-                       f'<div class="grid"><div class="txt" style="margin-top:auto;align-self:end"><div class="kick">{p["kick"]}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1><p class="intro">{p["intro"]}</p><p class="hint">pijltjes of spatie om te bladeren · i voor de inhoud</p></div><div class="vis">{p["vis"]}</div></div></div></section>')
+            out.append(f'<section class="slide cover" id="{sid}"><div class="coverbg">{p["vis"]}</div><div class="stage"><div class="top"><span class="logo" style="font-size:20px">Pam &amp; Sam</span><span></span></div>'
+                       f'<div class="grid"><div class="txt" style="margin-top:auto;align-self:end"><div class="kick">{p["kick"]} · {p["date"]}</div><h1>{p["title"]}</h1><p class="intro">{p["intro"]}</p><p class="hint">pijltjes of spatie om te bladeren · i voor de inhoud</p></div><div></div></div></div></section>')
             toc.append((n,"Omslag","")); continue
         body=p.get("deck_body",p.get("body",""))
         vis=p.get("deck_vis",p.get("vis"))

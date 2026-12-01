@@ -133,6 +133,12 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 - **Papier en scherm krijgen elk een eigen systeem,** met dezelfde identiteit.
 - **Een presentatie is geen PDF op een scherm.** De dia laat zien wat je niet kunt zeggen; de rest vertelt de presentator.
 
+**8b. Controleren vóór je laat zien (verplicht)**
+- **Geen botsingen:** geen tekst over tekst, en geen lijn of vorm door tekst. Ook niet in illustraties, en ook niet in een andere uitvoer (PDF en presentatie hebben andere maten). Controleer dit automatisch op elke pagina. Komt de controle niet op nul, dan laat je het niet zien.
+- **Niets over de rand:** elke pagina en dia valt binnen haar vlak.
+- **Gemeten groottes:** het aantal lettergroottes dat werkelijk gerenderd wordt, inclusief labels in beelden.
+- **Uitlijning:** elk element staat op het raster. Een foto staat in een vlak met een reden, of loopt af tot de rand. Een los zwevend blok mag niet.
+
 **9. Eerst onderzoeken, dan toepassen**
 - Een principe dat je opschrijft, pas je toe en toets je op elke pagina.
 - Weet je niet precies wat een principe inhoudt, bestudeer het dan eerst bij de bron.
