@@ -14,7 +14,7 @@
 | 1. Intake — Business Snapshot | confirmed | 2026-11-24 | analyse/61-marktplan-1-momentopname.md (+ PDF) |
 | 2. Market Map | confirmed | 2026-11-25 | analyse/62-marktplan-2-marktkaart.md (+ PDF); case 63 (bewijs en stichting) |
 | 3. Positioning Architecture | confirmed | 2026-11-30 | analyse/66-marktplan-3-positionering.md (+ PDF); schetsen 64, 65 |
-| 4. Demand Plan | draft | | |
+| 4. Demand Plan | draft | | analyse/68-marktplan-4-vraag-creeren.md (+ PDF) |
 | 5. Roadmap + GTM Plan | not started | | |
 
 Statuses: `not started` / `draft` / `confirmed`
@@ -54,6 +54,9 @@ Statuses: `not started` / `draft` / `confirmed`
 - [assumption] O28 Werken spanning en rust samen bij HR; welke spanning landt? — bijhouden in gesprekken.
 - [missing-data] O30 Philips: letterlijke reactie, gesprekspartner, wat ze al hebben — vragen aan Pardo.
 - [missing-data] O29 Aantoonbare anonimiteit klaar vóór de pilot?
+- [decision] O31 Pardo (en Caren) als stem op LinkedIn?
+- [decision] O32 Pardo's eigen verhaal in het merk? (08)
+- [permission] O33 Prijzen van vergelijkbaar aanbod opzoeken zodra kosten bekend zijn?
 - [assumption] O14 Wie ziet Pardo als gebruiker en koper? — zijn beeld vastleggen, toetsen in stap 2. Zekerheid: middel.
 
 ## Connected sources
@@ -71,5 +74,6 @@ Statuses: `not started` / `draft` / `confirmed`
 - Onderscheid (63): de logische route versus wat binnen handbereik ligt. Stichting = aanvullend bewijs (zorgvuldigheid), kerngroep = bewijs dat het werkt.
 - Besluit ontwerper (29-11-2026): richten op organisaties; particulieren te moeilijk. Eerste verkoop via een betaalde pilot met launch partners (66, sectie 8).
 - Besluit ontwerper (1-12-2026): kleine pilot bij Carens praktijk of een andere praktijk uit de kennissenkring. Pitchversie voor Pardo geparkeerd; Philips niet in de pitch.
+- Bronnen stap 4 (1-12-2026): niets opgezocht, niets geschat (afspraak ontwerper). Netwerk naar HubSpot/Similarweb/Ahrefs opengezet; koppelingen verbinden nog niet in deze sessie en vragen login (Ahrefs/Similarweb betaald).
 - Fase: product eerst, nog geen marktbewijs. De eerste verkoop is ook het bewijs.
 - Nooit "therapie" naar buiten; geen verzonnen reviews.
