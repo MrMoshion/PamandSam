@@ -85,30 +85,58 @@ Presentaties, borden en voorstellen voor klanten maak je in de stijl van Studio.
 - **Prijzen in een voorstel:** eerst wat het kan opleveren, dan wat de klant krijgt, en dan pas de prijs. Splits werk uit in soorten werk, niet in dagen. Geef een scenario, geen terugverdiensom.
 
 ## 6c. Vormgevingsprincipes (toetsen bij elke keuze)
-Elke keuze in de vormgeving is een keuze, geen gewoonte. Deze principes komen uit het werk van vormgevers als Josef Müller-Brockmann (raster en ordening), Jan Tschichold (asymmetrische typografie, contrast van grootte), Massimo Vignelli (*The Vignelli Canon*: weinig maten, weinig letters, discipline), Robert Bringhurst (*The Elements of Typographic Style*), Karl Gerstner (ontwerpen als systeem), Wim Crouwel (witruimte als bouwmateriaal) en Edward Tufte (elk element moet iets tonen).
+Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is een keuze, geen gewoonte. De achtergrond, met bronnen, staat in analyse 73 en 72 van Pam & Sam. Werk een ontwerp in deze volgorde af, en toets het op elk punt voordat je het laat zien.
 
-**Hiërarchie: de lezer ziet eerst wat het belangrijkst is.** Dit is geen regel om letterlijk "groot boven klein" te zetten. Het gaat om de leesvolgorde die je ontwerpt.
-- **Eén ingang per pagina.** Bepaal vóór het ontwerpen wat de lezer als eerste, als tweede en als derde moet zien. Op een pagina over de belofte is dat de belofte, niet de titel of de illustratie.
-- **Contrast moet duidelijk zijn.** Twee maten die bijna gelijk zijn, geven onrust en geen ordening (Tschichold, Bringhurst). Kies weinig maten met duidelijke stappen (Vignelli).
-- **Gebruik zo weinig mogelijk middelen tegelijk.** Grootte, gewicht, positie, witruimte, kleur en markering zijn elk een middel. Eén of twee volstaan. Als alles benadrukt is, is niets benadrukt.
-- **Witruimte is een middel, geen restruimte.** Wat belangrijk is, krijgt ruimte om zich heen (Crouwel, Müller-Brockmann).
-- **Nabijheid ordent.** Wat bij elkaar hoort, staat bij elkaar; wat los staat, is iets anders.
-- **Beeld en tekst concurreren niet.** Per pagina is er één held. Is de boodschap de held, dan ondersteunt het beeld. Een sterk beeld mag de hoofdboodschap niet overstemmen.
-- **Een schaal, geen losse maten** (Bringhurst: "don't compose without a scale"). Kies per document drie groottes die samenhangen, met grote sprongen ertussen. Een verschil van één of twee punten maakt geen hiërarchie (Vignelli: één of twee groottes; Müller-Brockmann: één voor koppen, één voor tekst).
-- **Regels mogen gebroken worden, maar verantwoord.** Een uitzondering heeft een functie die je kunt benoemen. "Mooier" is geen functie.
-- **Eerst onderzoeken, dan toepassen.** Een principe dat je opschrijft, pas je ook toe en toets je op elke pagina. Weet je niet precies wat een vormgevingsprincipe inhoudt, bestudeer het dan eerst bij de bron, voordat je het gebruikt.
-- **De knijptoets.** Knijp je ogen half dicht: wat je dan nog ziet, is wat de lezer als eerste leest. Klopt dat niet met de bedoeling, dan klopt de hiërarchie niet.
+**1. Idee en lezer**
+- Eerst begrijpen wat er gezegd moet worden, voor wie, en wat niemand in de briefing noemde (Bierut). Dan pas vorm.
+- Een ontwerp werkt op drie lagen: wat het zegt, hoe het in elkaar zit, en of het werkt bij de lezer (Vignelli). Faalt één laag, dan faalt het ontwerp.
+- **De lezer is een denker.** Studio.Edu behandelt de lezer zoals Pam & Sam de gebruiker: leg niet uit wat hij al begrijpt, zeg het één keer, gebruik concrete woorden, en formuleer zelfverzekerd wat we weten (besluit ontwerper, 2 december 2026).
 
-**Beeld en bijschrift.**
-- **Elke toevoeging is een keuze.** Een label in een illustratie staat er alleen als de lezer het beeld zonder dat label niet begrijpt (Tufte: alles wat niets toont, weg). Begrijpt de lezer het beeld al, laat de tekst dan weg. Begrijpt hij het niet, zet dan alleen het woord dat ontbreekt.
-- **Een beeldidee legt iets uit.** Elk beeld komt voort uit wat er al in het verhaal staat. Een metafoor die uit het niets komt, is versiering.
+**2. Systeem**
+- Ontwerp per document een programma, geen losse pagina's (Gerstner): raster, marges, drie groottes, weinig letters, kleuren met een vaste betekenis, en één beeldtaal.
+- Herken je het zonder logo? Dan is het een systeem.
+- Regels mogen gebroken worden, maar verantwoord: een uitzondering heeft een functie die je benoemt. "Mooier" is geen functie.
 
-**De lezer als denker.** Studio.Edu behandelt de lezer zoals Pam & Sam de gebruiker behandelt: als iemand die zelf nadenkt (besluit ontwerper, 2 december 2026).
-- **Leg niet uit wat de lezer al begrijpt.** Geen zinnen die vertellen hoe je de pagina moet lezen, en geen uitleg onder een titel die al duidelijk is.
-- **Zeg het één keer.** Herhaling onderschat de lezer. Een voorwaarde die bekend is, noem je kort en op één plek.
-- **Concrete woorden boven vage.** "Koffie" in plaats van "kleine bijeenkomsten", "een sectie op de website" in plaats van "een pagina voor organisaties", en geen titels als "de open plek" die de lezer moet ontcijferen.
-- **Zelfverzekerd.** Formuleer krachtig wat we weten. Twijfel hoort bij wat echt open is, en staat dan bij de open vragen.
-- **Geen kinderachtige beelden.** Een beeld mag een voorwaarde niet groter maken dan zij is.
+**3. Compositie en ruimte**
+- **Raster:** kies een raster en zet alles erop (Müller-Brockmann, Crouwel). Het raster bepaalt waar een element staat, niet de intuïtie.
+- **Marges zijn verhoudingen,** geen restruimte (de klassieke bladspiegel: 2:3:4:6).
+- **Afstand en gelijkenis dragen betekenis** (Gestalt): wat dichtbij staat of op elkaar lijkt, hoort bij elkaar. Plaats niets toevallig.
+- **Witruimte is bouwmateriaal.** Wat belangrijk is, krijgt ruimte. Absence is important (Karel Martens).
+- **Ritme en volgorde:** een document is een reeks, met momenten van rust en van dichtheid.
+
+**4. Hiërarchie**
+- **Eén ingang per pagina.** Ontwerp de leesvolgorde: wat ziet de lezer eerst, dan, en daarna?
+- **Contrast moet duidelijk zijn.** Een verschil van één of twee punten maakt geen hiërarchie (Tschichold, Bringhurst).
+- **Gebruik zo weinig mogelijk middelen tegelijk:** grootte, gewicht, plaats, witruimte, kleur, markering. Als alles benadrukt is, is niets benadrukt.
+- **Beeld en tekst concurreren niet.** Per pagina is er één held.
+- **De knijptoets:** knijp je ogen half dicht; wat je dan ziet, leest de lezer eerst.
+
+**5. Typografie**
+- **Typografie dient de inhoud** (Bringhurst, Warde). Laat de letter alleen spreken als dat een keuze is.
+- **Een schaal, geen losse maten:** drie groottes per document, gekozen voor dat document, met grote sprongen ertussen (Bringhurst §3.1.1, Vignelli, Müller-Brockmann). Binnen een grootte orden je met letter, kleur of plaats.
+- **Regellengte** 45 tot 75 tekens, ideaal 66 (Bringhurst §2.1.2). In kolommen 40 tot 50.
+- **Weinig letters,** met een rol per letter.
+- **Het detail:** echte aanhalingstekens („…”), een streepje tussen getallen (1–10), tabelcijfers in kolommen, afbreken in smalle kolommen, geen losse regels boven- of onderaan een kolom (weeskinderen en hoerenjongen), geen los woord op de laatste regel (Hochuli).
+
+**6. Kleur**
+- **Kleur is relatief** (Albers): toets haar naast haar buren, niet los.
+- **Eén kleur, één betekenis,** door het hele document.
+- **Contrast is een eis** (WCAG 2.2): tekst 4,5:1, grote tekst 3:1, en lijnen en vormen die nodig zijn om een beeld te begrijpen 3:1 tegen hun achtergrond.
+
+**7. Beeld en informatie**
+- **Elk element toont iets** (Tufte). Wat niets toont, gaat weg.
+- **Weglaten is lesgeven** (Neurath). Een label staat er alleen als de lezer het beeld zonder dat label niet begrijpt.
+- **Eén beeldtaal per document.** Een beeldidee komt voort uit het verhaal. Een metafoor uit het niets is versiering.
+- **Geen kinderachtige beelden.** Een beeld mag iets niet groter maken dan het is.
+
+**8. Medium**
+- **Papier en scherm krijgen elk een eigen systeem,** met dezelfde identiteit.
+- **Een presentatie is geen PDF op een scherm.** De dia laat zien wat je niet kunt zeggen; de rest vertelt de presentator.
+
+**9. Eerst onderzoeken, dan toepassen**
+- Een principe dat je opschrijft, pas je toe en toets je op elke pagina.
+- Weet je niet precies wat een principe inhoudt, bestudeer het dan eerst bij de bron.
+- Zeg wat uit een bron komt en wat uit eigen kennis.
 
 ## 6. Rolverdeling en eerlijkheid
 - **Claude verbreedt:** onderzoek, schetsen, richtingen, uitwerking. **De ontwerper kiest:** smaak en oordeel. **De klant en echte gebruikers corrigeren.**
