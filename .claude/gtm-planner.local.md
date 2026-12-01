@@ -14,7 +14,7 @@
 | 1. Intake — Business Snapshot | confirmed | 2026-11-24 | analyse/61-marktplan-1-momentopname.md (+ PDF) |
 | 2. Market Map | confirmed | 2026-11-25 | analyse/62-marktplan-2-marktkaart.md (+ PDF); case 63 (bewijs en stichting) |
 | 3. Positioning Architecture | confirmed | 2026-11-30 | analyse/66-marktplan-3-positionering.md (+ PDF); schetsen 64, 65 |
-| 4. Demand Plan | not started | | |
+| 4. Demand Plan | draft | | |
 | 5. Roadmap + GTM Plan | not started | | |
 
 Statuses: `not started` / `draft` / `confirmed`
@@ -70,5 +70,6 @@ Statuses: `not started` / `draft` / `confirmed`
 - Vaste peiler van de ontwerper: vraag bij elke groep wat ze nu doen zonder Pam & Sam.
 - Onderscheid (63): de logische route versus wat binnen handbereik ligt. Stichting = aanvullend bewijs (zorgvuldigheid), kerngroep = bewijs dat het werkt.
 - Besluit ontwerper (29-11-2026): richten op organisaties; particulieren te moeilijk. Eerste verkoop via een betaalde pilot met launch partners (66, sectie 8).
+- Besluit ontwerper (1-12-2026): kleine pilot bij Carens praktijk of een andere praktijk uit de kennissenkring. Pitchversie voor Pardo geparkeerd; Philips niet in de pitch.
 - Fase: product eerst, nog geen marktbewijs. De eerste verkoop is ook het bewijs.
 - Nooit "therapie" naar buiten; geen verzonnen reviews.

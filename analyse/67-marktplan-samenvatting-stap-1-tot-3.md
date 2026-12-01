@@ -70,7 +70,7 @@ Urgentie werkt het best als HR haar zelf ontdekt.
 - Drie maanden, met 20 tot 50 medewerkers per organisatie, op vrijwillige basis.
 - Deze pilot bewijst twee dingen: dat het de werknemer helpt, en dat een werkgever ervoor wil betalen.
 
-**De kleine pilot: Carens praktijk,** als zij wil
+**De kleine pilot: een praktijk,** Carens praktijk of een andere uit de kennissenkring
 - Een kennismaking van vijf vragen, waarna een twijfelaar een afspraak kan maken.
 - Snel en dichtbij, zodat we vreemden het product zien gebruiken.
 
@@ -96,4 +96,4 @@ Urgentie werkt het best als HR haar zelf ontdekt.
 2. Wat één gebruiker per maand aan AI kost.
 3. Wanneer hij het geslaagd vindt: kostendekkend, winstgevend, of iets anders.
 4. Wat er bij Philips letterlijk gezegd werd, en tegen wie.
-5. Wat Caren vindt van de kennismaking voor haar praktijk.
+5. Welke praktijk de kleine pilot doet: die van Caren, of een andere uit de kennissenkring.
