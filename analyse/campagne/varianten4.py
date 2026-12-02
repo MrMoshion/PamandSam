@@ -19,23 +19,27 @@ CSS = """
 FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..500&family=Courier+Prime&family=Hanken+Grotesk:wght@300;400&display=swap">'
 
 def beeld(id, vel, invoer):
-    # Het gesprek begint op y0. Met invoer is het blok hoger, dus het begint wat eerder.
-    y0 = 300 if invoer else 380
-    L = 214
+    # Eén linkerlijn (X) voor alles: logo, tijd, gesprek en slogan. Afstanden in stappen van 8.
+    # Label 20 op regel 24, tekst 34 op regel 44. Label naar tekst 8, tussen beurten 48, na de tijd 48.
+    X = 144
+    y0 = 224  # gelijk in de hele reeks, ruim boven het raamkozijn
     h = []
-    if vel:
-        hoogte = 600 if invoer else 410
-        h.append(f'<div class="abs" style="left:150px;top:{y0 - 64}px;width:780px;height:{hoogte}px;background:rgba(247,247,244,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)"></div>')
-    h.append(f'<div class="abs t mono ink" style="left:{L}px;top:{y0}px;font-size:20px">08:10</div>')
-    h.append(f'<div class="abs t mono ink" style="left:{L}px;top:{y0 + 56}px;font-size:20px">(01) Jij</div>')
-    h.append(f'<p class="abs t sans ink" style="left:{L}px;top:{y0 + 92}px;font-size:34px;line-height:1.3">Ik zie op tegen&nbsp;vandaag.</p>')
-    h.append(f'<div class="abs t mono ink" style="left:{L}px;top:{y0 + 192}px;font-size:20px"><span style="background:var(--pambtn);padding:1px 6px;margin-left:-6px">(02) Pam</span></div>')
-    h.append(f'<p class="abs t serif" style="left:{L}px;top:{y0 + 228}px;width:652px;font-size:34px;line-height:1.3;color:var(--soft)">Waar zie je het meest tegen&nbsp;op?</p>')
+    lab = 'font-size:20px;line-height:24px'
+    txt = 'font-size:34px;line-height:44px'
+    y = y0
+    h.append(f'<div class="abs t mono ink" style="left:{X}px;top:{y}px;{lab}">08:10</div>'); y += 24 + 48
+    h.append(f'<div class="abs t mono ink" style="left:{X}px;top:{y}px;{lab}">(01) Jij</div>'); y += 24 + 8
+    h.append(f'<p class="abs t sans ink" style="left:{X}px;top:{y}px;{txt}">Ik zie op tegen&nbsp;vandaag.</p>'); y += 44 + 48
+    h.append(f'<div class="abs t mono ink" style="left:{X}px;top:{y}px;{lab}"><span style="background:var(--pambtn);box-shadow:-6px 0 0 var(--pambtn),6px 0 0 var(--pambtn)">(02) Pam</span></div>'); y += 24 + 8
+    h.append(f'<p class="abs t serif" style="left:{X}px;top:{y}px;width:656px;{txt};color:var(--soft)">Waar zie je het meest tegen&nbsp;op?</p>'); y += 44 + 48
     if invoer:
-        h.append(f'<div class="abs t sans" style="left:{L}px;top:{y0 + 352}px;width:652px;font-size:34px;color:#6E7069;border-bottom:1px solid var(--ink);padding-bottom:14px">Schrijf hier<span style="display:inline-block;width:2px;height:34px;background:#8E92D6;vertical-align:-6px;margin-left:4px;box-shadow:0 0 10px #8E92D6"></span></div>')
-        h.append(f'<div class="abs t mono ink" style="right:{L}px;top:{y0 + 452}px;font-size:20px;background:var(--pambtn);padding:14px 24px">Verstuur</div>')
-    h.append('<div class="abs t logo ink" style="right:152px;top:66px;font-size:28px">Pam &amp; Sam</div>')
-    h.append('<p class="abs t sans licht mid" style="top:1100px;font-size:40px;line-height:1.2">Pam &amp; Sam is er altijd, en eerder.</p>')
+        h.append(f'<div class="abs t sans" style="left:{X}px;top:{y}px;width:656px;{txt};color:#6E7069;border-bottom:1px solid var(--ink);padding-bottom:16px">Schrijf hier<span style="display:inline-block;width:2px;height:34px;background:#8E92D6;vertical-align:-6px;margin-left:4px;box-shadow:0 0 10px #8E92D6"></span></div>'); y += 44 + 16 + 48
+        h.append(f'<div class="abs t mono ink" style="left:{X + 656}px;top:{y}px;transform:translateX(-100%);{lab};background:var(--pambtn);padding:14px 24px">Verstuur</div>'); y += 52 + 48
+    # Het vel: 48 rondom het gesprek, de linkerkant van de tekst blijft op X.
+    if vel:
+        h.insert(0, f'<div class="abs" style="left:{X - 48}px;top:{y0 - 48}px;width:{656 + 96}px;height:{y - 48 - y0 + 96}px;background:rgba(247,247,244,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)"></div>')
+    h.append(f'<div class="abs t logo ink" style="left:{X}px;top:96px;font-size:28px;padding:0">Pam &amp; Sam</div>')
+    h.append(f'<p class="abs t sans licht" style="left:{X}px;top:1096px;font-size:40px;line-height:48px">Pam &amp; Sam is er altijd, en eerder.</p>')
     return f'<section class="beeld" id="{id}">' + "".join(h) + '</section>'
 
 html = (f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>Varianten beeld 1, ronde 4</title>{FONTS}<style>{CSS}</style></head><body>'

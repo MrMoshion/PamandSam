@@ -150,19 +150,32 @@ Bestanden: `campagne/variant-v5a.png` tot en met `variant-v5d.png` en `variant-v
 
 # Vierde ronde: variaties op V9
 
-*2 december 2026. Op verzoek van Edu: V9 zonder het witte vel, alleen de tekst, en dan ook zonder "Schrijf hier" en "Verstuur". Bij alle drie staat de tijd in het gesprek, en de slogan staat iets hoger (van 1188 naar 1100).*
+*2 december 2026. Op verzoek van Edu: V9 zonder het witte vel, alleen de tekst, en dan ook zonder "Schrijf hier" en "Verstuur". Bij alle drie staat de tijd in het gesprek, en de slogan staat iets hoger.*
 
-Bestanden: `campagne/variant-v9.png` (bijgewerkt), `variant-v9a.png` en `variant-v9b.png`, gebouwd met `campagne/varianten4.py`.
+*Herzien na kritiek van Edu: "de uitlijning is kut, het lijkt of het beeld scheef staat". Dat klopte. Er waren drie assen die nergens op aansloten: het gesprek op x 214, het logo rechts en de slogan gecentreerd.*
 
+Bestanden: `campagne/variant-v9.png`, `variant-v9a.png` en `variant-v9b.png`, gebouwd met `campagne/varianten4.py`. De uitlijning is gemeten met `campagne/lijn.js`.
+
+## Het systeem
+- **Eén linkerlijn op x 144** voor alles: het logo, de tijd, het gesprek en de slogan. Gemeten aan de letters zelf, niet aan het vak. De markering achter "(02) Pam" hangt 6 px buiten de lijn, zodat de letters op de lijn blijven, zoals op de site.
+- **Eén rechterkant:** "Verstuur" sluit aan op het einde van de invoerlijn (x 800).
+- **Ruimte in stappen van 8:**
+  - label 20 op een regel van 24;
+  - tekst 34 op een regel van 44;
+  - van label naar tekst 8, tussen beurten 48, na de tijd 48.
+- **Dezelfde hoogte in de hele reeks:** het gesprek begint in alle drie op y 224, ruim boven het raamkozijn. Eerder raakten de invoerlijn en de knop het kozijn.
+- **Het vel (V9)** ligt 48 rondom het gesprek, zodat de tekst op de lijn blijft.
+- **De slogan** staat op y 1096, links op dezelfde lijn.
+
+## De drie
 - **V9, met vel en invoer:** het schermbeeld. Het is duidelijk een product, en het minst een foto.
-- **V9a, zonder vel, met invoer:** het gesprek staat in de mist van het raam. De invoerregel en de knop zeggen nog steeds: jij bent aan de beurt.
-- **V9b, zonder vel en zonder invoer:** alleen de twee beurten. Dit is het stilst en het dichtst bij V5: het gesprek als ondertitel, maar dan in de vorm van de site.
-
-**De tijd** staat boven de eerste beurt, als het begin van het gesprek. Daardoor is het tijdstip deel van het gesprek, en niet meer een label op het beeld.
+- **V9a, zonder vel, met invoer:** het gesprek staat in de mist. De invoerregel en de knop zeggen: jij bent aan de beurt.
+- **V9b, zonder vel en zonder invoer:** alleen de twee beurten. Dit is het stilst, het gesprek als ondertitel in de vorm van de site.
 
 ## Gecontroleerd
-- Marges en overlap in orde, en drie groottes per beeld (40, 34, 20).
+- **Uitlijning:** de letters beginnen bij alle drie op x 144. Alleen "Verstuur" niet, en die sluit rechts aan.
+- **Marges en overlap:** in orde, met drie groottes per beeld (40, 34, 20).
 - **Contrast** op het zwakste punt:
-  - V9: 13,4:1 op het vel;
-  - V9a en V9b: 6,2:1 of hoger op de mist (Pams vraag in de zachte inktkleur is het zwakst);
-  - de slogan: 4,9:1 (grote tekst).
+  - V9: 13,6:1 op het vel;
+  - V9a en V9b: 7,0:1 of hoger op de mist;
+  - de slogan: 4,8:1 (grote tekst).
