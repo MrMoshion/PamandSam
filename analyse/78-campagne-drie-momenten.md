@@ -34,23 +34,23 @@ Eén dag, drie momenten. Op elk moment staat de zin die niet hardop gezegd wordt
 - per beeld precies drie groottes;
 - geen los kort woord op de laatste regel.
 
-## De foto's: prompts voor ChatGPT
-Gebruik voor alle drie dezelfde stijlregels, zodat het één reeks wordt. Zet de foto's daarna als `foto-1.jpg`, `foto-2.jpg` en `foto-3.jpg` in `analyse/campagne/`, en draai `python3 campagne.py` en `node shoot.js`. Dan komen ze vanzelf in de beelden.
+## De foto's: prompts voor ChatGPT (herzien op verzoek van Edu)
+Voeg bij elke prompt de bloemfoto uit de huisstijl toe als referentie. Het gaat om het gevoel, niet om het onderwerp. De foto's suggereren het moment met licht, ruimte en een paar dingen, en laten het niet letterlijk zien. Zet ze daarna als `foto-1.jpg`, `foto-2.jpg` en `foto-3.jpg` in `analyse/campagne/`.
 
-**Stijl, voor elke prompt:**
-> Documentary photograph, eye level, natural daylight or soft practical light, calm and quiet, muted colours (soft sand, sage green, warm grey), no saturated colours, no cinematic glow, no lens flare, no filters. The same person in all three images: around forty, short dark hair, navy knitted sweater, grey wool coat. Seen from the side or slightly from behind, face not in close-up. No phone screen glowing, no tears, no head in hands. Plenty of empty space in the upper half. Landscape 4:3. No text in the image.
+**Stijl, plak dit boven elke prompt:**
+> Use the attached photo only as a reference for mood, softness, light and colour, not for its subject. Create a quiet, still photograph with the same feeling: soft diffuse light, a muted palette of sage, sand and warm grey, low contrast, matte, a fine natural grain, lots of calm empty space. Minimal and understated, like a still life. Suggest the moment rather than show it: a few objects, a trace of a person at most, no faces, no drama. No saturated colours, no glow, no lens flare, no text. Landscape, 4:3.
 
-**Foto 1, 08:10:**
-> Early morning in a Dutch commuter train. The person sits by the window, coat on, bag on lap, looking out at flat green fields in soft morning light. Other seats mostly empty.
+**Foto 1, 08:10, het begin van de dag:**
+> Morning. A train window with soft, pale light falling in, the blurred suggestion of flat fields outside. On the seat, the sleeve of a grey wool coat and the edge of a bag. Stillness before the day begins.
 
-**Foto 2, 14:30:**
-> An office corridor after a meeting. The person stands alone near a window at the end of a quiet corridor, a notebook in one hand, looking outside. A meeting room door behind them is just closing.
+**Foto 2, 14:30, na een overleg:**
+> Afternoon. A quiet corridor wall in soft daylight, the shadow of a door that has just closed. A closed notebook lies on a narrow windowsill. The feeling of something left unsaid.
 
-**Foto 3, 21:40:**
-> Evening at home, a simple kitchen table with one lamp on. The person sits alone at the table, sweater on, a mug of tea, the dishes done. Dark window behind, warm but low light, the rest of the room quiet.
+**Foto 3, 21:40, thuis:**
+> Evening. A simple kitchen table, one small lamp giving a soft, low light. A single mug of tea, a chair pulled back slightly. The rest of the room falls away into calm, muted shade. Quiet, not lonely.
 
 ## Kritische lezing
 - **Het gaat vooral over werk.** Dat past bij werkgevers als koper, maar het derde moment (thuis) laat zien dat het verder gaat dan het werk.
-- **21:40 mag geen crisis worden.** Daarom staan er een kop thee en een afgewassen keuken in: rust, geen nood.
+- **21:40 mag geen crisis worden.** Daarom staan er een kop thee en een zacht licht in: rust, geen nood.
 - **Gegenereerde foto's zijn voor de schets.** Voor de echte campagne zijn echte foto's beter: de huisstijl wil niets kunstmatigs.
 - **De zinnen zijn nu van ons.** Of mensen ze zo zeggen, kunnen we toetsen in de pilot, met de eigen woorden van medewerkers.
