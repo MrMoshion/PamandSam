@@ -179,3 +179,19 @@ Bestanden: `campagne/variant-v9.png`, `variant-v9a.png` en `variant-v9b.png`, ge
   - V9: 13,6:1 op het vel;
   - V9a en V9b: 7,0:1 of hoger op de mist;
   - de slogan: 4,8:1 (grote tekst).
+
+## V9b in vijf hoogtes
+*Op verzoek van Edu. Alles staat op dezelfde linkerlijn, met hetzelfde ritme. Alleen de beginhoogte van het gesprek en de hoogte van de slogan veranderen, in stappen van 8. Bestanden: `campagne/variant-h1.png` tot en met `variant-h5.png`, gebouwd met `campagne/varianten5.py`.*
+
+| | Gesprek vanaf | Slogan | Wat het doet |
+|---|---|---|---|
+| H1 | 272 | 1048 | Zoals nu. Het gesprek staat in het lichte deel van het glas. |
+| H2 | 176 | 1048 | Hoog. Het gesprek sluit aan op het logo, en het glas eronder is leeg. Er is de meeste lucht. |
+| H3 | 368 | 1048 | Op de horizon. Pams vraag ligt op de overgang van mist naar groen. Het gesprek en het landschap worden één. |
+| H4 | 272 | 1192 | De slogan op de ondermarge. Er is de grootste afstand tussen het gesprek en de slogan, en de slogan wordt een afzender. |
+| H5 | 368 | 1000 | Alles naar elkaar toe. Het gesprek staat laag en de slogan direct onder het kozijn. Het is het meest één blok. |
+
+**Gecontroleerd:**
+- alles staat op x 144, met marges en overlap in orde;
+- het contrast in het gesprek is 7,7:1 of hoger;
+- de slogan: 5,2:1 bij H4 (de donkerste plek) en 4,5:1 bij H5, precies op de norm, omdat hij daar op het lichtere kozijn staat.
