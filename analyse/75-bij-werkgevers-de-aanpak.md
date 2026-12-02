@@ -74,3 +74,11 @@ Akkoord van Edu op de punten van de controle.
 **De prijs** volgt uit de kosten. Edu en Pardo stellen hem vast.
 
 **Nieuw: een voorstel voor wanneer de pilot geslaagd is.** Drempels voor gebruik, terugkomen, waardering, afronden, veiligheid en de werkgever. Edu en Pardo stellen ze vast.
+
+## Toegevoegd: de campagne (2 december 2026)
+Nieuwe pagina 15, "Eén dag, drie momenten", na de routekaart, bij route 3 ("De propositie vertellen"). Op de pagina staan:
+- het eerste campagnebeeld (08:10, variant X2 uit analyse 79);
+- de drie momenten met de zin en de vraag;
+- de notitie dat het een schets is, met een foto die met AI is gemaakt.
+
+De presentatie heeft nu 18 slides. De PDF en de offline zip zijn opnieuw gemaakt en gecontroleerd, ook zonder internet.

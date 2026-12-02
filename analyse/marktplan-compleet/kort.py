@@ -3,6 +3,8 @@ OV=[r for r in _OV if r[0] not in ('O16','O17','O15','O19')]
 import ill2
 from img import IMG
 from figs import fig
+import base64 as _b64, os as _os
+CAMP="data:image/jpeg;base64,"+_b64.b64encode(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),"foto","campagne-0810.jpg"),"rb").read()).decode()
 
 K=[]
 K.append(dict(cover=True,date="december 2026",kick="Pam &amp; Sam bij werkgevers",title="Pam &amp; Sam is er<br>altijd, en eerder",
@@ -86,6 +88,10 @@ K.append(dict(id="daarna",label="daarna",kick="Na de pilot",title="Van bewijs na
 K.append(dict(id="routekaart",label="de routekaart",kick="Vier routes naar klanten",title="De routekaart",vis=ill2.routes(), deck_vis=ill2.routes(True),
   body=rows([("1","r1","Netwerk","",H("eerste 90 dagen")),("2","r2","Doorverwijzing","","na de pilot"),("3","r3","De propositie vertellen","Er ontbreekt een plek vóór de hulp, en Pam &amp; Sam is die plek. Dat vertellen we, onder meer op LinkedIn.",H("vanaf week 6")),("4","r4","Partners","","maand 9 tot 12")]),
   deck_body=rows([("1","r1","Netwerk","",H("eerste 90 dagen")),("2","r2","Doorverwijzing","","na de pilot"),("3","r3","De propositie vertellen","Er ontbreekt een plek vóór de hulp, en Pam &amp; Sam is die plek.",H("vanaf week 6")),("4","r4","Partners","","maand 9 tot 12")])+'<p class="hint">Wijs een halte aan voor uitleg.</p>'))
+
+K.append(dict(id="campagne",label="de campagne",kick="De propositie vertellen",title="Eén dag, drie momenten",
+  vis=fig(CAMP,"Een treinraam in de ochtendmist. Erop het gesprek: Ik zie op tegen vandaag. Pam: Waar zie je het meest tegen op?","Het eerste beeld: 08:10.",cls="poster"),
+  body=table(["Moment","De zin","De vraag"],[["08:10","Ik zie op tegen vandaag.","Pam: Waar zie je het meest tegen op?"],["14:30","Ik had iets moeten zeggen.","Sam: Wat had je willen zeggen?"],["21:40","Ik weet het even niet.","Pam: Wat weet je wél?"]],["16%","38%","46%"])+'<p class="note">Een schets. De foto is gemaakt met AI; voor de campagne gebruiken we echte foto’s.</p>'))
 
 K.append(dict(id="eerst",label="de eerste 90 dagen",kick="Wat we eerst doen",title="Zes stappen in 90 dagen",
   body=table(["","Resultaat","Wie","Wanneer","Edu","Pardo"],AANPAK,["4%","46%","17%","11%","9%","13%"])+'<p class="note">Uren. Een begroting, geen meting. Het bouwwerk begroten we apart; externe kosten staan er niet in.</p>'))

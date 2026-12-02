@@ -56,6 +56,7 @@ p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .fig.shot img{outline:1px solid rgba(34,35,33,.16);outline-offset:0}
 .cap{font-family:var(--mono);font-size:var(--s);color:var(--ink);margin-top:2mm}
 .fig.small{max-width:var(--m6)}
+.fig.poster{max-width:calc(5 * var(--col) + 4 * var(--g))}
 .fig.small img{max-height:32mm;object-fit:cover;object-position:center 30%}
 /* Uitzondering met functie: de omslag is de ingang van het hele document. 64 = 40 x 1,6. */
 .cover h1{font-size:64px;line-height:1.02}
