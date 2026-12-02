@@ -135,6 +135,16 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 - **Papier en scherm krijgen elk een eigen systeem,** met dezelfde identiteit.
 - **Een presentatie is geen PDF op een scherm.** De dia laat zien wat je niet kunt zeggen; de rest vertelt de presentator.
 
+**8a. Uit de IBM Design Language** (analyse 74 van Pam & Sam)
+- **Eén basiseenheid onder alle maten.** Afstanden, marges, goten, rijen: veelvouden van één eenheid (op scherm 8 px: 8, 16, 24, 32, 48, 64). Op papier kies je de eenheid naar de leesafstand.
+- **Productief en expressief in één systeem.** Een rustige stand voor de inhoud, en een expressieve stand voor momenten die mogen spreken. De lopende tekst blijft gelijk; alleen koppen en beeld verschillen.
+- **Regelafstand hangt af van grootte en lengte.** Lange alinea's krijgen meer regelafstand dan korte.
+- **Iconen als familie:** op een raster, één lijndikte, één hoekafronding, één kleur. Iconen en illustraties delen hun lijndikte.
+- **Illustraties:** één idee per beeld, niets decoratiefs, weinig kleuren, en hooguit vier lijndiktes.
+- **Foto's** geven context en voegen diepte toe. Niets kunstmatigs, en geen herhaling van wat de lezer al weet.
+- **Data:** trouw aan de cijfers, de boodschap in één oogopslag, categorische kleuren zonder volgorde, een reeks van licht naar donker voor wat wel een volgorde heeft.
+- **Beweging:** productief (snel, voor gewone handelingen) en expressief (spaarzaam, voor belangrijke momenten).
+
 **8b. Controleren vóór je laat zien (verplicht)**
 - **Geen botsingen:** geen tekst over tekst, en geen lijn of vorm door tekst. Ook niet in illustraties, en ook niet in een andere uitvoer (PDF en presentatie hebben andere maten). Controleer dit automatisch op elke pagina. Komt de controle niet op nul, dan laat je het niet zien.
 - **Niets over de rand:** elke pagina en dia valt binnen haar vlak.
