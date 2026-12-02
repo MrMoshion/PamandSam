@@ -145,3 +145,24 @@ Bestanden: `campagne/variant-v5a.png` tot en met `variant-v5d.png` en `variant-v
 ## Kritische lezing
 - **V5a en V9 kunnen samen een reeks worden:** V5a voor de feed en V9 voor wie doorklikt.
 - **Zonder huisstijl wint het gevoel, maar verliest het merk.** De toets "herken je het zonder logo?" halen V5c en V5d niet.
+
+---
+
+# Vierde ronde: variaties op V9
+
+*2 december 2026. Op verzoek van Edu: V9 zonder het witte vel, alleen de tekst, en dan ook zonder "Schrijf hier" en "Verstuur". Bij alle drie staat de tijd in het gesprek, en de slogan staat iets hoger (van 1188 naar 1100).*
+
+Bestanden: `campagne/variant-v9.png` (bijgewerkt), `variant-v9a.png` en `variant-v9b.png`, gebouwd met `campagne/varianten4.py`.
+
+- **V9, met vel en invoer:** het schermbeeld. Het is duidelijk een product, en het minst een foto.
+- **V9a, zonder vel, met invoer:** het gesprek staat in de mist van het raam. De invoerregel en de knop zeggen nog steeds: jij bent aan de beurt.
+- **V9b, zonder vel en zonder invoer:** alleen de twee beurten. Dit is het stilst en het dichtst bij V5: het gesprek als ondertitel, maar dan in de vorm van de site.
+
+**De tijd** staat boven de eerste beurt, als het begin van het gesprek. Daardoor is het tijdstip deel van het gesprek, en niet meer een label op het beeld.
+
+## Gecontroleerd
+- Marges en overlap in orde, en drie groottes per beeld (40, 34, 20).
+- **Contrast** op het zwakste punt:
+  - V9: 13,4:1 op het vel;
+  - V9a en V9b: 6,2:1 of hoger op de mist (Pams vraag in de zachte inktkleur is het zwakst);
+  - de slogan: 4,9:1 (grote tekst).
