@@ -83,7 +83,7 @@ Nieuwe pagina 15, na de routekaart, bij route 3 ("De propositie vertellen").
   - het gat;
   - wat Pam & Sam is;
   - hoe we het vertellen: een schets voor een campagne (één dag, drie momenten), waar we nog niet aan vastzitten.
-- **Daarbij** het eerste campagnebeeld (08:10, variant X2 uit analyse 79), met de notitie dat het een schets is, met een foto die met AI is gemaakt.
+- **Daarbij** het eerste campagnebeeld (08:10, variant X2 uit analyse 79). Op verzoek van Edu staat er niet bij dat de foto met AI is gemaakt.
 - **Op de slide** zijn de rijen korter, zodat alles past. In het document staat de volledige tekst.
 
 De presentatie heeft 18 slides. De PDF en de offline zip zijn opnieuw gemaakt en gecontroleerd, ook zonder internet.
