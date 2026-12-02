@@ -89,16 +89,16 @@ K.append(dict(id="routekaart",label="de routekaart",kick="Vier routes naar klant
   body=rows([("1","r1","Netwerk","",H("eerste 90 dagen")),("2","r2","Doorverwijzing","","na de pilot"),("3","r3","De propositie vertellen","Er ontbreekt een plek vóór de hulp, en Pam &amp; Sam is die plek. Dat vertellen we, onder meer op LinkedIn.",H("vanaf week 6")),("4","r4","Partners","","maand 9 tot 12")]),
   deck_body=rows([("1","r1","Netwerk","",H("eerste 90 dagen")),("2","r2","Doorverwijzing","","na de pilot"),("3","r3","De propositie vertellen","Er ontbreekt een plek vóór de hulp, en Pam &amp; Sam is die plek.",H("vanaf week 6")),("4","r4","Partners","","maand 9 tot 12")])+'<p class="hint">Wijs een halte aan voor uitleg.</p>'))
 
-K.append(dict(id="campagne",label="de propositie",kick="De propositie vertellen",title="Werkgevers helpen wie om hulp vraagt.<br>Pam &amp; Sam is er voor iedereen daarvóór.",
+K.append(dict(id="campagne",label="de propositie",kick="De propositie vertellen",title="Pam &amp; Sam is er voor iedereen, vóór de hulp",
   vis=fig(CAMP,"Een treinraam in de ochtendmist. Erop het gesprek: Ik zie op tegen vandaag. Pam: Waar zie je het meest tegen op?","Het eerste campagnebeeld: 08:10.",cls="poster"),
   body=rows([("1","","Het gat","Vanuit de werkgever is er vóór de hulp niets. Alle hulp begint pas als iemand erom vraagt.",""),
              ("2","","Pam &amp; Sam","Een gesprek op het moment dat het speelt. Je komt zelf op het antwoord, niemand kijkt mee, en het gesprek rondt af.",""),
-             ("3","","Hoe we het vertellen","Pam &amp; Sam is er altijd, en eerder. Eén dag, drie momenten: de zin die je niet hardop zegt, en de vraag van Pam of Sam.","")])+
-   '<p class="note">Een schets. De foto is gemaakt met AI; voor de campagne gebruiken we echte foto’s.</p>',
+             ("3","","Hoe we het vertellen","Een schets voor een campagne, waar we nog niet aan vastzitten. Pam &amp; Sam is er altijd, en eerder: één dag, drie momenten, met de zin die je niet hardop zegt en de vraag van Pam of Sam.","")])+
+   '<p class="note">De foto is gemaakt met AI; voor de campagne gebruiken we echte foto’s.</p>',
   deck_body=rows([("1","","Het gat","Alle hulp begint pas als iemand erom vraagt.",""),
                   ("2","","Pam &amp; Sam","Je komt zelf op het antwoord, en het gesprek rondt af.",""),
-                  ("3","","Hoe we het vertellen","Pam &amp; Sam is er altijd, en eerder. Eén dag, drie momenten.","")]),
-  deck_vis=fig(CAMP,"Een treinraam in de ochtendmist. Erop het gesprek: Ik zie op tegen vandaag. Pam: Waar zie je het meest tegen op?","Het eerste campagnebeeld: 08:10. Een schets; de foto is gemaakt met AI.",cls="poster")))
+                  ("3","","Hoe we het vertellen","Een schets voor een campagne: één dag, drie momenten. We zitten er nog niet aan vast.","")]),
+  deck_vis=fig(CAMP,"Een treinraam in de ochtendmist. Erop het gesprek: Ik zie op tegen vandaag. Pam: Waar zie je het meest tegen op?","Het eerste campagnebeeld: 08:10. De foto is gemaakt met AI.",cls="poster")))
 
 K.append(dict(id="eerst",label="de eerste 90 dagen",kick="Wat we eerst doen",title="Zes stappen in 90 dagen",
   body=table(["","Resultaat","Wie","Wanneer","Edu","Pardo"],AANPAK,["4%","46%","17%","11%","9%","13%"])+'<p class="note">Uren. Een begroting, geen meting. Het bouwwerk begroten we apart; externe kosten staan er niet in.</p>'))

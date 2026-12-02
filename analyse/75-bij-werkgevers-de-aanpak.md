@@ -78,11 +78,11 @@ Akkoord van Edu op de punten van de controle.
 ## Toegevoegd: de propositie en de campagne (2 december 2026)
 Nieuwe pagina 15, na de routekaart, bij route 3 ("De propositie vertellen").
 
-- **De kop is de propositie:** "Werkgevers helpen wie om hulp vraagt. Pam & Sam is er voor iedereen daarvóór." Dat is de zin van Edu.
+- **De kop is de propositie:** "Pam & Sam is er voor iedereen, vóór de hulp." Op verzoek van Edu staat Pam & Sam centraal. "Werkgevers helpen wie om hulp vraagt" is uitleg, en staat nu in de rij "Het gat". "Daarvóór" werd "vóór de hulp", omdat de eerste zin weg is.
 - **Drie rijen:**
   - het gat;
   - wat Pam & Sam is;
-  - hoe we het vertellen: "Pam & Sam is er altijd, en eerder", één dag, drie momenten.
+  - hoe we het vertellen: een schets voor een campagne (één dag, drie momenten), waar we nog niet aan vastzitten.
 - **Daarbij** het eerste campagnebeeld (08:10, variant X2 uit analyse 79), met de notitie dat het een schets is, met een foto die met AI is gemaakt.
 - **Op de slide** zijn de rijen korter, zodat alles past. In het document staat de volledige tekst.
 
