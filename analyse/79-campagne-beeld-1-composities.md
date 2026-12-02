@@ -88,3 +88,60 @@ Bestanden: `campagne/variant-v4.png` tot en met `variant-v8.png`, gebouwd met `c
 - **V6 en V7 zijn de sterkste kandidaten voor een reeks:** V6 voor de feed, V7 voor het verhaal over drie momenten.
 - **V5 is het mooist, maar het minst eigen.** Elk merk kan dit maken.
 - **V4 en V8 zijn de stilste.** Ze passen bij het product, maar het risico is dat je er in de feed overheen kijkt.
+
+---
+
+# Derde ronde: variaties op V5, en het gesprek centraal
+
+*2 december 2026. Edu vindt V5 (ondertitel) heel mooi. Gevraagd: variaties met en zonder huisstijl, en één beeld met het gesprek centraal en de slogan onderaan.*
+
+Bestanden: `campagne/variant-v5a.png` tot en met `variant-v5d.png` en `variant-v9.png`, gebouwd met `campagne/varianten3.py`.
+
+## Met huisstijl
+
+### V5a: Pams stem als vlak
+- **Idee:** jouw zin is een gewone ondertitel. Pams vraag staat op haar verloop, zoals een ondertitel met een balk. Het verloop is de stem: zo zie je wie er praat, zonder naam.
+- **Vraag:** voelt het vlak als een sticker op de foto?
+- **Wat overblijft:** dit groeit. Het is de duidelijkste brug tussen het filmische van V5 en de site.
+- **Groottes:** 40, 28, 24.
+
+### V5b: dialoog
+- **Idee:** twee regels met een streepje, zoals ondertitels twee sprekers laten zien. Pams regel staat in haar letter, met haar verloop als dunne streep eronder.
+- **Vraag:** is één streep genoeg om het Pam & Sam te maken?
+- **Wat overblijft:** dit is het dichtst bij V5, en het subtielst. Het gesprek is al begonnen.
+- **Groottes:** 36 en 24.
+
+## Zonder huisstijl
+
+### V5c: breedbeeld
+- **Idee:** zwarte balken zoals in de bioscoop, met de ondertitel in de balk. Alles is wit, zonder markering en zonder eigen letters (Arimo, een neutrale schreefloze).
+- **Cursief:** de gedachte staat cursief. In ondertiteling betekent cursief een stem die niet hardop klinkt. Dat is de functie.
+- **Wat overblijft:** het is sterk als film, maar het is niet meer van ons. Zwart is ver weg van de muurkleur.
+- **Groottes:** 36, 26, 22.
+
+### V5d: twee shots
+- **Idee:** twee beelden onder elkaar. Het eerste is de gedachte, het tweede (dichterbij) de vraag. Het gesprek wordt een montage.
+- **Vraag:** snapt de lezer dat het tweede shot het antwoord is?
+- **Wat overblijft:** dit is het meest verhalend, en ook een vorm voor een korte video: shot, ondertitel, shot.
+- **Groottes:** 34 en 22.
+
+## Het gesprek centraal
+
+### V9: het register op de foto
+- **Idee:** het gesprek zoals het op de site staat, met genummerde beurten. (01) Jij en (02) Pam, met Pams naam gemarkeerd, en daaronder "Schrijf hier" met de lichtgevende cursor en de knop. Dat alles staat op een licht vel over de foto. De slogan staat groot onderaan, als ondertitel.
+- **Vraag:** is een schermbeeld nog een campagnebeeld?
+- **Wat overblijft:** dit laat het product zien zonder het uit te leggen. De cursor zegt: jij bent aan de beurt. Het is het sterkste beeld voor HR, omdat ze zien wat hun mensen krijgen.
+- **Risico:** het kan lijken op een advertentie voor een app. Het vel en de foto houden het stil.
+- **Groottes:** 34, 20, en 40 voor de slogan.
+
+## Gecontroleerd
+- **Marges en overlap:** in orde bij alle vijf.
+- **Groottes:** drie of minder per beeld.
+- **Contrast** op het zwakste punt:
+  - V5a en V5b: 4,9:1 (lichte tekst op de foto, grote tekst);
+  - V5c en V5d: 17,6:1. In V5d stond de tekst eerst op de mist (1,6:1); hij staat nu in de zwarte band;
+  - V9: 4,9:1 voor de slogan, en 12,7:1 of hoger op het vel.
+
+## Kritische lezing
+- **V5a en V9 kunnen samen een reeks worden:** V5a voor de feed en V9 voor wie doorklikt.
+- **Zonder huisstijl wint het gevoel, maar verliest het merk.** De toets "herken je het zonder logo?" halen V5c en V5d niet.
