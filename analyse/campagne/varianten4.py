@@ -18,7 +18,7 @@ CSS = """
 """.replace("__FOTO__", FOTO)
 FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..500&family=Courier+Prime&family=Hanken+Grotesk:wght@300;400&display=swap">'
 
-def beeld(id, vel, invoer, y0=224, slogan=1096, X=144, logoX=None):
+def beeld(id, vel, invoer, y0=224, slogan=1096, X=144, logoX=None, logoY=96):
     # Eén linkerlijn (X) voor alles: logo, tijd, gesprek en slogan. Afstanden in stappen van 8.
     # Label 20 op regel 24, tekst 34 op regel 44. Label naar tekst 8, tussen beurten 48, na de tijd 48.
     logoX = X if logoX is None else logoX
@@ -37,7 +37,7 @@ def beeld(id, vel, invoer, y0=224, slogan=1096, X=144, logoX=None):
     # Het vel: 48 rondom het gesprek, de linkerkant van de tekst blijft op X.
     if vel:
         h.insert(0, f'<div class="abs" style="left:{X - 48}px;top:{y0 - 48}px;width:{656 + 96}px;height:{y - 48 - y0 + 96}px;background:rgba(247,247,244,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)"></div>')
-    h.append(f'<div class="abs t logo ink" style="left:{logoX}px;top:96px;font-size:28px;padding:0">Pam &amp; Sam</div>')
+    h.append(f'<div class="abs t logo ink" style="left:{logoX}px;top:{logoY}px;font-size:28px;padding:0">Pam &amp; Sam</div>')
     h.append(f'<p class="abs t sans licht" style="left:{X}px;top:{slogan}px;font-size:40px;line-height:48px">Pam &amp; Sam is er altijd, en eerder.</p>')
     return f'<section class="beeld" id="{id}">' + "".join(h) + '</section>'
 

@@ -212,3 +212,12 @@ Bestanden: `campagne/variant-v9.png`, `variant-v9a.png` en `variant-v9b.png`, ge
 - marges en overlap zijn in orde, met drie groottes;
 - het contrast is 9,2:1 of hoger in het gesprek en 4,8:1 bij de slogan.
 - Bij X5 meldt de controle 1,3:1 bij Pams vraag. Dat is het vak van de regel, dat over het kozijn doorloopt. De letters zelf eindigen ruim ervoor (nagemeten met `lijn.js`).
+
+## X2, iets lager
+*Op verzoek van Edu: X2 met het logo en het gesprek iets lager. Bestand: `campagne/variant-x2b.png`, gebouwd met `campagne/varianten7.py`.*
+
+- **Linkerlijn:** 240, voor alles (gemeten aan de letters).
+- **Logo:** van 96 naar 128.
+- **Gesprek:** begint op 208 in plaats van 176, met hetzelfde ritme. Pams vraag staat nu op 436 tot 480.
+- **Slogan:** blijft op 1048.
+- **Gecontroleerd:** marges en overlap in orde, drie groottes. Het contrast is 9,5:1 of hoger in het gesprek en 4,8:1 bij de slogan.
