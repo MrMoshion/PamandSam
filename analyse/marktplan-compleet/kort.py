@@ -1,4 +1,5 @@
-from plan import rows, table, ul, H, OV, AANPAK
+from plan import rows, table, ul, H, OV as _OV, AANPAK
+OV=[r for r in _OV if r[0] not in ('O16','O17','O15','O19')]
 import ill2
 from img import IMG
 from figs import fig
@@ -9,10 +10,10 @@ K.append(dict(cover=True,date="december 2026",kick="Pam &amp; Sam bij werkgevers
   vis=fig(IMG["bloem"],"Een knop aan een gebogen stengel","",cls="photo")))
 
 K.append(dict(id="waarom",label="de keuze",kick="Waarom werkgevers",title="Bij werkgevers staat Pam &amp; Sam het sterkst",
-  body=rows([("1","","Ze hebben een probleem dat ze kunnen tellen","Werkstress kost jaarlijks €3,3 miljard en 11 miljoen verzuimdagen. We beloven geen minder verzuim. We bieden een plek eerder.",""),
-             ("2","","Ze hebben geld, en ze willen goed zorgen voor hun mensen","",""),
-             ("3","","Vanuit de werkgever is er vóór de hulp niets","Alle hulp begint pas als iemand om hulp vraagt.",""),
-             ("4","","We bereiken ze persoonlijk","Via het netwerk van Pardo.",""),
+  body=rows([("1","","Vanuit de werkgever is er vóór de hulp niets","Alle hulp begint pas als iemand om hulp vraagt.",""),
+             ("2","","Ze hebben een probleem dat ze kunnen tellen","Werkstress kost jaarlijks €3,3 miljard en 11 miljoen verzuimdagen. We beloven geen minder verzuim. We bieden een plek eerder.",""),
+             ("3","","Ze zijn verantwoordelijk voor het welzijn van hun mensen","En hebben daar vaak budget voor.",""),
+             ("4","","We bereiken ze via ons netwerk","",""),
              ("5","","Particulieren bereik je anders","Met bewijs en advertenties. Die hebben we nog geen van beide.","")])))
 
 K.append(dict(id="betaler",label="de keuze",kick="Wie betaalt, wie gebruikt",title="De werkgever betaalt, de werknemer gebruikt",
@@ -41,7 +42,7 @@ K.append(dict(id="mkb",label="wat het betekent",kick="Kleine en middelgrote bedr
    '<h3>De vraag aan de werkgever</h3><p>Je wilt goed zorgen voor je mensen. Laat ze Pam &amp; Sam uitproberen.</p>'))
 
 K.append(dict(id="voordelen",label="wat het betekent",kick="Waarom Pam &amp; Sam",title="Wat de werkgever krijgt",
-  body=rows([("1","w2","Altijd, en eerder","Geen afspraak, geen wachtlijst, geen drempel.",""),
+  body=rows([("1","w2","Op het moment dat het speelt","Geen afspraak, geen wachtlijst. Ook ’s avonds of in het weekend.",""),
              ("2","p2","Zelf op het antwoord","Pam en Sam stellen vragen. Geen advies waar de werkgever voor moet instaan.",""),
              ("3","p1","Het gesprek rondt af","Je neemt iets mee, en je raakt niet afhankelijk.",""),
              ("4","p3","Niemand kijkt mee","Dat tonen we aan, voordat de pilot begint.",""),
@@ -60,12 +61,12 @@ SECT=[["Zorg en welzijn","huisartsenpraktijken, apotheken, fysiotherapie, thuisz
  ["Horeca en recreatie","restaurants, hotels","hoog"]]
 K.append(dict(id="welke",label="wat het betekent",kick="Met wie we beginnen",title="Werkgevers in het midden- en kleinbedrijf",
   body=table(["Sector","Voorbeelden","Stressvol werk","In ons netwerk?"],[[a,b,c,""] for a,b,c in SECT],["24%","46%","14%","16%"])+
-   '<p class="note">Stressvol werk: volgens CBS (2025) het vaakst in de zorg, het onderwijs en de horeca. Pardo vult in waar ons netwerk zit; daar beginnen we.</p>'))
+   '<p class="note">Stressvol werk: volgens CBS (2025) het vaakst in de zorg, het onderwijs en de horeca. Samen vullen we in waar ons netwerk zit; daar beginnen we.</p>'))
 
 K.append(dict(id="pilot",label="de pilot",kick="Hoe we beginnen",title="Een betaalde pilot",
-  body=rows([("1","","Drie tot vijf werkgevers","Uit het netwerk van Pardo.",""),
+  body=rows([("1","","Drie tot vijf werkgevers","Uit ons netwerk.",""),
              ("2","","Drie maanden","Voor medewerkers op vrijwillige basis.",""),
-             ("3","","Een vaste prijs per organisatie","Niet per gebruiker, zodat niemand gevolgd wordt. Lager voor launch partners, vooraf betaald. De prijs volgt uit de kosten, en Edu en Pardo stellen hem vast.",""),
+             ("3","","Een vaste prijs per organisatie","Niet per gebruiker, zodat niemand gevolgd wordt. Lager voor launch partners, vooraf betaald. De prijs volgt uit de kosten en stellen we samen vast.",""),
              ("4","","Vooraf afgesproken","Wanneer het geslaagd is, en wat het daarna kost.","")])+
    '<p>Ernaast een kleine pilot bij een praktijk: een kennismaking van vijf vragen, dan een afspraak.</p>'))
 
@@ -73,9 +74,9 @@ K.append(dict(id="bewijs",label="de pilot",kick="Wat het Pam &amp; Sam oplevert"
   body=rows([("1","","Wordt het gebruikt?","",""),("2","","Vinden mensen het fijn, in hun eigen woorden?","",""),("3","","Komen ze terug als er weer iets is?","",""),("4","","Gaat de werkgever door, en betaalt hij?","","")])+
    '<p>Een betaalde pilot bewijst dat het werkt én dat het verkoopt.</p>'))
 
-K.append(dict(id="geslaagd",label="de pilot",kick="Een voorstel van Claude, voor Edu en Pardo",title="Wanneer is de pilot geslaagd?",
+K.append(dict(id="geslaagd",label="de pilot",kick="Een voorstel",title="Wanneer is de pilot geslaagd?",
   body=table(["","Voorstel"],[["Gebruik","Minstens de helft van de medewerkers die meedoen, voert een gesprek"],["Terugkomen","Minstens een derde komt terug voor een tweede gesprek"],["Waardering","Op de vrijwillige vraag na afloop zegt de meerderheid dat het hielp om zelf iets helder te krijgen"],["Afronden","De meeste gesprekken ronden af, in plaats van halverwege te stoppen"],["Veilig","Geen enkel signaal dat iemand kon meekijken, en de verwijzing naar hulp werkt"],["De werkgever","Minstens twee van de drie tot vijf werkgevers gaan door, tegen de afgesproken prijs"]],["22%","78%"])+
-   '<p class="note">Dit zijn voorstellen voor drempels, geen verwachtingen. Edu en Pardo stellen ze vast vóór de pilot. Alles wordt opgeteld gemeten, zonder iemand te volgen.</p>'))
+   '<p class="note">Dit zijn voorstellen voor drempels, geen verwachtingen.</p>'))
 
 K.append(dict(id="daarna",label="daarna",kick="Na de pilot",title="Van bewijs naar klanten",
   body=rows([("1","r2","Jaarabonnementen","Werkgevers die doorgaan, tegen een prijs die vooraf vaststaat.","maand 6 tot 7"),
@@ -87,7 +88,7 @@ K.append(dict(id="routekaart",label="de routekaart",kick="Vier routes naar klant
   deck_body=rows([("1","r1","Netwerk","",H("eerste 90 dagen")),("2","r2","Doorverwijzing","","na de pilot"),("3","r3","De propositie vertellen","Er ontbreekt een plek vóór de hulp, en Pam &amp; Sam is die plek.",H("vanaf week 6")),("4","r4","Partners","","maand 9 tot 12")])+'<p class="hint">Wijs een halte aan voor uitleg.</p>'))
 
 K.append(dict(id="eerst",label="de eerste 90 dagen",kick="Wat we eerst doen",title="Zes stappen in 90 dagen",
-  body=table(["","Resultaat","Wie","Wanneer","Edu","Pardo"],AANPAK,["4%","46%","17%","11%","9%","13%"])+'<p class="note">Uren. Een begroting, geen meting. Bouwwerk begroot Pardo zelf; externe kosten staan er niet in.</p>'))
+  body=table(["","Resultaat","Wie","Wanneer","Edu","Pardo"],AANPAK,["4%","46%","17%","11%","9%","13%"])+'<p class="note">Uren. Een begroting, geen meting. Het bouwwerk begroten we apart; externe kosten staan er niet in.</p>'))
 
 K.append(dict(id="open-1",label="open vragen",kick="Wat we nog niet weten",title="Open vragen",deck_only=True,body=table(["","Vraag","Wie"],OV[:10],["8%","70%","22%"])))
 K.append(dict(id="open-2",label="open vragen",kick="Wat we nog niet weten",title="Open vragen, vervolg",deck_only=True,body=table(["","Vraag","Wie"],OV[10:],["8%","70%","22%"])))
