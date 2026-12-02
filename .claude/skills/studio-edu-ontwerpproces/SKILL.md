@@ -135,15 +135,19 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 - **Papier en scherm krijgen elk een eigen systeem,** met dezelfde identiteit.
 - **Een presentatie is geen PDF op een scherm.** De dia laat zien wat je niet kunt zeggen; de rest vertelt de presentator.
 
-**8a. Uit de IBM Design Language** (analyse 74 van Pam & Sam)
-- **Eén basiseenheid onder alle maten.** Afstanden, marges, goten, rijen: veelvouden van één eenheid (op scherm 8 px: 8, 16, 24, 32, 48, 64). Op papier kies je de eenheid naar de leesafstand.
-- **Productief en expressief in één systeem.** Een rustige stand voor de inhoud, en een expressieve stand voor momenten die mogen spreken. De lopende tekst blijft gelijk; alleen koppen en beeld verschillen.
-- **Regelafstand hangt af van grootte en lengte.** Lange alinea's krijgen meer regelafstand dan korte.
-- **Iconen als familie:** op een raster, één lijndikte, één hoekafronding, één kleur. Iconen en illustraties delen hun lijndikte.
-- **Illustraties:** één idee per beeld, niets decoratiefs, weinig kleuren, en hooguit vier lijndiktes.
-- **Foto's** geven context en voegen diepte toe. Niets kunstmatigs, en geen herhaling van wat de lezer al weet.
-- **Data:** trouw aan de cijfers, de boodschap in één oogopslag, categorische kleuren zonder volgorde, een reeks van licht naar donker voor wat wel een volgorde heeft.
-- **Beweging:** productief (snel, voor gewone handelingen) en expressief (spaarzaam, voor belangrijke momenten).
+**8a. Uit de IBM Design Language** (rechtstreeks gelezen; analyse 74 van Pam & Sam)
+- **Eén basiseenheid, met veelvouden** (1, 2, 3, 4, 6, 8, 10, 12 keer). Op scherm 8 px. Op papier naar leesafstand: tot 0,5 m 2 mm, tot 1 m 4 mm (een A4), tot 2 m 8 mm.
+- **Kolommen en rijen in delingen door twee** (1, 2, 4, 8, 16), altijd gelijk. Verdeel het zetvlak, niet het vel. Lijn tekst uit op de goten.
+- **Vaste verhoudingen voor beeld en vlakken:** 16:9, 4:3, 3:2, 2:1, 1:1. De breedte volgt de kolommen; de hoogte volgt daaruit.
+- **Een typeschaal uit één formule,** met een regelafstand die ruim is bij tekst en strakker bij grotere letters.
+- **Typografische basis:** links uitlijnen, zinshoofdletters, niet krap spatiëren, nadruk met één middel tegelijk.
+- **Opmaak:** "Nothing is gratuitous", "Nothing is arbitrary", asymmetrie boven perfecte symmetrie, ritme met één afwijking, en één ding tegelijk.
+- **Kleur:** grijs overheerst, de rest spaarzaam. Een verloop heeft hooguit twee kleuren die dicht bij elkaar liggen; wijk je af, doe het dan bewust (zoals bij het verloop van Pam & Sam). Betekenis nooit alleen met kleur.
+- **Iconen:** op een raster, één lijndikte per icoon en per familie, één hoekafronding, hoeken in stappen van 15°, geen perspectief.
+- **Illustraties:** alleen het wezenlijke; hooguit vier lijndiktes die duidelijk verschillen; ruimte tussen lijnen van minstens de lijndikte; geen transparantie; twee tot drie tinten.
+- **Foto's:** context en een eigen blik, niets kunstmatigs, geen herhaling van wat de lezer al weet. (De regels over scherpte en natuurlijk licht zijn van IBM; een merk mag daar bewust van afwijken.)
+- **Data:** de titel geeft het inzicht, labels in de grafiek, grijs voor de rest, en trouw aan de cijfers.
+- **Beweging:** alleen wat nodig is; productief voor een handeling, expressief voor een begin; hoe drukker het beeld, hoe subtieler.
 
 **8b. Controleren vóór je laat zien (verplicht)**
 - **Geen botsingen:** geen tekst over tekst, en geen lijn of vorm door tekst. Ook niet in illustraties, en ook niet in een andere uitvoer (PDF en presentatie hebben andere maten). Controleer dit automatisch op elke pagina. Komt de controle niet op nul, dan laat je het niet zien.
