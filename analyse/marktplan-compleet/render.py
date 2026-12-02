@@ -44,7 +44,7 @@ h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
 .two,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--g);row-gap:5mm}
 .rows .row{grid-template-columns:var(--col) var(--col) minmax(0,1fr) auto;column-gap:var(--g)}
 .rows .row .w{text-align:right}
-p,li,td{hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .fig{margin:0}
 .fig img{display:block;width:100%;height:auto}
 .fig.shot img{outline:1px solid rgba(34,35,33,.16);outline-offset:0}
@@ -142,7 +142,7 @@ h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
 .stage{padding:56px 64px 52px 64px}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
 .two,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-p,li,td{hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .fig{margin:0}
 .fig img{display:block;width:100%;height:auto;max-height:470px;object-fit:contain;object-position:left top}
 .fig.shot img{outline:1px solid rgba(34,35,33,.16)}
@@ -196,3 +196,14 @@ def deck(title, pages, doclabel):
     out.append('<div class="ui"><button id="tocb" type="button">Inhoud</button><div class="nav"><button id="prev" type="button" aria-label="Vorige">←</button><span id="cnt">1</span><button id="next" type="button" aria-label="Volgende">→</button></div></div>')
     out.append(f'<script>{DECK_JS}</script>')
     return "\n".join(out)
+
+import re as _re
+_LAST=_re.compile(r' ([^ <>]+?)((?:\s*</(?:i|b|em|strong|span|a)>)*\s*</(?:p|li|td|h1|h3|figcaption)>)')
+def _letters(w):
+    w=_re.sub(r'&[a-z]+;','x',w); return len(_re.sub(r'[^\wÀ-ÿ%€]','',w))
+def bind_last(html):
+    """Laatste regel nooit één kort woord: bind de laatste twee woorden als het laatste minder dan 6 letters heeft."""
+    return _LAST.sub(lambda m: ('&nbsp;' if _letters(m.group(1))<6 else ' ')+m.group(1)+m.group(2), html)
+_doc, _deck = doc, deck
+def doc(*a, **k): return bind_last(_doc(*a, **k))
+def deck(*a, **k): return bind_last(_deck(*a, **k))

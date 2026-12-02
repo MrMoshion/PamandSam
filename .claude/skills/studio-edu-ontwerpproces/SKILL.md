@@ -116,7 +116,9 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 - **Een schaal, geen losse maten:** drie groottes per document, gekozen voor dat document, met grote sprongen ertussen (Bringhurst §3.1.1, Vignelli, Müller-Brockmann). Binnen een grootte orden je met letter, kleur of plaats.
 - **Regellengte** 45 tot 75 tekens, ideaal 66 (Bringhurst §2.1.2). In kolommen 40 tot 50.
 - **Weinig letters,** met een rol per letter.
-- **Het detail:** echte aanhalingstekens („…”), een streepje tussen getallen (1–10), tabelcijfers in kolommen, afbreken in smalle kolommen, geen losse regels boven- of onderaan een kolom (weeskinderen en hoerenjongen), geen los woord op de laatste regel (Hochuli).
+- **Het detail:** echte aanhalingstekens („…”), een streepje tussen getallen (1–10), tabelcijfers in kolommen, geen losse regels boven- of onderaan een kolom (weeskinderen en hoerenjongen) (Hochuli).
+- **Geen koppeltekens om af te breken** (regel van Edu, 2 december 2026). Een woord wordt aan het eind van een regel nooit afgebroken met een streepje. Zet afbreken uit (hyphens: manual).
+- **De laatste regel heeft minstens twee woorden als het laatste woord kort is** (regel van Edu, 2 december 2026). Eindigt een alinea, kop of tabelcel met één woord van minder dan 6 letters op de laatste regel, dan eindig je met twee woorden. Bind daarvoor de laatste twee woorden aan elkaar (een harde spatie), en controleer het in de gerenderde pagina.
 
 **6. Kleur**
 - **Kleur is relatief** (Albers): toets haar naast haar buren, niet los.
@@ -136,6 +138,7 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 **8b. Controleren vóór je laat zien (verplicht)**
 - **Geen botsingen:** geen tekst over tekst, en geen lijn of vorm door tekst. Ook niet in illustraties, en ook niet in een andere uitvoer (PDF en presentatie hebben andere maten). Controleer dit automatisch op elke pagina. Komt de controle niet op nul, dan laat je het niet zien.
 - **Niets over de rand:** elke pagina en dia valt binnen haar vlak.
+- **Geen los kort woord op de laatste regel, en geen afbreekstreepjes:** controleer het automatisch.
 - **Gemeten groottes:** het aantal lettergroottes dat werkelijk gerenderd wordt, inclusief labels in beelden.
 - **Uitlijning:** elk element staat op het raster. Een foto staat in een vlak met een reden, of loopt af tot de rand. Een los zwevend blok mag niet.
 
