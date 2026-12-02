@@ -13,6 +13,7 @@ NUM='style="text-align:right;font-variant-numeric:tabular-nums"'
 def r(s): return f'<span style="display:block;text-align:right;font-variant-numeric:tabular-nums">{s}</span>'
 
 BELOFTE="Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf."
+BELOFTE_KOP="Ruimte om zelf<br class=\"d\"> op het antwoord te komen,<br>voor iedereen in je bedrijf."
 
 P=[]
 P.append(dict(cover=True,date="december 2026",kick="Het marktplan",title="Pam &amp; Sam<br>aan de man brengen",
@@ -55,7 +56,7 @@ P.append(dict(id="keuze",label="stap 3 van 5",kick="De keuze",title="De plek vó
    ["Particulieren","Blijven welkom via de site. Het plan is niet op hen gebouwd."]],["24%","76%"])+
    '<p class="small">Praktijken en mediators krijgen dezelfde belofte, in hun eigen woorden.</p>'))
 
-P.append(dict(id="belofte",label="stap 3 van 5",kick="De belofte",title=BELOFTE,h1cls="xl",
+P.append(dict(id="belofte",label="stap 3 van 5",kick="De belofte",title=BELOFTE_KOP,h1cls="xl",
   body='<p class="u">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+
    '<div class="vis m8">'+ill.noise_room([])+'</div>',
   deck_body='<p class="u">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf uit.</p>'+

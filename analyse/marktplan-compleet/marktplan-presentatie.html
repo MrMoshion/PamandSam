@@ -60,7 +60,7 @@ table.t{font-size:14px;line-height:1.4} table.t th{font-size:12px;padding:6px 12
 .note{font-size:12.5px}
 .small{font-size:15px}
 .doc-only{display:none}
-h1.xl{line-height:1.05;max-width:900px}
+h1.xl{line-height:1.05;max-width:none}
 .vis{min-width:0}
 .ui{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));font-family:var(--mono);font-size:12.5px;pointer-events:none}
 .ui > *{pointer-events:auto}
@@ -92,6 +92,10 @@ h1.num{margin:0 0 2mm;line-height:1}
 h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
 .vis .ill text{font-size:14.6px}
 .src li,.src span{font-size:var(--s)!important}
+/* Het label staat boven de box, niet erin. */
+.card{position:relative;margin-top:1.9em}
+.card .who{position:absolute;left:0;bottom:100%;margin-bottom:.5em;white-space:nowrap}
+
 
 /* Raster: 1280 x 720, marges 64, 12 kolommen, goot 24. Tekst 6 kolommen, beeld 6 kolommen. */
 .stage{padding:56px 64px 52px 64px}
@@ -103,10 +107,11 @@ p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .fig.shot img{outline:1px solid rgba(34,35,33,.16)}
 .cap{font-family:var(--mono);font-size:var(--s);color:var(--ink);margin-top:8px}
 .cover h1{font-size:74px;line-height:1.02}
-.coverbg{position:absolute;top:0;right:0;bottom:0;width:50%}
+.coverbg{position:absolute;top:0;right:0;bottom:0;width:42%}
+br.d{display:none}
 .coverbg .fig,.coverbg img{height:100%;width:100%;max-height:none}
 .coverbg img{object-fit:cover;object-position:center}
-.slide.cover .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.slide.cover .grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 /* Eén kolom: de tekstmaat blijft 8 van de 12 kolommen (ongeveer 70 tekens). */
 .grid.one .txt > p,.grid.one .txt > ul,.grid.one .txt > .rows,.grid.one .txt > .two,.grid.one .txt > .cards{max-width:768px}
 </style><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -145,7 +150,7 @@ p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 <linearGradient id="uP" gradientUnits="userSpaceOnUse" x1="20" x2="320" y1="0" y2="0"><stop offset="0" stop-color="#B5B9EA"/><stop offset="1" stop-color="#DCEAE7"/></linearGradient>
 <linearGradient id="uPS" gradientUnits="userSpaceOnUse" x1="170" x2="520" y1="0" y2="0"><stop offset="0" stop-color="#B5B9EA"/><stop offset=".5" stop-color="#DCEAE7"/><stop offset="1" stop-color="#7FCBB0"/></linearGradient></defs><path d="M20 60 H592" stroke="#222321" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M584 55 l8 5 -8 5" fill="none" stroke="#222321" stroke-width="1.6"/><text x="20" y="50" fill="#222321" text-anchor="start" font-size="12">ChatGPT</text><path d="M20 100 H592" stroke="#222321" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M584 95 l8 5 -8 5" fill="none" stroke="#222321" stroke-width="1.6"/><text x="20" y="90" fill="#222321" text-anchor="start" font-size="12">AI-coaches</text><path d="M20 140 H592" stroke="#222321" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M584 135 l8 5 -8 5" fill="none" stroke="#222321" stroke-width="1.6"/><text x="20" y="130" fill="#222321" text-anchor="start" font-size="12">platforms met een AI erbij</text><path d="M20 180 H592" stroke="#222321" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M584 175 l8 5 -8 5" fill="none" stroke="#222321" stroke-width="1.6"/><text x="20" y="170" fill="#222321" text-anchor="start" font-size="12">AI-dagboeken</text><path d="M20 250 H316" stroke="url(#uP)" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="360" cy="250" r="44" fill="none" stroke="url(#gS)" stroke-width="10"/><path d="M20 250 H316" stroke="#222321" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="360" cy="250" r="44" fill="none" stroke="#222321" stroke-width="1.6"/><text x="20" y="230" fill="#222321" text-anchor="start" font-size="12">Pam &amp; Sam</text></svg></div></div></div></section>
 <section class="slide" id="keuze" aria-label="De plek vóór de hulp"><div class="stage"><div class="band"></div><div class="top"><span>Pam &amp; Sam · marktplan</span><span>stap 3 van 5</span></div><div class="grid one"><div class="txt"><div class="kick">De keuze</div><h1 class="">De plek vóór de&nbsp;hulp</h1><p class="intro">Werkgevers hebben hulp voor wie erom vraagt. Pam &amp; Sam is er altijd, en voor iedereen daarvóór. Naast de bedrijfsarts en de vertrouwenspersoon, niet in plaats&nbsp;ervan.</p><table class="t"><colgroup><col style="width:24%"><col style="width:76%"></colgroup><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Voor&nbsp;wie</td><td>Werkgevers in het midden- en kleinbedrijf, zonder eigen platform. Grote werkgevers hebben vaak al&nbsp;iets.</td></tr><tr><td>Wat het&nbsp;is</td><td>Preventie voor medewerkers: de plek vóór de&nbsp;hulp.</td></tr><tr><td>Ons alternatief</td><td>Niets doen, en wachten tot iemand zich&nbsp;meldt.</td></tr><tr><td>Wat we aanvullen</td><td>De bedrijfsarts, de vertrouwenspersoon, platforms als OpenUp.</td></tr><tr><td>De&nbsp;prijs</td><td>Een vaste, openbare prijs per organisatie. De hoogte volgt uit de kosten.</td></tr><tr><td>Particulieren</td><td>Blijven welkom via de site. Het plan is niet op hen gebouwd.</td></tr></tbody></table><p class="small">Praktijken en mediators krijgen dezelfde belofte, in hun eigen woorden.</p></div></div></div></section>
-<section class="slide" id="belofte" aria-label="Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf."><div class="stage"><div class="band"></div><div class="top"><span>Pam &amp; Sam · marktplan</span><span>stap 3 van 5</span></div><div class="grid one"><div class="txt"><div class="kick">De belofte</div><h1 class="xl">Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf.</h1><p class="u">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf&nbsp;uit.</p><div class="vis" style="max-width:470px"><svg class="ill" viewBox="0 0 620 330" role="img" font-family="Courier Prime, monospace" font-size="12" fill="#222321"><defs><linearGradient id="gP" x1="0" x2="1"><stop offset="0" stop-color="#B5B9EA"/><stop offset="1" stop-color="#DCEAE7"/></linearGradient>
+<section class="slide" id="belofte" aria-label="Ruimte om zelf op het antwoord te komen, voor iedereen in je bedrijf."><div class="stage"><div class="band"></div><div class="top"><span>Pam &amp; Sam · marktplan</span><span>stap 3 van 5</span></div><div class="grid one"><div class="txt"><div class="kick">De belofte</div><h1 class="xl">Ruimte om zelf<br class="d"> op het antwoord te komen,<br>voor iedereen in je bedrijf.</h1><p class="u">Mensen gaan zelf nadenken. Ze maken ruimte in hun hoofd, en als ze ergens mee worstelen, komen ze er met een klein beetje hulp zelf&nbsp;uit.</p><div class="vis" style="max-width:470px"><svg class="ill" viewBox="0 0 620 330" role="img" font-family="Courier Prime, monospace" font-size="12" fill="#222321"><defs><linearGradient id="gP" x1="0" x2="1"><stop offset="0" stop-color="#B5B9EA"/><stop offset="1" stop-color="#DCEAE7"/></linearGradient>
 <linearGradient id="gS" x1="0" x2="1"><stop offset="0" stop-color="#DCEAE7"/><stop offset="1" stop-color="#7FCBB0"/></linearGradient>
 <linearGradient id="gPS" x1="0" x2="1"><stop offset="0" stop-color="#B5B9EA"/><stop offset=".5" stop-color="#DCEAE7"/><stop offset="1" stop-color="#7FCBB0"/></linearGradient>
 <linearGradient id="uP" gradientUnits="userSpaceOnUse" x1="20" x2="320" y1="0" y2="0"><stop offset="0" stop-color="#B5B9EA"/><stop offset="1" stop-color="#DCEAE7"/></linearGradient>

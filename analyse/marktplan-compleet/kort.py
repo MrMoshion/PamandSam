@@ -5,8 +5,8 @@ from img import IMG
 from figs import fig
 
 K=[]
-K.append(dict(cover=True,date="december 2026",kick="Pam &amp; Sam bij werkgevers",title="Pam &amp; Sam is er altijd, en eerder",
-  intro="Werkgevers helpen wie om hulp vraagt. Pam &amp; Sam is er voor iedereen daarvóór.",
+K.append(dict(cover=True,date="december 2026",kick="Pam &amp; Sam bij werkgevers",title="Pam &amp; Sam is er<br>altijd, en eerder",
+  intro="Werkgevers helpen wie om hulp vraagt.<br>Pam &amp; Sam is er voor iedereen daarvóór.",
   vis=fig(IMG["bloem"],"Een knop aan een gebogen stengel","",cls="photo")))
 
 K.append(dict(id="waarom",label="de keuze",kick="Waarom werkgevers",title="Bij werkgevers staat Pam &amp; Sam het sterkst",
@@ -17,7 +17,7 @@ K.append(dict(id="waarom",label="de keuze",kick="Waarom werkgevers",title="Bij w
              ("5","","Particulieren bereik je anders","Met bewijs en advertenties. Die hebben we nog geen van beide.","")])))
 
 K.append(dict(id="betaler",label="de keuze",kick="Wie betaalt, wie gebruikt",title="De werkgever betaalt, de werknemer gebruikt",
-  body='<div class="cards"><div class="card plain"><div class="who">de betaler</div><h3>De werkgever</h3><p>Heeft het geld, en een probleem dat hem raakt.</p></div><div class="card plain"><div class="who">de gebruiker</div><h3>De werknemer</h3><p>Worstelt met iets, op het werk of thuis, en wil er zelf uitkomen.</p></div></div>'+
+  body='<div class="cards"><div class="card plain"><div class="who">de betaler</div><h3>De werkgever</h3><p>Is verantwoordelijk voor het welzijn van zijn mensen, en heeft daar vaak budget voor.</p></div><div class="card plain"><div class="who">de gebruiker</div><h3>De werknemer</h3><p>Worstelt met iets, op het werk of thuis. Vanuit het werk is daar nog geen plek voor.</p></div></div>'+
    '<p>Veel mensen die we als particulier zouden willen bereiken, bereiken we via hun werkgever.</p>'))
 
 K.append(dict(id="werkgever",label="de werkgever",kick="Wat het de werkgever oplevert",title="Probleem, geloof, betalen",

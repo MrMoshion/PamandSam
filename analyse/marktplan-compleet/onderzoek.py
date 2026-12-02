@@ -5,7 +5,7 @@ from figs import fig
 
 R=[]
 R.append(dict(cover=True,date="december 2026",kick="Het onderzoek",title="Wat de markt<br>ons vertelt",
-  intro="Wat mensen en werkgevers nu doen, wie er al zit, en wat niemand biedt.",
+  intro="Wat mensen en werkgevers nu doen,<br>wie er al zit,<br>en wat niemand biedt.",
   vis=fig(IMG["muur"],"Schaduw van bladeren op een muur","",cls="photo")))
 
 R.append(dict(id="hoe",label="aanpak",kick="Hoe we zochten",title="Bronnen",

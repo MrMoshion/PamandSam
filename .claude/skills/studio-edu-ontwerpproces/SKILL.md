@@ -117,6 +117,7 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 - **Regellengte** 45 tot 75 tekens, ideaal 66 (Bringhurst §2.1.2). In kolommen 40 tot 50.
 - **Weinig letters,** met een rol per letter.
 - **Het detail:** echte aanhalingstekens („…”), een streepje tussen getallen (1–10), tabelcijfers in kolommen, geen losse regels boven- of onderaan een kolom (weeskinderen en hoerenjongen) (Hochuli).
+- **Regelval in korte tekst die als beeld werkt** (regel van Edu, 2 december 2026). Bij een omslag, een kop, een belofte, een stelling of een campagneregel breek je op betekenis: één gedachte per regel, en nooit midden in een vaste uitdrukking ("aan de man brengen" blijft heel). In lopende tekst breek je niet zelf. Controleer in de gerenderde pagina hoe elke kop en omslagtekst breekt, in elke uitvoer. Het laatste oordeel over de vorm is aan Edu.
 - **Geen koppeltekens om af te breken** (regel van Edu, 2 december 2026). Een woord wordt aan het eind van een regel nooit afgebroken met een streepje. Zet afbreken uit (hyphens: manual).
 - **De laatste regel heeft minstens twee woorden als het laatste woord kort is** (regel van Edu, 2 december 2026). Eindigt een alinea, kop of tabelcel met één woord van minder dan 6 letters op de laatste regel, dan eindig je met twee woorden. Bind daarvoor de laatste twee woorden aan elkaar (een harde spatie), en controleer het in de gerenderde pagina.
 

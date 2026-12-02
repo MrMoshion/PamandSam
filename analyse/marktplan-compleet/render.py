@@ -1,4 +1,6 @@
 from base import *
+import re as _r
+def plain(t): return _r.sub(r'<br[^>]*>',' ',t).replace('  ',' ')
 DOC_CSS=CSS+'''
 @page{size:210mm 297mm;margin:0}
 html,body{margin:0;background:#d9d9d4}
@@ -33,6 +35,10 @@ h1.num{margin:0 0 2mm;line-height:1}
 h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
 .ill text{font-size:10.6px}
 .src li,.src span{font-size:var(--s)!important}
+/* Het label staat boven de box, niet erin. */
+.card{position:relative;margin-top:1.9em}
+.card .who{position:absolute;left:0;bottom:100%;margin-bottom:.5em;white-space:nowrap}
+
 .page h1.xl{margin-top:10mm}
 
 /* Raster, analyse 73: A4, marges boven 18, zijkant 20, onder 27 mm. 12 kolommen van 9,58 mm, goot 5 mm. Tekstmaat 8 kolommen. */
@@ -50,7 +56,7 @@ p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .fig.shot img{outline:1px solid rgba(34,35,33,.16);outline-offset:0}
 .cap{font-family:var(--mono);font-size:var(--s);color:var(--ink);margin-top:2mm}
 .fig.small{max-width:var(--m6)}
-.fig.small img{max-height:40mm;object-fit:cover;object-position:center 30%}
+.fig.small img{max-height:32mm;object-fit:cover;object-position:center 30%}
 /* Uitzondering met functie: de omslag is de ingang van het hele document. 64 = 40 x 1,6. */
 .cover h1{font-size:64px;line-height:1.02}
 .page.cover{padding:0}
@@ -105,7 +111,7 @@ table.t{font-size:14px;line-height:1.4} table.t th{font-size:12px;padding:6px 12
 .note{font-size:12.5px}
 .small{font-size:15px}
 .doc-only{display:none}
-h1.xl{line-height:1.05;max-width:900px}
+h1.xl{line-height:1.05;max-width:none}
 .vis{min-width:0}
 .ui{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));font-family:var(--mono);font-size:12.5px;pointer-events:none}
 .ui > *{pointer-events:auto}
@@ -137,6 +143,10 @@ h1.num{margin:0 0 2mm;line-height:1}
 h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
 .vis .ill text{font-size:14.6px}
 .src li,.src span{font-size:var(--s)!important}
+/* Het label staat boven de box, niet erin. */
+.card{position:relative;margin-top:1.9em}
+.card .who{position:absolute;left:0;bottom:100%;margin-bottom:.5em;white-space:nowrap}
+
 
 /* Raster: 1280 x 720, marges 64, 12 kolommen, goot 24. Tekst 6 kolommen, beeld 6 kolommen. */
 .stage{padding:56px 64px 52px 64px}
@@ -148,10 +158,11 @@ p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .fig.shot img{outline:1px solid rgba(34,35,33,.16)}
 .cap{font-family:var(--mono);font-size:var(--s);color:var(--ink);margin-top:8px}
 .cover h1{font-size:74px;line-height:1.02}
-.coverbg{position:absolute;top:0;right:0;bottom:0;width:50%}
+.coverbg{position:absolute;top:0;right:0;bottom:0;width:42%}
+br.d{display:none}
 .coverbg .fig,.coverbg img{height:100%;width:100%;max-height:none}
 .coverbg img{object-fit:cover;object-position:center}
-.slide.cover .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.slide.cover .grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 /* Eén kolom: de tekstmaat blijft 8 van de 12 kolommen (ongeveer 70 tekens). */
 .grid.one .txt > p,.grid.one .txt > ul,.grid.one .txt > .rows,.grid.one .txt > .two,.grid.one .txt > .cards{max-width:768px}
 '''
@@ -190,10 +201,10 @@ def deck(title, pages, doclabel):
         else:
             g=f'<div class="grid one"><div class="txt"><div class="kick">{p.get("kick","")}</div><h1 class="{p.get("h1cls","")}">{p["title"]}</h1>{intro}{body}</div></div>'
         tip='<div class="tip" role="status"></div>' if 'class="stop"' in (vis or "") else ""
-        out.append(f'<section class="slide" id="{sid}" aria-label="{p["title"]}"><div class="stage"><div class="band"></div><div class="top"><span>Pam &amp; Sam · {doclabel}</span><span>{p.get("label","")}</span></div>{g}{tip}</div></section>')
+        out.append(f'<section class="slide" id="{sid}" aria-label="{plain(p["title"])}"><div class="stage"><div class="band"></div><div class="top"><span>Pam &amp; Sam · {doclabel}</span><span>{p.get("label","")}</span></div>{g}{tip}</div></section>')
         toc.append((n,p["title"],p.get("label","")))
     out.append('</main>')
-    lis="".join(f'<li><a href="#" data-i="{n-1}"><span>{n}</span><span class="tt" style="font-family:var(--serif);font-size:20px;padding:0">{t}</span><span>{l}</span></a></li>' for n,t,l in toc)
+    lis="".join(f'<li><a href="#" data-i="{n-1}"><span>{n}</span><span class="tt" style="font-family:var(--serif);font-size:20px;padding:0">{plain(t)}</span><span>{l}</span></a></li>' for n,t,l in toc)
     out.append(f'<nav class="toc" id="toc" aria-label="Inhoud"><ol>{lis}</ol></nav>')
     out.append('<div class="ui"><button id="tocb" type="button">Inhoud</button><div class="nav"><button id="prev" type="button" aria-label="Vorige">←</button><span id="cnt">1</span><button id="next" type="button" aria-label="Volgende">→</button></div></div>')
     out.append(f'<script>{DECK_JS}</script>')
