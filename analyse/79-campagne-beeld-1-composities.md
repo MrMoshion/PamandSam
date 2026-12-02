@@ -195,3 +195,20 @@ Bestanden: `campagne/variant-v9.png`, `variant-v9a.png` en `variant-v9b.png`, ge
 - alles staat op x 144, met marges en overlap in orde;
 - het contrast in het gesprek is 7,7:1 of hoger;
 - de slogan: 5,2:1 bij H4 (de donkerste plek) en 4,5:1 bij H5, precies op de norm, omdat hij daar op het lichtere kozijn staat.
+
+## H2, verder naar rechts
+*Op verzoek van Edu: H2 (gesprek vanaf 176, slogan 1048) met de linkerlijn verder naar rechts, in stappen van 8. Bestanden: `campagne/variant-x1.png` tot en met `variant-x5.png`, gebouwd met `campagne/varianten6.py`.*
+
+| | Linkerlijn | Wat het doet |
+|---|---|---|
+| X1 | 192 | Iets naar rechts. Er is meer marge, en het blijft één lijn. |
+| X2 | 240 | Het gesprek staat in het glas en niet meer tegen de rand. De slogan staat midden onder het raam. |
+| X3 | 288 | Het blok staat ongeveer in het midden van het glas, en is daardoor het rustigst. |
+| X4 | 144 en 240 | Twee lijnen: het logo op de marge, het gesprek en de slogan ingesprongen. De afzender en de inhoud zijn gescheiden, zoals in een boek. |
+| X5 | 360 | Op een derde van de breedte. Het is het meest uitgesproken, en de slogan loopt tot vlak bij het kozijn. |
+
+**Gecontroleerd:**
+- per beeld staan de letters op één lijn, en bij X4 op de twee bedoelde lijnen;
+- marges en overlap zijn in orde, met drie groottes;
+- het contrast is 9,2:1 of hoger in het gesprek en 4,8:1 bij de slogan.
+- Bij X5 meldt de controle 1,3:1 bij Pams vraag. Dat is het vak van de regel, dat over het kozijn doorloopt. De letters zelf eindigen ruim ervoor (nagemeten met `lijn.js`).
