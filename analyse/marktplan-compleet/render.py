@@ -26,11 +26,13 @@ table.t{font-size:11.5px;line-height:1.45} table.t th{font-size:10px;padding:5px
 /* Typografisch systeem, analyse 72: drie groottes per document. Kop 40, tekst 13,5, klein 11. */
 :root{--k:40px;--t:13.5px;--s:11px}
 body,p,li,.intro,.big,.card,h3,.small,.card p,.pam-t{font-size:var(--t)}
-h1,h1.xl,.cover h1{font-size:var(--k)}
+h1,h1.xl,.cover h1,h1.num{font-size:var(--k)}
+h1.num{margin:0 0 2mm;line-height:1}
 .kick,.top,.foot,.mono,.note,table.t,table.t th,table.t td,.rows .row .n,.rows .row .w,.card .who,.hint,.src{font-size:var(--s)!important}
 .big{font-family:var(--sans);font-weight:300;color:var(--ink);letter-spacing:0;line-height:1.55}
 h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
 .ill text{font-size:10.6px}
+.src li,.src span{font-size:var(--s)!important}
 .page h1.xl{margin-top:10mm}
 
 /* Raster, analyse 73: A4, marges boven 18, zijkant 20, onder 27 mm. 12 kolommen van 9,58 mm, goot 5 mm. Tekstmaat 8 kolommen. */
@@ -127,12 +129,14 @@ h1.xl{line-height:1.05;max-width:900px}
 /* Typografisch systeem, analyse 72: kop 46, tekst 18, klein 13. */
 :root{--k:46px;--t:18px;--s:13px}
 .stage,.stage p,.stage li,.intro,.big,.card,h3,.small,.card p,.pam-t{font-size:var(--t)}
-h1,h1.xl,.cover h1{font-size:var(--k)}
+h1,h1.xl,.cover h1,h1.num{font-size:var(--k)}
+h1.num{margin:0 0 2mm;line-height:1}
 .kick,.top,.mono,.note,table.t,table.t th,table.t td,.rows .row .n,.rows .row .w,.card .who,.hint,.src,.ui,.toc a span{font-size:var(--s)!important}
 .toc a,.toc a .tt{font-size:var(--t)!important}
 .big{font-family:var(--sans);font-weight:300;color:var(--ink);letter-spacing:0;line-height:1.55}
 h3{font-family:var(--serif);font-weight:400;color:var(--ink)}
 .vis .ill text{font-size:14.6px}
+.src li,.src span{font-size:var(--s)!important}
 
 /* Raster: 1280 x 720, marges 64, 12 kolommen, goot 24. Tekst 6 kolommen, beeld 6 kolommen. */
 .stage{padding:56px 64px 52px 64px}

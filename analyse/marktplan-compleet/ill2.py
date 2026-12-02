@@ -60,3 +60,13 @@ def timeline90():
         i+=tx(0,y+4,lab,INK)+ink(f"M{xa:.0f} {y} H{xb:.0f}")+st(round(xa),y,4.5)+st(round(xb),y,4.5)
         y+=36
     return svg(620,256,i)
+
+def reach():
+    pts=[("werkgevers, pilot",330,220,True),("praktijk, kennismaking",330,175,True),("vaste groep",460,118,False),("stichting",120,235,False),("particulieren",120,60,False)]
+    i=f'''<line x1="40" y1="290" x2="600" y2="290" stroke="{INK}" stroke-width="1.6"/><line x1="40" y1="290" x2="40" y2="20" stroke="{INK}" stroke-width="1.6"/>
+{tx(600,316,"logisch: levert het bewijs dat je nodig hebt",SOFT,"end")}<text x="18" y="290" transform="rotate(-90 18 290)" fill="{SOFT}" font-size="12">dichtbij: binnen handbereik</text>
+<rect x="300" y="20" width="300" height="140" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="2 6"/>{tx(592,42,"logisch en dichtbij",INK,"end")}'''
+    for lab,x,y,mark in pts:
+        y2=300-y
+        i+=st(x,y2,7,YEL if mark else PAPER)+tx(x+14,y2+4,lab)
+    return svg(620,330,i)

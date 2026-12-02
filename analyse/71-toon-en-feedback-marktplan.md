@@ -114,3 +114,37 @@ Gebaseerd op Müller-Brockmann, Tschichold, Vignelli, Bringhurst, Gerstner, Crou
 - de twijg (twee blaadjes aan één stengel) bij de twee pilots.
 
 Caren staat er niet in, omdat haar rol naar buiten nog open is (O9).
+
+## Ronde 4 (2 december 2026): het onderzoek, met dezelfde maatstaf
+Edu vroeg het onderzoek mooi vorm te geven en het zelf na te lopen op al het commentaar bij het marktplan.
+
+**Inhoud**
+- **Toon:** de toon van Edu, zonder uitleg die de lezer onderschat.
+- **Weg:**
+  - "de ontwerper"; het is nu Pardo en Edu;
+  - Philips;
+  - "de open plek", nu "vrij, of bewust leeg";
+  - "de grootste concurrent zit buiten".
+- **ChatGPT** staat nooit meer als enige plek waar mensen terechtkunnen.
+- **De anonimiteit** wordt één keer genoemd, als voorwaarde.
+- **Nieuw:** de pagina over de soorten werkgevers (CBS en TNO, bronnen 38 tot 40).
+- **Herhaling eruit:**
+  - de inleiding onder de peiler;
+  - de zinnen "Wat het betekent:";
+  - de dubbele uitleg van de assen.
+
+**Vorm**
+- **Lettergroottes:** drie (11, 13,5 en 40; in de presentatie 13, 18 en 46). Alleen de omslag is de uitzondering. De grote getallen (20%, 29%) staan op de kopgrootte, zonder extra maat.
+- **Kleur met één betekenis:**
+  - het verloop alleen voor Pam & Sam;
+  - geel alleen voor "nu" (de pilots in "logisch of binnen handbereik").
+
+  De mintkleurige zone is een gestippeld kader in inkt geworden.
+- **Beeldtaal en opmaak:** één beeldtaal in inkt, het raster, een aflopende foto op de omslag (de muur met schaduw), en geen Caren.
+- **Bronnenlijst:** de nummers staan als tekst, zodat ze niet in de kolom ernaast kunnen hangen.
+- **Gecontroleerd:**
+  - geen botsingen;
+  - niets over de rand;
+  - de gemeten lettergroottes;
+
+  in het document en in de presentatie.
