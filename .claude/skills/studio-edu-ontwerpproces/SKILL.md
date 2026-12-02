@@ -149,6 +149,12 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 - **Data:** de titel geeft het inzicht, labels in de grafiek, grijs voor de rest, en trouw aan de cijfers.
 - **Beweging:** alleen wat nodig is; productief voor een handeling, expressief voor een begin; hoe drukker het beeld, hoe subtieler.
 
+Aanvullingen (2 december 2026):
+- **Typografie:** stapel koppen over twee of drie regels; geen kapitalen in lopende tekst.
+- **Kleur:** toets het contrast tegen de zwakste kleur van een verloop.
+- **Beweging:** animeer tussen kleuren, niet met doorzichtigheid.
+- **Papier:** in de hand is 6 pt de kleinste letter.
+
 **8b. Controleren vóór je laat zien (verplicht)**
 - **Geen botsingen:** geen tekst over tekst, en geen lijn of vorm door tekst. Ook niet in illustraties, en ook niet in een andere uitvoer (PDF en presentatie hebben andere maten). Controleer dit automatisch op elke pagina. Komt de controle niet op nul, dan laat je het niet zien.
 - **Niets over de rand:** elke pagina en dia valt binnen haar vlak.
@@ -160,6 +166,8 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 - Een principe dat je opschrijft, pas je toe en toets je op elke pagina.
 - Weet je niet precies wat een principe inhoudt, bestudeer het dan eerst bij de bron.
 - Zeg wat uit een bron komt en wat uit eigen kennis.
+- **In een skill komt alleen wat bij de bron gecontroleerd is.** Wat uit zoekresultaten komt, staat als "onbevestigd" tot het is nagelezen. (Les uit analyse 74: van de zoekresultaten bleken vier punten niet te kloppen of niet bij de bron te staan.)
+- **Een eigen regel schrijf je op als eigen regel.** Hang hem niet aan een bekende naam.
 
 ## 6. Rolverdeling en eerlijkheid
 - **Claude verbreedt:** onderzoek, schetsen, richtingen, uitwerking. **De ontwerper kiest:** smaak en oordeel. **De klant en echte gebruikers corrigeren.**
