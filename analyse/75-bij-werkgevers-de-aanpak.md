@@ -75,10 +75,15 @@ Akkoord van Edu op de punten van de controle.
 
 **Nieuw: een voorstel voor wanneer de pilot geslaagd is.** Drempels voor gebruik, terugkomen, waardering, afronden, veiligheid en de werkgever. Edu en Pardo stellen ze vast.
 
-## Toegevoegd: de campagne (2 december 2026)
-Nieuwe pagina 15, "Eén dag, drie momenten", na de routekaart, bij route 3 ("De propositie vertellen"). Op de pagina staan:
-- het eerste campagnebeeld (08:10, variant X2 uit analyse 79);
-- de drie momenten met de zin en de vraag;
-- de notitie dat het een schets is, met een foto die met AI is gemaakt.
+## Toegevoegd: de propositie en de campagne (2 december 2026)
+Nieuwe pagina 15, na de routekaart, bij route 3 ("De propositie vertellen").
 
-De presentatie heeft nu 18 slides. De PDF en de offline zip zijn opnieuw gemaakt en gecontroleerd, ook zonder internet.
+- **De kop is de propositie:** "Werkgevers helpen wie om hulp vraagt. Pam & Sam is er voor iedereen daarvóór." Dat is de zin van Edu.
+- **Drie rijen:**
+  - het gat;
+  - wat Pam & Sam is;
+  - hoe we het vertellen: "Pam & Sam is er altijd, en eerder", één dag, drie momenten.
+- **Daarbij** het eerste campagnebeeld (08:10, variant X2 uit analyse 79), met de notitie dat het een schets is, met een foto die met AI is gemaakt.
+- **Op de slide** zijn de rijen korter, zodat alles past. In het document staat de volledige tekst.
+
+De presentatie heeft 18 slides. De PDF en de offline zip zijn opnieuw gemaakt en gecontroleerd, ook zonder internet.
