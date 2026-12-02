@@ -49,6 +49,26 @@ Voeg bij elke prompt de bloemfoto uit de huisstijl toe als referentie. Het gaat 
 **Foto 3, 21:40, thuis:**
 > Evening. A simple kitchen table, one small lamp giving a soft, low light. A single mug of tea, a chair pulled back slightly. The rest of the room falls away into calm, muted shade. Quiet, not lonely.
 
+## Tweede set: de momenten als bloem (op verzoek van Edu)
+In plaats van een scène is elk moment één stengel, in de stijl van de bloemfoto's uit de huisstijl. De bloem draagt het gevoel van het moment, zonder het letterlijk te maken. Stuur ook hier de bloemfoto mee als referentie.
+
+**Stijl, plak dit boven elke prompt:**
+> Use the attached photo as a reference for style, light, colour and composition: a single stem against a plain, soft sage-grey background, diffuse light, a muted palette, low contrast, matte, a fine natural grain, lots of calm empty space. Quiet, delicate, minimal, like a still life. No vase, no table, no other objects, no text, no saturated colours, no glow. Landscape, 4:3, with the stem placed off-centre so there is open space beside it.
+
+**Bloem 1, 08:10, het begin van de dag:**
+> A single closed bud on a slender, upright stem, just before it opens. Pale green with a hint of cream. Early, expectant, still.
+
+**Bloem 2, 14:30, na een overleg:**
+> A single stem that bends in a soft curve, its one flower turned slightly away, a leaf folded inward. Something held back, not broken.
+
+**Bloem 3, 21:40, thuis:**
+> A single open flower, soft cream petals, resting gently on a curved stem as if leaning back. Calm and settled at the end of the day, not wilting.
+
+**Waar de twee sets verschillen**
+- **De scènes** maken het moment herkenbaar.
+- **De bloemen** maken het gevoel herkenbaar, en zijn meteen Pam & Sam, ook zonder logo.
+- **De bloemen** sluiten het sterkst aan op de huisstijl. Het risico is dat ze te poëtisch zijn voor HR. De zin en de vraag eronder maken het weer concreet.
+
 ## Kritische lezing
 - **Het gaat vooral over werk.** Dat past bij werkgevers als koper, maar het derde moment (thuis) laat zien dat het verder gaat dan het werk.
 - **21:40 mag geen crisis worden.** Daarom staan er een kop thee en een zacht licht in: rust, geen nood.
