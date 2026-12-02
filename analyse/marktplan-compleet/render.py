@@ -153,7 +153,7 @@ p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .coverbg img{object-fit:cover;object-position:center}
 .slide.cover .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 /* Eén kolom: de tekstmaat blijft 8 van de 12 kolommen (ongeveer 70 tekens). */
-.grid.one .txt{max-width:768px}
+.grid.one .txt > p,.grid.one .txt > ul,.grid.one .txt > .rows,.grid.one .txt > .two,.grid.one .txt > .cards{max-width:768px}
 '''
 DECK_JS='''
 const deck=document.querySelector('.deck'),slides=[...document.querySelectorAll('.slide')],cnt=document.getElementById('cnt'),toc=document.getElementById('toc');

@@ -53,3 +53,24 @@
 - **De drie soorten werkgevers** uit het onderzoek.
 - **Wat er na de pilot komt,** met maanden.
 - **De zes stappen in 90 dagen,** met de begroting in uren.
+
+## Ronde 2 (2 december 2026): na de inhoudelijke controle
+Akkoord van Edu op de punten van de controle.
+1. "Niemand kijkt mee" is overal: "en dat tonen we aan, voordat de pilot begint."
+2. De drie soorten werkgevers zijn een brede lijst met sectoren in het midden- en kleinbedrijf geworden, met een kolom "In ons netwerk?" die Pardo invult. Stressvol werk volgens CBS 2025. De pilot heet nu drie tot vijf werkgevers, zonder het aantal medewerkers.
+3. "Zodat niemand wordt geteld" is "zodat niemand gevolgd wordt" geworden.
+4. De bedrijfsarts is "pas als iemand al uitvalt", zonder "duur".
+5. "Vastlopen" is eruit; het gaat nu over worstelen met jezelf.
+6. "Vanuit de werkgever is er vóór de hulp niets."
+7. Route 3 heet "De propositie vertellen", met uitleg.
+8. Grote bedrijven:
+   - Philips heeft geen budget;
+   - grote bedrijven hebben al een platform (OpenUp, Headspace, Unmind);
+   - kleine bedrijven nog niet.
+
+   Particulieren bereik je met bewijs en advertenties, en die hebben we geen van beide.
+9. Bij het verzuimcijfer: "We beloven geen minder verzuim. We bieden een plek eerder."
+
+**De prijs** volgt uit de kosten. Edu en Pardo stellen hem vast.
+
+**Nieuw: een voorstel voor wanneer de pilot geslaagd is.** Drempels voor gebruik, terugkomen, waardering, afronden, veiligheid en de werkgever. Edu en Pardo stellen ze vast.
