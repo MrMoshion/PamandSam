@@ -107,6 +107,8 @@ p,li,td{hyphens:manual;-webkit-hyphens:manual;text-wrap:pretty}
 .coverbg .fig,.coverbg img{height:100%;width:100%;max-height:none}
 .coverbg img{object-fit:cover;object-position:center}
 .slide.cover .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* Eén kolom: de tekstmaat blijft 8 van de 12 kolommen (ongeveer 70 tekens). */
+.grid.one .txt{max-width:768px}
 </style><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="r1" viewBox="0 0 34 34"><circle cx="10" cy="17" r="5.5"/><circle cx="24" cy="17" r="5.5"/><path d="M15.5 17h3"/></symbol>
 <symbol id="r2" viewBox="0 0 34 34"><circle cx="8" cy="17" r="4.5"/><circle cx="26" cy="17" r="4.5"/><path d="M13 17h8M18 13.5l3.5 3.5-3.5 3.5"/></symbol>

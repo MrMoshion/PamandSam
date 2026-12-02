@@ -8,3 +8,7 @@ import onderzoek
 open('onderzoek-doc.html','w').write(doc("Onderzoek Pam & Sam",onderzoek.R,"onderzoek"))
 open('onderzoek-deck.html','w').write(deck("Onderzoek Pam &amp; Sam",onderzoek.R,"onderzoek"))
 print("ok2")
+import kort
+open('kort-deck.html','w').write(deck("Pam &amp; Sam bij werkgevers",kort.K,"bij werkgevers"))
+open('kort-doc.html','w').write(doc("Pam & Sam bij werkgevers",kort.K,"bij werkgevers"))
+print("ok3")
