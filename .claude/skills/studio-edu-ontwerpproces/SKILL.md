@@ -149,31 +149,11 @@ Grafische vormgeving is vorm en inhoud samenbrengen (Paul Rand). Elke keuze is e
 - **Data:** de titel geeft het inzicht, labels in de grafiek, grijs voor de rest, en trouw aan de cijfers.
 - **Beweging:** alleen wat nodig is; productief voor een handeling, expressief voor een begin; hoe drukker het beeld, hoe subtieler.
 
-Rechtstreeks gelezen op ibm.com/design/language (2 december 2026):
-- **Ruimte en raster:**
-  - Afstanden zijn veelvouden van de eenheid: 1, 2, 3, 4, 6, 8, 10 of 12 keer.
-  - Deel door twee: 1, 2, 4, 8 of 16 kolommen, en houd die keuze vast in het hele document.
-  - Verdeel het zetvlak, niet het hele vel. Tekst lijnt uit op de goten.
-  - Op papier hangt de eenheid af van de leesafstand. In de hand is dat 2 mm, met 6 pt als kleinste letter.
-  - Beeldvlakken in vaste verhoudingen: 16:9, 4:3, 3:2, 2:1 of 1:1. De breedte volgt de kolommen, de hoogte volgt daaruit.
-- **Typografie:**
-  - Stapel koppen over twee of drie regels.
-  - Benadruk met één middel tegelijk.
-  - Geen kapitalen in lopende tekst.
-- **Kleur:**
-  - Een verloop heeft hooguit twee kleuren die dicht bij elkaar liggen.
-  - Toets het contrast tegen de zwakste kleur van het verloop.
-  - Geef betekenis nooit alleen met kleur.
-- **Lijnwerk:**
-  - Geen lijndiktes die te veel op elkaar lijken.
-  - De ruimte tussen lijnen is minstens zo groot als de lijndikte.
-  - Gebruik hoeken in stappen van 15°.
-- **Beweging:**
-  - Hoe drukker het beeld, hoe kleiner de beweging.
-  - Animeer tussen kleuren, niet met doorzichtigheid.
-- **Opmaak:**
-  - Ritme zoals in muziek: een vaste eenheid die terugkomt, met één bewuste afwijking (AABA).
-  - Liever asymmetrie in balans dan perfecte symmetrie.
+Aanvullingen (2 december 2026):
+- **Typografie:** stapel koppen over twee of drie regels; geen kapitalen in lopende tekst.
+- **Kleur:** toets het contrast tegen de zwakste kleur van een verloop.
+- **Beweging:** animeer tussen kleuren, niet met doorzichtigheid.
+- **Papier:** in de hand is 6 pt de kleinste letter.
 
 **8b. Controleren vóór je laat zien (verplicht)**
 - **Geen botsingen:** geen tekst over tekst, en geen lijn of vorm door tekst. Ook niet in illustraties, en ook niet in een andere uitvoer (PDF en presentatie hebben andere maten). Controleer dit automatisch op elke pagina. Komt de controle niet op nul, dan laat je het niet zien.
