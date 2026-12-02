@@ -37,8 +37,8 @@ K.append(dict(id="grote",label="wat het betekent",kick="Wat het voor ons beteken
              ("3","","Daar kunnen we nog niet mee concurreren","We hebben nog geen bewijs.",""),
              ("4","","Kleine bedrijven hebben dat nog niet","Daar spelen wij op in.","")])))
 
-K.append(dict(id="mkb",label="wat het betekent",kick="Kleine en middelgrote bedrijven",title="Zij hebben zo'n plek nog niet",
-  body=table(["Wat ze nu gebruiken",""],[["ChatGPT of een andere app","Een gesprek zonder einde, dat meegaat met wat je denkt"],["Vrienden en collega's","Waardevol, maar niet altijd beschikbaar, en niet alles zeg je hardop"],["De bedrijfsarts","Pas als iemand al uitvalt"],["Niets","Ze worstelen er alleen mee"]],["34%","66%"])+
+K.append(dict(id="mkb",label="wat het betekent",kick="Kleine en middelgrote bedrijven",title="Zij hebben zo’n plek nog niet",
+  body=table(["Wat ze nu gebruiken",""],[["ChatGPT of een andere app","Een gesprek zonder einde, dat meegaat met wat je denkt"],["Vrienden en collega’s","Waardevol, maar niet altijd beschikbaar, en niet alles zeg je hardop"],["De bedrijfsarts","Pas als iemand al uitvalt"],["Niets","Ze worstelen er alleen mee"]],["34%","66%"])+
    '<h3>De vraag aan de werkgever</h3><p>Je wilt goed zorgen voor je mensen. Laat ze Pam &amp; Sam uitproberen.</p>'))
 
 K.append(dict(id="voordelen",label="wat het betekent",kick="Waarom Pam &amp; Sam",title="Wat de werkgever krijgt",
