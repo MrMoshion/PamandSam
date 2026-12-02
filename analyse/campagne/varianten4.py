@@ -18,11 +18,10 @@ CSS = """
 """.replace("__FOTO__", FOTO)
 FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..500&family=Courier+Prime&family=Hanken+Grotesk:wght@300;400&display=swap">'
 
-def beeld(id, vel, invoer):
+def beeld(id, vel, invoer, y0=224, slogan=1096):
     # Eén linkerlijn (X) voor alles: logo, tijd, gesprek en slogan. Afstanden in stappen van 8.
     # Label 20 op regel 24, tekst 34 op regel 44. Label naar tekst 8, tussen beurten 48, na de tijd 48.
     X = 144
-    y0 = 224  # gelijk in de hele reeks, ruim boven het raamkozijn
     h = []
     lab = 'font-size:20px;line-height:24px'
     txt = 'font-size:34px;line-height:44px'
@@ -39,10 +38,11 @@ def beeld(id, vel, invoer):
     if vel:
         h.insert(0, f'<div class="abs" style="left:{X - 48}px;top:{y0 - 48}px;width:{656 + 96}px;height:{y - 48 - y0 + 96}px;background:rgba(247,247,244,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)"></div>')
     h.append(f'<div class="abs t logo ink" style="left:{X}px;top:96px;font-size:28px;padding:0">Pam &amp; Sam</div>')
-    h.append(f'<p class="abs t sans licht" style="left:{X}px;top:1096px;font-size:40px;line-height:48px">Pam &amp; Sam is er altijd, en eerder.</p>')
+    h.append(f'<p class="abs t sans licht" style="left:{X}px;top:{slogan}px;font-size:40px;line-height:48px">Pam &amp; Sam is er altijd, en eerder.</p>')
     return f'<section class="beeld" id="{id}">' + "".join(h) + '</section>'
 
+# V9b, op verzoek van Edu: het gesprek 48 lager, de slogan 48 hoger.
 html = (f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>Varianten beeld 1, ronde 4</title>{FONTS}<style>{CSS}</style></head><body>'
-        + beeld("v9", True, True) + beeld("v9a", False, True) + beeld("v9b", False, False) + "</body></html>")
+        + beeld("v9", True, True) + beeld("v9a", False, True) + beeld("v9b", False, False, y0=272, slogan=1048) + "</body></html>")
 open(os.path.join(HERE, "varianten4.html"), "w").write(html)
 print("ok")

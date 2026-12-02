@@ -170,7 +170,7 @@ Bestanden: `campagne/variant-v9.png`, `variant-v9a.png` en `variant-v9b.png`, ge
 ## De drie
 - **V9, met vel en invoer:** het schermbeeld. Het is duidelijk een product, en het minst een foto.
 - **V9a, zonder vel, met invoer:** het gesprek staat in de mist. De invoerregel en de knop zeggen: jij bent aan de beurt.
-- **V9b, zonder vel en zonder invoer:** alleen de twee beurten. Dit is het stilst, het gesprek als ondertitel in de vorm van de site.
+- **V9b, zonder vel en zonder invoer:** alleen de twee beurten. Dit is het stilst, het gesprek als ondertitel in de vorm van de site. Na feedback van Edu staat het gesprek 48 lager (vanaf y 272) en de slogan 48 hoger (y 1048). Het gesprek staat nu midden in het lichte deel van het glas, en de slogan dichter bij het beeld.
 
 ## Gecontroleerd
 - **Uitlijning:** de letters beginnen bij alle drie op x 144. Alleen "Verstuur" niet, en die sluit rechts aan.
