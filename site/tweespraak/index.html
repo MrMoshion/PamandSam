@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pam &amp; Sam</title>
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<header class="kop">
+  <a class="logo" href="index.html" data-t="logo">Pam &amp; Sam</a>
+  <a href="lees.html" data-href="lees" data-t="menuLees">Wat is dit?</a>
+  <a href="#" id="taal" data-t="menuTaal" lang="en">EN</a>
+  <a href="lees.html#inloggen" data-href="inloggen" data-t="menuIn">Inloggen</a>
+</header>
+
+<main id="main">
+  <!-- Begin: schrijven is de eerste handeling -->
+  <section id="begin">
+    <p class="aanloop" data-t="aanloop">Iedereen worstelt weleens met zichzelf.</p>
+    <div class="beurt pam"><span class="wie">Pam <span class="ai">· AI</span></span><p class="zin" style="margin:0" data-t="pam0">Waar zit je mee?</p></div>
+    <div class="beurt sam"><span class="wie">Sam <span class="ai">· AI</span></span><p class="zin" style="margin:0" data-t="sam0">Wat wil je vandaag helder krijgen?</p></div>
+    <div class="beurt jij">
+      <label class="wie" for="eerste" data-t="jij">Jij</label>
+      <textarea id="eerste" class="veld" data-ph="ph0" placeholder="Schrijf het zoals het in je hoofd zit."></textarea>
+      <div class="knoppen">
+        <button class="knop pam" data-naar="pam" data-t="naarPam">Naar Pam</button>
+        <button class="knop" data-naar="sam" data-t="naarSam">Naar Sam</button>
+      </div>
+      <p class="feiten" data-t="feiten1">Je praat met AI, niet met een mens. Gratis gesprekken bewaren we niet.</p>
+      <p class="feiten" style="margin-top:0.25rem" data-t="feiten2">Zes vragen gratis, zonder e-mailadres. Donkere gedachten? Bel 113 of 0800-0113, dag en nacht.</p>
+    </div>
+  </section>
+
+  <!-- Het gesprek -->
+  <section id="gesprek" class="gesprek" hidden>
+    <div class="balk">
+      <span class="teller" id="teller"></span>
+      <button class="stil" id="wissel"></button>
+    </div>
+    <div id="beurten"></div>
+    <div id="invoer" class="beurt jij">
+      <label class="wie" for="veld" data-t="jij">Jij</label>
+      <textarea id="veld" class="veld"></textarea>
+      <p class="hint" id="melding" hidden></p>
+      <div class="knoppen"><button class="knop" id="stuur" data-t="stuur">Verstuur</button></div>
+    </div>
+    <div id="einde"></div>
+  </section>
+</main>
+
+<footer class="voet">
+  <p data-t="voet113">Pam &amp; Sam is geen hulpverlening. Bij acuut gevaar: 112. Donkere gedachten: 113 of 0800-0113.</p>
+  <p data-t="voetBV">Een product van SEC Pardo BV, Amsterdam · KvK 57637686</p>
+  <p data-t="proto">Prototype: Pam en Sam antwoorden hier met voorbeeldzinnen.</p>
+</footer>
+
+<script>
+const T = {
+  nl: {
+    logo:'Pam & Sam', menuLees:'Wat is dit?', menuTaal:'EN', menuIn:'Inloggen',
+    aanloop:'Iedereen worstelt weleens met zichzelf.',
+    pam0:'Waar zit je mee?', sam0:'Wat wil je vandaag helder krijgen?',
+    jij:'Jij', ph0:'Schrijf het zoals het in je hoofd zit.',
+    naarPam:'Naar Pam', naarSam:'Naar Sam', stuur:'Verstuur',
+    feiten1:'Je praat met AI, niet met een mens. Gratis gesprekken bewaren we niet.',
+    feiten2:'Zes vragen gratis, zonder e-mailadres. Donkere gedachten? Bel 113 of 0800-0113, dag en nacht.',
+    voet113:'Pam & Sam is geen hulpverlening. Bij acuut gevaar: 112. Donkere gedachten: 113 of 0800-0113.',
+    voetBV:'Een product van SEC Pardo BV, Amsterdam · KvK 57637686',
+    proto:'Prototype: Pam en Sam antwoorden hier met voorbeeldzinnen.',
+    teller:(n,m)=>`Vraag ${n} van ${m}, gratis`,
+    wisselNaar:s=>`Wissel naar ${s}`,
+    denkt:s=>`${s} denkt na`,
+    markeerHint:'Tik op een zin van jezelf om hem geel te markeren.',
+    slotHint:'Jouw laatste woord. Hierop antwoordt niemand.',
+    slotKnop:'Sluit af',
+    druk:'Het is even druk. Je tekst staat nog in het veld. Probeer het over een minuut opnieuw.',
+    vanJou:'Dit gesprek is van jou.',
+    alleenHier:'Het staat alleen in deze browser. Sluit je hem, dan is het weg.',
+    bewaar:'Bewaar als tekst',
+    verder:'Wil je verder met Pam en Sam? Dan ga je verder in dit gesprek.',
+    maand:'€9,99 per maand, elke maand opzegbaar', jaar:'€99,90 per jaar, twee maanden gratis',
+    email:'Je e-mailadres vragen we pas bij het betalen. Betalen gaat via Stripe.',
+    klaar:'Klaar voor nu', jouwSlot:'Jouw slot',
+    pam:['Dat klinkt als iets wat al een tijd meegaat. Wat voel je, nu je het zo opschrijft?',
+         'Wat maakt dat het juist nu zo zwaar weegt?',
+         'Kijk eens naar jezelf zoals een goede vriendin dat zou doen. Wat zie je dan?',
+         'Wat heb je eigenlijk nodig, los van wat er van je verwacht wordt?',
+         'We gaan zo afronden. Nog één vraag: wat weet je nu wat je aan het begin nog niet wist?',
+         'Wat neem je mee?'],
+    sam:['Helder. Wat is het probleem precies, in één zin?',
+         'Wat heb je al geprobeerd, en wat leverde dat op?',
+         'Wat gebeurt er als je niets doet?',
+         'Welke stap is klein genoeg om morgen te zetten?',
+         'We ronden zo af. Laatste vraag: wat is nu het belangrijkste?',
+         'Wat neem je mee?'],
+    wisselPam:'Pam hier. Ik heb meegelezen. Neem je tijd.',
+    wisselSam:'Sam hier. Ik heb meegelezen. We gaan verder.'
+  },
+  en: {
+    logo:'Pam & Sam', menuLees:'What is this?', menuTaal:'NL', menuIn:'Log in',
+    aanloop:'Everyone struggles with themselves sometimes.',
+    pam0:'What’s on your mind?', sam0:'What do you want to get clear today?',
+    jij:'You', ph0:'Write it the way it sits in your head.',
+    naarPam:'To Pam', naarSam:'To Sam', stuur:'Send',
+    feiten1:'You’re talking to AI, not a person. We don’t keep free conversations.',
+    feiten2:'Six questions free, no email address. Dark thoughts? In the Netherlands call 113, day and night.',
+    voet113:'Pam & Sam is not a care service. In an emergency: 112. Dark thoughts: 113 or 0800-0113, or findahelpline.com.',
+    voetBV:'A product of SEC Pardo BV, Amsterdam · KvK 57637686',
+    proto:'Prototype: Pam and Sam answer with example sentences here.',
+    teller:(n,m)=>`Question ${n} of ${m}, free`,
+    wisselNaar:s=>`Switch to ${s}`,
+    denkt:s=>`${s} is thinking`,
+    markeerHint:'Tap one of your own sentences to mark it yellow.',
+    slotHint:'Your last word. Nobody replies to this.',
+    slotKnop:'Close',
+    druk:'It’s busy for a moment. Your text is still in the field. Try again in a minute.',
+    vanJou:'This conversation is yours.',
+    alleenHier:'It only lives in this browser. Close it and it’s gone.',
+    bewaar:'Save as text',
+    verder:'Want to go on with Pam and Sam? You’ll continue in this conversation.',
+    maand:'€9.99 a month, cancel any month', jaar:'€99.90 a year, two months free',
+    email:'We only ask for your email address when you pay. Payment runs through Stripe.',
+    klaar:'Done for now', jouwSlot:'Your close',
+    pam:['That sounds like something you’ve carried for a while. What do you feel, now that you’ve written it down?',
+         'What makes it weigh so much right now?',
+         'Look at yourself the way a good friend would. What do you see?',
+         'What do you actually need, apart from what’s expected of you?',
+         'We’ll wrap up soon. One more question: what do you know now that you didn’t at the start?',
+         'What do you take with you?'],
+    sam:['Clear. What exactly is the problem, in one sentence?',
+         'What have you tried so far, and what did it get you?',
+         'What happens if you do nothing?',
+         'Which step is small enough to take tomorrow?',
+         'We’ll wrap up soon. Last question: what matters most now?',
+         'What do you take with you?'],
+    wisselPam:'Pam here. I’ve read along. Take your time.',
+    wisselSam:'Sam here. I’ve read along. Let’s go on.'
+  }
+};
+
+// De taal staat op één plek: die van de pagina. Een stem kiezen verandert haar nooit.
+const params = new URLSearchParams(location.search);
+const TAAL = params.get('lang') === 'en' ? 'en' : 'nl';
+const t = T[TAAL];
+document.documentElement.lang = TAAL;
+document.querySelectorAll('[data-t]').forEach(e => { const v = t[e.dataset.t]; if (typeof v === 'string') e.textContent = v; });
+document.querySelectorAll('[data-ph]').forEach(e => e.placeholder = t[e.dataset.ph]);
+document.querySelectorAll('[data-href]').forEach(e => { if (TAAL === 'en') e.href = e.getAttribute('href').replace('lees.html', 'lees.html?lang=en'); });
+document.getElementById('taal').lang = TAAL === 'en' ? 'nl' : 'en';
+document.getElementById('taal').href = TAAL === 'en' ? 'index.html' : 'index.html?lang=en';
+
+const MAX = 6;
+const NAAM = { pam: 'Pam', sam: 'Sam' };
+let stem = null, gebruikt = 0, stap = 0, log = [], markeerUitgelegd = false;
+const $ = id => document.getElementById(id);
+
+function beurt(wie, tekst, opties = {}) {
+  const d = document.createElement('div');
+  d.className = 'beurt nieuw ' + wie;
+  const label = document.createElement('span');
+  label.className = 'wie';
+  label.innerHTML = wie === 'jij' ? (opties.slot ? t.jouwSlot : t.jij) : `${NAAM[wie]} <span class="ai">· AI</span>`;
+  const p = document.createElement('p');
+  p.className = 'zin'; p.style.margin = '0';
+  if (wie === 'jij') {
+    // Elke zin is los te markeren: geel is alleen voor wat jij zelf belangrijk vindt.
+    tekst.split(/(?<=[.!?])\s+/).forEach((z, i, a) => {
+      const s = document.createElement('span');
+      s.dataset.zin = ''; s.tabIndex = 0; s.textContent = z;
+      s.setAttribute('role', 'button'); s.setAttribute('aria-pressed', 'false');
+      const wissel = () => { const m = s.classList.toggle('gemarkeerd'); s.setAttribute('aria-pressed', m); s.innerHTML = m ? `<mark>${esc(z)}</mark>` : esc(z); };
+      s.addEventListener('click', wissel);
+      s.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); wissel(); } });
+      p.append(s); if (i < a.length - 1) p.append(' ');
+    });
+  } else p.textContent = tekst;
+  d.append(label, p);
+  $('beurten').append(d);
+  log.push((wie === 'jij' ? t.jij : NAAM[wie]) + ': ' + tekst);
+  return d;
+}
+const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+
+function balk() {
+  $('teller').textContent = t.teller(Math.min(gebruikt + 1, MAX), MAX);
+  $('wissel').textContent = t.wisselNaar(NAAM[stem === 'pam' ? 'sam' : 'pam']);
+}
+
+function antwoord(tekst, klaar) {
+  const w = document.createElement('p');
+  w.className = 'typt'; w.textContent = t.denkt(NAAM[stem]) + '…';
+  $('beurten').append(w);
+  $('stuur').disabled = true;
+  // Tempo als karakter (11): Pam bedachtzamer, Sam directer.
+  setTimeout(() => { w.remove(); beurt(stem, tekst); $('stuur').disabled = false; klaar && klaar(); }, stem === 'pam' ? 1800 : 900);
+}
+
+function start(naar, tekst) {
+  stem = naar;
+  $('begin').hidden = true; $('gesprek').hidden = false;
+  beurt(stem, t[stem + '0']);
+  verstuur(tekst);
+}
+
+function verstuur(tekst) {
+  if (!tekst.trim()) return;
+  if (params.get('druk') === '1' && gebruikt === 1) {
+    // Zo hoort een 429 in het gesprek te voelen: niets weg, rustig opnieuw.
+    params.delete('druk');
+    $('veld').value = tekst; const m = $('melding'); m.textContent = t.druk; m.hidden = false; return;
+  }
+  $('melding').hidden = true;
+  beurt('jij', tekst);
+  gebruikt++;
+  if (!markeerUitgelegd) { markeerUitgelegd = true; const h = document.createElement('p'); h.className = 'hint nieuw'; h.textContent = t.markeerHint; $('beurten').append(h); }
+  $('veld').value = '';
+  if (gebruikt >= MAX) {
+    $('invoer').hidden = true;
+    antwoord(t[stem][5], slot);
+  } else {
+    antwoord(t[stem][Math.min(stap++, 4)], () => { balk(); $('veld').focus(); });
+  }
+  balk();
+}
+
+// Het gratis gesprek heeft een eigen einde: eerst jouw slot, dan pas het aanbod.
+function slot() {
+  $('teller').textContent = '';
+  $('wissel').hidden = true;
+  const s = document.createElement('div'); s.className = 'slot nieuw';
+  s.innerHTML = `<p class="hint">${t.slotHint}</p><textarea class="veld" id="slotveld" aria-label="${t.jouwSlot}"></textarea><div class="knoppen"><button class="knop" id="sluit">${t.slotKnop}</button></div>`;
+  $('einde').append(s);
+  $('slotveld').focus();
+  $('sluit').onclick = () => {
+    const v = $('slotveld').value.trim(); if (!v) return;
+    s.remove(); beurt('jij', v, { slot: true }); aanbod();
+  };
+}
+
+function aanbod() {
+  const v = document.createElement('div'); v.className = 'vel nieuw';
+  v.innerHTML = `<h2>${t.vanJou}</h2><p>${t.alleenHier}</p>
+    <div class="knoppen" style="margin-bottom:1.5rem"><button class="knop licht" id="bewaar">${t.bewaar}</button></div>
+    <p>${t.verder}</p>
+    <div class="prijzen"><a class="knop" href="#">${t.maand}</a><a class="knop licht" href="#">${t.jaar}</a></div>
+    <p class="hint">${t.email}</p>
+    <button class="stil" id="klaar">${t.klaar}</button>`;
+  $('einde').append(v);
+  $('bewaar').onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([log.join('\n\n')], { type: 'text/plain' }));
+    a.download = 'pam-en-sam-gesprek.txt'; a.click();
+  };
+  $('klaar').onclick = () => location.href = TAAL === 'en' ? 'index.html?lang=en' : 'index.html';
+}
+
+document.querySelectorAll('[data-naar]').forEach(b => b.onclick = () => start(b.dataset.naar, $('eerste').value));
+$('stuur').onclick = () => verstuur($('veld').value);
+$('veld').addEventListener('keydown', e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) verstuur($('veld').value); });
+$('wissel').onclick = () => {
+  stem = stem === 'pam' ? 'sam' : 'pam';
+  beurt(stem, stem === 'pam' ? t.wisselPam : t.wisselSam);
+  balk();
+};
+</script>
+</body>
+</html>

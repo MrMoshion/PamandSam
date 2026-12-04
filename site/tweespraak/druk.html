@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Even rustig aan · Pam &amp; Sam</title>
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<!-- nginx: limit_req_status 429; error_page 429 /druk.html; -->
+<header class="kop"><a class="logo" href="/">Pam &amp; Sam</a></header>
+<main>
+  <div class="beurt sam" style="margin-top:2.5rem">
+    <span class="wie">Pam &amp; Sam</span>
+    <h1 class="zin">Het is even druk.</h1>
+  </div>
+  <p>Er komen nu veel berichten tegelijk binnen. Je hebt niets fout gedaan. Ga terug naar je gesprek en probeer het over een minuut opnieuw.</p>
+  <div class="knoppen"><button class="knop" onclick="history.length > 1 ? history.back() : location.href = '/'">Terug naar je gesprek</button></div>
+  <p class="feiten">Donkere gedachten? Bel 113 of 0800-0113, dag en nacht. Bij acuut gevaar: 112.</p>
+
+  <div class="beurt sam" lang="en" style="margin-top:3rem">
+    <span class="wie">In English</span>
+    <p style="margin:0">It’s busy for a moment. You did nothing wrong. Go back to your conversation and try again in a minute.</p>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pam &amp; Sam · de stapel</title>
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<header class="kop">
+  <a class="logo" href="stapel.html">Pam &amp; Sam</a>
+  <a href="lees.html">Wat is dit?</a>
+  <a href="#" lang="en">EN</a>
+  <a href="lees.html#inloggen">Inloggen</a>
+</header>
+
+<main>
+  <!-- Route C: geen chat. Een stapel van drie vragen, één per vel, en jouw slot. -->
+  <section id="begin">
+    <p class="aanloop">Iedereen worstelt weleens met zichzelf.</p>
+    <p style="margin:0 0 0.5rem">Drie vragen, één per vel. Jij schrijft de antwoorden. Wie stelt ze?</p>
+    <div class="kies">
+      <button data-hand="pam"><span class="wie">Pam <span class="ai">· AI</span></span><span class="zin" style="display:block;font:italic 400 var(--groot)/1.25 var(--serif)">Waar zit je mee?</span></button>
+      <button data-hand="sam"><span class="wie">Sam <span class="ai">· AI</span></span><span class="zin" style="display:block;font:400 var(--groot)/1.25 var(--serif)">Wat wil je helder krijgen?</span></button>
+    </div>
+    <p class="feiten">Je schrijft voor AI, niet voor een mens. We bewaren niets.</p>
+    <p class="feiten" style="margin-top:0.25rem">Twee stapels gratis, zonder e-mailadres. Donkere gedachten? Bel 113 of 0800-0113, dag en nacht.</p>
+  </section>
+
+  <section id="stapel" class="stapel" hidden>
+    <div class="kaart" id="kaart"></div>
+    <div class="randen" id="randen" aria-hidden="true"><span></span><span></span><span></span></div>
+  </section>
+
+  <section id="blad" hidden></section>
+</main>
+
+<footer class="voet">
+  <p>Pam &amp; Sam is geen hulpverlening. Bij acuut gevaar: 112. Donkere gedachten: 113 of 0800-0113.</p>
+  <p>Een product van SEC Pardo BV, Amsterdam · KvK 57637686</p>
+  <p>Prototype: in het echte product schrijft Pam of Sam elke volgende vraag op jouw vorige antwoord.</p>
+</footer>
+
+<script>
+const VRAGEN = {
+  pam: ['Waar zit je mee?', 'Wat raakt je daar het meest aan?', 'Wat heb je eigenlijk nodig?'],
+  sam: ['Wat wil je helder krijgen?', 'Wat houdt je tegen?', 'Wat is de kleinste stap die je morgen kunt zetten?']
+};
+const NAAM = { pam: 'Pam', sam: 'Sam' };
+let hand, n = 0, antwoorden = [];
+const $ = id => document.getElementById(id);
+
+function kaart() {
+  const slot = n === 3;
+  const vraag = slot ? 'Wat neem je mee?' : VRAGEN[hand][n];
+  const stijl = hand === 'pam' ? 'italic' : 'normal';
+  $('kaart').innerHTML = `
+    <span class="wie">${slot ? 'Jouw slot' : `Vraag ${n + 1} van 3 · ${NAAM[hand]} <span class="ai">· AI</span>`}</span>
+    <p class="zin nieuw" style="font:${stijl} 400 var(--groot)/1.25 var(--serif)">${vraag}</p>
+    ${slot ? '<p class="hint">Hierop antwoordt niemand. Het laatste woord is van jou.</p>' : ''}
+    <textarea class="veld" id="veld" aria-label="Jouw antwoord"></textarea>
+    <div class="knoppen"><button class="knop" id="verder">${slot ? 'Leg neer' : n === 2 ? 'Laatste vel' : 'Volgende vraag'}</button></div>`;
+  // De randen tonen eerlijk hoeveel vellen er nog liggen.
+  [...$('randen').children].forEach((r, i) => r.style.visibility = i < 3 - n ? 'visible' : 'hidden');
+  $('veld').focus();
+  $('verder').onclick = () => {
+    const v = $('veld').value.trim(); if (!v) return;
+    antwoorden.push([vraag, v]); n++;
+    n <= 3 ? kaart() : blad();
+  };
+}
+
+function blad() {
+  $('stapel').hidden = true;
+  const b = $('blad'); b.hidden = false;
+  b.innerHTML = `<div class="blad nieuw" style="margin-top:2rem">
+    ${antwoorden.map(([q, a]) => `<p class="vraag">${q}</p><p class="antw">${a.replace(/[&<>]/g, '')}</p>`).join('')}
+  </div>
+  <div class="vel nieuw">
+    <h2>Dit blad is van jou.</h2>
+    <p>Het staat alleen in deze browser. Sluit je hem, dan is het weg.</p>
+    <div class="knoppen" style="margin-bottom:1.5rem"><button class="knop licht" id="bewaar">Bewaar als tekst</button></div>
+    <p>Je hebt nog één stapel gratis. Daarna: €9,99 per maand, of €99,90 per jaar.</p>
+    <div class="knoppen" style="margin-bottom:1rem"><a class="knop" href="stapel.html">Nieuwe stapel</a></div>
+    <button class="stil" onclick="location.href='stapel.html'">Klaar voor nu</button>
+  </div>`;
+  $('bewaar').onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([antwoorden.map(([q, x]) => q + '\n' + x).join('\n\n')], { type: 'text/plain' }));
+    a.download = 'pam-en-sam-blad.txt'; a.click();
+  };
+}
+
+document.querySelectorAll('[data-hand]').forEach(b => b.onclick = () => {
+  hand = b.dataset.hand;
+  $('begin').hidden = true; $('stapel').hidden = false;
+  kaart();
+});
+</script>
+</body>
+</html>
