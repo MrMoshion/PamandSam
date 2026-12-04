@@ -1,5 +1,7 @@
 # 81 · pamandsam.com opnieuw: simpel, vanuit Tweespraak
 
+*Vervangen door analyse 82 (4 december 2026), op verzoek van Edu: opnieuw vanaf nul, met de skill volledig toegepast.*
+
 *4 december 2026. Opdracht van Edu: ontwerp de site volledig opnieuw vanuit Pardo's richting "houd het simpel" (80). De toets: een gestrest iemand begrijpt om 23:00 in één blik wat het is, en kan direct beginnen. De esthetiek is Tweespraak (06), maar de eenvoud leidt. Dit is de schetsronde: het idee, de schetsen en drie routes. Er is nog geen vorm; die komt pas als Edu een route kiest.*
 
 ## Wat ik begrijp
