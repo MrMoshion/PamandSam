@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pam &amp; Sam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Voorstel 85: het huidige ontwerp van pamandsam.com, met betere UX.
+   Kleuren, letters en knoppen komen uit de live site. Drie lettergroottes: 15, 18 en 30 px. */
+:root {
+  --bg: #ffffff; --bg-soft: #F7F8F8; --border: rgba(0,0,0,0.1);
+  --text: #1a1c1c; --text-mid: #555858;
+  --pam: #7B59C5; --pam-dark: #563795; --pam-light: #F0ECF9;
+  --sam: #1F7A5F; --sam-mid: #2BAB85; --sam-light: #E1F4EE;
+  --klein: 15px; --tekst: 18px; --groot: 30px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 var(--tekst)/1.6 'DM Sans', sans-serif; hyphens: manual; -webkit-hyphens: manual; }
+p, h1, h2, h3, li, summary { text-wrap: pretty; }
+h1, h2, h3 { font-family: 'Lora', serif; font-weight: 400; margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--pam); outline-offset: 3px; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+/* Eén menu, één knop per bestemming */
+nav { border-bottom: 1px solid var(--border); position: sticky; top: 0; background: #fff; z-index: 5; }
+nav .wrap { display: flex; align-items: center; gap: 20px; height: 64px; max-width: 1080px; font-size: var(--klein); }
+nav .logo { margin-right: auto; display: flex; }
+nav .logo img { height: 30px; width: auto; }
+nav a { text-decoration: none; color: var(--text-mid); min-height: 44px; display: inline-flex; align-items: center; }
+nav .in { border: 1px solid var(--pam); color: var(--pam); border-radius: 8px; padding: 0 14px; }
+@media (max-width: 560px) { nav .hide-m { display: none; } nav .wrap { gap: 14px; } }
+
+/* Hero met het gesprek erin */
+.hero { padding: 40px 0 24px; }
+.eyebrow { font: italic 400 var(--tekst)/1.4 'Lora', serif; color: var(--pam); margin: 0 0 8px; }
+h1 { font-size: var(--groot); line-height: 1.25; margin-bottom: 24px; }
+h1 .p { color: var(--pam); font-style: italic; } h1 .s { color: var(--sam); }
+
+.card { border: 1px solid var(--border); border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.05); overflow: hidden; }
+.card-head[hidden] { display: none; }
+.card-head { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--border); font-size: var(--klein); }
+.av { width: 36px; height: 36px; border-radius: 50%; color: #fff; display: grid; place-items: center; font-family: 'Lora', serif; flex: none; }
+.av.pam { background: var(--pam); } .av.sam { background: var(--sam-mid); }
+.card-head .naam { line-height: 1.3; } .card-head .naam small { display: block; color: var(--text-mid); font-size: var(--klein); }
+.card-head .rechts { margin-left: auto; text-align: right; color: var(--text-mid); }
+.linkknop { background: none; border: 0; padding: 0; font: inherit; color: var(--text); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; min-height: 44px; }
+.card-body { padding: 18px; }
+.berichten { display: flex; flex-direction: column; gap: 12px; }
+.bel { max-width: 88%; padding: 12px 16px; border-radius: 16px; }
+.bel.pam { background: var(--pam-light); align-self: flex-start; border-bottom-left-radius: 4px; }
+.bel.sam { background: var(--sam-light); align-self: flex-start; border-bottom-left-radius: 4px; }
+.bel.jij { background: var(--bg-soft); border: 1px solid var(--border); align-self: flex-end; border-bottom-right-radius: 4px; white-space: pre-wrap; }
+.bel.slot { align-self: stretch; max-width: none; background: #fff; border: 1px solid var(--text); border-radius: 12px; }
+.bel .wie { display: block; font-size: var(--klein); color: var(--text-mid); }
+.typt { font-size: var(--klein); color: var(--text-mid); }
+.chips { display: flex; gap: 8px; margin: 0 -18px 12px; padding: 0 18px; overflow-x: auto; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; }
+.chip { border: 1px solid var(--border); background: #fff; border-radius: 999px; padding: 8px 14px; font: inherit; font-size: var(--klein); color: var(--text); cursor: pointer; min-height: 44px; }
+.chip:hover { border-color: var(--text-mid); }
+textarea { width: 100%; min-height: 96px; border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; font: inherit; color: var(--text); resize: vertical; }
+textarea:focus { outline: 2px solid var(--pam); outline-offset: 0; }
+.knoppen { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.btn { border: 0; border-radius: 8px; padding: 13px 24px; min-height: 48px; font: 500 var(--tekst)/1.3 'DM Sans', sans-serif; color: #fff; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+.btn.pam { background: var(--pam); } .btn.sam { background: var(--sam); }
+.btn.licht { background: #fff; color: var(--text); border: 1px solid var(--border); }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.btn:hover { opacity: 0.88; }
+.knoppen .btn { flex: 1 1 180px; }
+.feit { font-size: var(--klein); color: var(--text-mid); margin: 14px 0 0; }
+.melding { font-size: var(--klein); background: var(--bg-soft); border-radius: 8px; padding: 10px 12px; margin: 10px 0 0; }
+.aanbod { background: var(--bg-soft); border-radius: 16px; padding: 20px; margin-top: 16px; }
+.aanbod h3 { font-size: var(--groot); line-height: 1.25; margin-bottom: 8px; }
+.aanbod p { margin: 0 0 12px; }
+.aanbod .knoppen { flex-direction: column; } .aanbod .knoppen .btn { flex: none; }
+.in-anim { animation: in 500ms ease-out both; }
+@keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .in-anim { animation: none; } }
+
+/* Secties */
+section.blok { padding: 48px 0; border-top: 1px solid var(--border); }
+section.blok.zacht { background: var(--bg-soft); }
+.label { font-size: var(--klein); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-mid); margin: 0 0 8px; }
+h2 { font-size: var(--groot); line-height: 1.25; margin-bottom: 20px; }
+.stappen { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; counter-reset: s; }
+.stappen li { padding-left: 44px; position: relative; }
+.stappen li::before { counter-increment: s; content: "0" counter(s); position: absolute; left: 0; top: 0; font-family: 'Lora', serif; color: var(--pam); }
+.stappen b { font-weight: 500; display: block; }
+.duo { display: grid; gap: 16px; }
+@media (min-width: 640px) { .duo { grid-template-columns: 1fr 1fr; } }
+.kaart { border-radius: 20px; padding: 24px; }
+.kaart.pam { background: var(--pam-light); } .kaart.sam { background: var(--sam-light); }
+.kaart h3 { font-size: var(--groot); margin: 12px 0 4px; }
+.kaart .sub { font-size: var(--klein); letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; }
+.kaart.pam .sub { color: var(--pam-dark); } .kaart.sam .sub { color: var(--sam); }
+.kaart p { margin: 0 0 16px; }
+.prijzen { display: grid; gap: 16px; }
+@media (min-width: 640px) { .prijzen { grid-template-columns: 1fr 1fr 1fr; } }
+.prijs { border: 1px solid var(--border); border-radius: 16px; padding: 20px; background: #fff; }
+.prijs .bedrag { font: 400 var(--groot)/1.2 'Lora', serif; display: block; margin: 4px 0; }
+.prijs p { margin: 0; font-size: var(--klein); color: var(--text-mid); }
+.tabel { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; font-size: var(--klein); }
+.tabel b { font-weight: 500; }
+details { border-bottom: 1px solid var(--border); }
+summary { min-height: 52px; display: flex; align-items: center; cursor: pointer; list-style: none; }
+summary::after { content: "+"; margin-left: auto; padding-left: 16px; color: var(--pam); }
+details[open] summary::after { content: "–"; }
+details p { margin: 0 0 16px; color: var(--text-mid); }
+.hulp { border-left: 3px solid var(--pam); padding-left: 16px; }
+footer { border-top: 1px solid var(--border); padding: 28px 0 40px; font-size: var(--klein); color: var(--text-mid); }
+footer p { margin: 0 0 6px; }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#" aria-label="Pam &amp; Sam"><img src="logo.png" alt="Pam &amp; Sam" width="146" height="30"></a>
+  <a class="hide-m" href="#hoe" data-t="navHoe">Hoe het werkt</a>
+  <a class="hide-m" href="#tarieven" data-t="navPrijs">Tarieven</a>
+  <a id="taal" href="?lang=en" data-t="navTaal">EN</a>
+  <a class="in" href="#inloggen" data-t="navIn">Inloggen</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <p class="eyebrow" data-t="eyebrow">Iedereen worstelt weleens met zichzelf.</p>
+  <h1 data-th="h1">Bespreek het met <span class="p">Pam</span> of <span class="s">Sam</span>.<br>Jij komt op het antwoord.</h1>
+
+  <div class="card" id="kaart">
+    <div class="card-head" id="kop" hidden>
+      <span class="av pam" id="av">P</span>
+      <span class="naam"><span id="naam">Pam</span><small data-t="ai">Gesprekspartner · AI</small></span>
+      <span class="rechts"><span id="teller"></span><br><button class="linkknop" id="wissel"></button></span>
+    </div>
+    <div class="card-body">
+      <div class="berichten" id="berichten"></div>
+      <div id="start">
+        <div class="chips" id="chips"></div>
+        <textarea id="veld" aria-label="Schrijf wat er speelt" placeholder="Schrijf wat er speelt. Zo kort of lang als je wilt."></textarea>
+        <p class="melding" id="melding" hidden></p>
+        <div class="knoppen" id="startknoppen">
+          <button class="btn pam" data-naar="pam" data-t="naarPam">Stuur naar Pam</button>
+          <button class="btn sam" data-naar="sam" data-t="naarSam">Stuur naar Sam</button>
+        </div>
+        <div class="knoppen" id="stuurknop" hidden><button class="btn pam" id="stuur" data-t="stuur">Verstuur</button></div>
+      </div>
+      <div id="einde"></div>
+    </div>
+  </div>
+  <p class="feit" data-t="feit1">6 vragen gratis, geen e‑mailadres nodig. Gratis gesprekken bewaren we niet. Je praat met AI, geen mens.</p>
+  <p class="feit" style="margin-top:4px" data-t="feit2">Donkere gedachten? Bel 113 of 0800-0113, dag en nacht.</p>
+</div></header>
+
+<section class="blok" id="hoe"><div class="wrap">
+  <p class="label" data-t="hoeLabel">Hoe het werkt</p>
+  <h2 data-t="hoeKop">Drie stappen. Niet meer.</h2>
+  <ol class="stappen">
+    <li><b data-t="s1k">Vertel wat er speelt</b><span data-t="s1">Pam of Sam stelt vragen tot de kern op tafel ligt. Geen oordeel, geen jargon.</span></li>
+    <li><b data-t="s2k">Ontdek de echte vraag</b><span data-t="s2">Vaak is het probleem niet wat het lijkt. Je zoekt de oorzaak, niet het symptoom.</span></li>
+    <li><b data-t="s3k">Eén concrete stap</b><span data-t="s3">Je sluit af met wat je meeneemt. Daarop antwoordt niemand meer: het laatste woord is van jou.</span></li>
+  </ol>
+</div></section>
+
+<section class="blok zacht"><div class="wrap">
+  <p class="label" data-t="psLabel">Twee stemmen, één aanpak</p>
+  <h2 data-t="psKop">Pam of Sam?</h2>
+  <div class="duo">
+    <div class="kaart pam"><span class="av pam">P</span><h3>Pam</h3><p class="sub" data-t="pamSub">Warm en empathisch</p>
+      <p data-t="pamTekst">Geeft eerst ruimte aan wat je voelt, en vraagt dan door.</p>
+      <button class="btn pam" data-kies="pam" data-t="metPam">Begin met Pam</button></div>
+    <div class="kaart sam"><span class="av sam">S</span><h3>Sam</h3><p class="sub" data-t="samSub">Direct en nuchter</p>
+      <p data-t="samTekst">Gaat zonder omweg naar de kern, en vraagt wat je gaat doen.</p>
+      <button class="btn sam" data-kies="sam" data-t="metSam">Begin met Sam</button></div>
+  </div>
+  <p class="feit" data-t="psFeit">Je wisselt altijd met één knop. De ander heeft meegelezen, en het gesprek loopt door.</p>
+</div></section>
+
+<section class="blok" id="tarieven"><div class="wrap">
+  <p class="label" data-t="prLabel">Tarieven</p>
+  <h2 data-t="prKop">Geen kleine lettertjes.</h2>
+  <div class="prijzen">
+    <div class="prijs"><span class="feit" style="margin:0" data-t="pr1n">Kennismaking</span><span class="bedrag" data-t="pr1b">Gratis</span><p data-t="pr1">6 vragen, zonder e‑mailadres.</p></div>
+    <div class="prijs"><span class="feit" style="margin:0" data-t="pr2n">Maand</span><span class="bedrag" data-t="pr2b">€9,99</span><p data-t="pr2">Onbeperkt met Pam en Sam, typen en praten. Elke maand opzegbaar.</p></div>
+    <div class="prijs"><span class="feit" style="margin:0" data-t="pr3n">Jaar</span><span class="bedrag" data-t="pr3b">€99,90</span><p data-t="pr3">Hetzelfde, voor de prijs van tien maanden.</p></div>
+  </div>
+  <p class="feit" data-t="doel">12% van onze jaarwinst voor belasting gaat naar een goed doel voor mentale gezondheid. Elk jaar maken we bekend hoeveel en aan welk doel.</p>
+</div></section>
+
+<section class="blok zacht"><div class="wrap">
+  <p class="label" data-t="mlLabel">Wie meeleest</p>
+  <h2 data-t="mlKop">Niemand.</h2>
+  <p data-t="ml1">Gratis gesprekken bewaren we niet: sluit je de browser, dan is het weg. Als abonnee kies je zelf of Pam en Sam je onthouden. Dan bewaren we je gesprekken versleuteld op een server in Nederland, en wis je alles met één klik. Geen mens leest mee, ook Caren niet.</p>
+  <p class="feit"><a href="https://pamandsam.com/privacy.php" data-t="privacy">Lees de privacyverklaring</a></p>
+</div></section>
+
+<section class="blok"><div class="wrap">
+  <p class="label" data-t="cbLabel">De eerlijke vraag</p>
+  <h2 data-t="cbKop">Waarom niet gewoon een gratis chatbot?</h2>
+  <div class="tabel">
+    <b data-t="cbA">Een gratis chatbot</b><b>Pam &amp; Sam</b>
+    <span data-t="cb1a">Geeft snel een antwoord, dat je morgen weer kwijt bent.</span><span data-t="cb1b">Vraagt door tot je zelf het inzicht hebt. Dat blijft hangen.</span>
+    <span data-t="cb2a">Glijdt terug naar antwoorden geven.</span><span data-t="cb2b">Houdt één vaste, bevragende aanpak vast.</span>
+    <span data-t="cb3a">Bewaart je gesprekken bij je account.</span><span data-t="cb3b">Bewaart niets, tenzij jij dat wilt.</span>
+  </div>
+</div></section>
+
+<section class="blok zacht"><div class="wrap">
+  <p class="label" data-t="caLabel">Waar het idee vandaan komt</p>
+  <h2>Caren</h2>
+  <p data-t="ca">Pam en Sam zijn geboren uit gesprekken met Caren Pardovitch. Zij is gespecialiseerd in stress rond werk, privéleven en ingrijpende veranderingen. In haar methode combineert ze NLP, transactionele analyse, systemisch werk, cognitieve gedragstherapie en creatieve coaching.</p>
+</div></section>
+
+<section class="blok"><div class="wrap"><div class="hulp">
+  <p class="label" data-t="thLabel">Belangrijk om te weten</p>
+  <h2 data-t="thKop">Pam &amp; Sam is geen therapie.</h2>
+  <p data-t="th1">Pam en Sam helpen je nadenken over je situatie. Dat is iets anders dan professionele psychologische hulp, en het vervangt geen therapeut of huisarts.</p>
+  <p data-th="th2">Bij acuut gevaar: bel 112. Voor donkere of suïcidale gedachten kun je dag en nacht terecht bij 113 Zelfmoordpreventie: 113 of 0800-0113. In een ander land? Bel je lokale alarmnummer of kijk op <a href="https://findahelpline.com">findahelpline.com</a>.</p>
+</div></div></section>
+
+<section class="blok zacht"><div class="wrap">
+  <p class="label" data-t="faqLabel">Veelgestelde vragen</p>
+  <h2 data-t="faqKop">Antwoorden op jouw vragen</h2>
+  <details><summary data-t="f1v">Wat gebeurt er na de zes gratis vragen?</summary><p data-t="f1">Het gesprek rondt af met jouw eigen slot. Daarna kies je of je verder wilt. Er wordt niets afgeschreven. Word je abonnee, dan ga je verder in hetzelfde gesprek.</p></details>
+  <details><summary data-t="f2v">Kan ik wisselen tussen Pam en Sam?</summary><p data-t="f2">Ja, altijd, met één knop in het gesprek. De ander heeft meegelezen en gaat verder in dezelfde taal.</p></details>
+  <details><summary data-t="f3v">Kan ik praten in plaats van typen?</summary><p data-t="f3">Ja, als abonnee, in hetzelfde gesprek.</p></details>
+  <details><summary data-t="f4v">Hoe zeg ik mijn abonnement op?</summary><p data-t="f4">In Mijn account, bij Abonnement beheren. Op elk moment, zonder gedoe.</p></details>
+  <details id="inloggen"><summary data-t="f5v">Hoe log ik in?</summary><p data-t="f5">Vul het e‑mailadres in waarmee je betaald hebt. Je krijgt een code en een link, allebei 15 minuten geldig. Daarna blijf je 30 dagen ingelogd op dit apparaat.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <p><a href="https://pamandsam.com/privacy.php">Privacy</a> · <a href="https://pamandsam.com/voorwaarden.php" data-t="voorw">Voorwaarden</a> · <a href="mailto:info@pamandsam.com">info@pamandsam.com</a></p>
+  <p data-t="onderwerpen">Waar gaat het over? <a href="https://pamandsam.com/vast-in-een-keuze/">Vast in een keuze</a> · <a href="https://pamandsam.com/spanning-in-je-relatie/">Spanning in je relatie</a> · <a href="https://pamandsam.com/werk-wordt-te-veel/">Werk wordt te veel</a></p>
+  <p data-t="bv">© 2026 Pam &amp; Sam · een product van SEC Pardo BV, Amsterdam · KvK 57637686</p>
+  <p data-t="proto">Voorstel: Pam en Sam antwoorden hier met voorbeeldzinnen.</p>
+</div></footer>
+
+<script>
+const T = {
+  nl: {
+    chips: ['Ik zit met een keuze waar ik niet uitkom', "Er speelt iets in m'n relatie", 'Het loopt vast op werk'],
+    teller: (n, m) => `Vraag ${n} van ${m}`, wisselNaar: s => `Wissel naar ${s}`, denkt: s => `${s} denkt na…`,
+    druk: 'Het is even druk. Je tekst staat nog in het veld. Probeer het over een minuut opnieuw.',
+    slotHint: 'Jouw laatste woord. Hierop antwoordt niemand.', slotKnop: 'Sluit af', jij: 'Jij', jouwSlot: 'Jouw slot',
+    vanJou: 'Dit gesprek is van jou.', alleenHier: 'Het staat alleen in deze browser. Sluit je hem, dan is het weg.',
+    bewaar: 'Bewaar als tekst', verder: 'Wil je verder? Dan ga je verder in dit gesprek.',
+    maand: '€9,99 per maand, maandelijks opzegbaar', jaar: '€99,90 per jaar, twee maanden gratis',
+    email: 'Je e‑mailadres vragen we pas bij het betalen, via Stripe.', klaar: 'Klaar voor nu',
+    open: { pam: 'Fijn dat je er bent. Vertel me rustig waar je mee zit.', sam: 'Goed dat je er bent. Waar wil je mee beginnen?' },
+    pam: ['Dat klinkt als iets wat al een tijd meegaat. Wat voel je, nu je het zo opschrijft?', 'Wat maakt dat het juist nu zo zwaar weegt?', 'Kijk eens naar jezelf zoals een goede vriendin dat zou doen. Wat zie je dan?', 'Wat heb je eigenlijk nodig, los van wat er van je verwacht wordt?', 'We gaan zo afronden. Nog één vraag: wat weet je nu wat je aan het begin nog niet wist?', 'Wat neem je mee?'],
+    sam: ['Helder. Wat is het probleem precies, in één zin?', 'Wat heb je al geprobeerd, en wat leverde dat op?', 'Wat gebeurt er als je niets doet?', 'Welke stap is klein genoeg om morgen te zetten?', 'We ronden zo af. Laatste vraag: wat is nu het belangrijkste?', 'Wat neem je mee?'],
+    wissel: { pam: 'Pam hier. Ik heb meegelezen. Neem je tijd.', sam: 'Sam hier. Ik heb meegelezen. We gaan verder.' }
+  },
+  en: {
+    navHoe: 'How it works', navPrijs: 'Pricing', navTaal: 'NL', navIn: 'Log in',
+    eyebrow: 'Everyone struggles with themselves sometimes.',
+    h1: 'Talk it through with <span class="p">Pam</span> or <span class="s">Sam</span>.<br>You find the answer.',
+    ai: 'Conversation partner · AI', veldPh: 'Write what’s going on. As short or long as you like.',
+    naarPam: 'Send to Pam', naarSam: 'Send to Sam', stuur: 'Send',
+    feit1: '6 questions free, no email address needed. We don’t keep free conversations. You’re talking to AI, not a person.',
+    feit2: 'Dark thoughts? In the Netherlands call 113 or 0800-0113, day and night.',
+    hoeLabel: 'How it works', hoeKop: 'Three steps. No more.',
+    s1k: 'Say what’s going on', s1: 'Pam or Sam asks questions until the core is on the table. No judgement, no jargon.',
+    s2k: 'Find the real question', s2: 'The problem often isn’t what it seems. You look for the cause, not the symptom.',
+    s3k: 'One concrete step', s3: 'You close with what you take with you. Nobody replies to that: the last word is yours.',
+    psLabel: 'Two voices, one approach', psKop: 'Pam or Sam?',
+    pamSub: 'Warm and empathetic', pamTekst: 'Makes room for what you feel first, then asks further.', metPam: 'Start with Pam',
+    samSub: 'Direct and down to earth', samTekst: 'Goes straight to the core, and asks what you’ll do.', metSam: 'Start with Sam',
+    psFeit: 'Switch any time with one button. The other has read along, and the conversation goes on.',
+    prLabel: 'Pricing', prKop: 'No small print.',
+    pr1n: 'Introduction', pr1b: 'Free', pr1: '6 questions, no email address.',
+    pr2n: 'Month', pr2b: '€9.99', pr2: 'Unlimited with Pam and Sam, typing and talking. Cancel any month.',
+    pr3n: 'Year', pr3b: '€99.90', pr3: 'The same, for the price of ten months.',
+    doel: '12% of our annual pre-tax profit goes to a mental health charity. Every year we publish how much and to whom.',
+    mlLabel: 'Who reads along', mlKop: 'Nobody.',
+    ml1: 'We don’t keep free conversations: close the browser and it’s gone. As a subscriber you choose whether Pam and Sam remember you. Then we store your conversations encrypted on a server in the Netherlands, and you erase everything with one click. No person reads along, not even Caren.',
+    privacy: 'Read the privacy statement',
+    cbLabel: 'The honest question', cbKop: 'Why not just a free chatbot?', cbA: 'A free chatbot',
+    cb1a: 'Gives a quick answer you’ve forgotten by tomorrow.', cb1b: 'Asks until you have the insight yourself. That sticks.',
+    cb2a: 'Slides back into giving answers.', cb2b: 'Keeps one steady, questioning approach.',
+    cb3a: 'Keeps your conversations with your account.', cb3b: 'Keeps nothing, unless you want it to.',
+    caLabel: 'Where the idea comes from',
+    ca: 'Pam and Sam were born from conversations with Caren Pardovitch. She specialises in stress around work, private life and major change. Her method combines NLP, transactional analysis, systemic work, cognitive behavioural therapy and creative coaching.',
+    thLabel: 'Important to know', thKop: 'Pam & Sam is not therapy.',
+    th1: 'Pam and Sam help you think about your situation. That is different from professional psychological help, and it does not replace a therapist or GP.',
+    th2: 'In an emergency: call 112. For dark or suicidal thoughts in the Netherlands, 113 Suicide Prevention is there day and night: 113 or 0800-0113. In another country? Call your local emergency number or visit <a href="https://findahelpline.com">findahelpline.com</a>.',
+    faqLabel: 'Frequently asked', faqKop: 'Answers to your questions',
+    f1v: 'What happens after the six free questions?', f1: 'The conversation closes with your own last word. Then you choose whether to go on. Nothing is charged. If you subscribe, you continue in the same conversation.',
+    f2v: 'Can I switch between Pam and Sam?', f2: 'Yes, any time, with one button. The other has read along and continues in the same language.',
+    f3v: 'Can I talk instead of type?', f3: 'Yes, as a subscriber, in the same conversation.',
+    f4v: 'How do I cancel?', f4: 'In My account, under Manage subscription. Any time, no hassle.',
+    f5v: 'How do I log in?', f5: 'Enter the email address you paid with. You get a code and a link, both valid for 15 minutes. After that you stay logged in on this device for 30 days.',
+    voorw: 'Terms', onderwerpen: '', bv: '© 2026 Pam & Sam · a product of SEC Pardo BV, Amsterdam · KvK 57637686',
+    proto: 'Proposal: Pam and Sam answer with example sentences here.',
+    chips: ['I’m stuck on a decision', 'Something’s going on in my relationship', 'Work is getting too much'],
+    teller: (n, m) => `Question ${n} of ${m}`, wisselNaar: s => `Switch to ${s}`, denkt: s => `${s} is thinking…`,
+    druk: 'It’s busy for a moment. Your text is still in the field. Try again in a minute.',
+    slotHint: 'Your last word. Nobody replies to this.', slotKnop: 'Close', jij: 'You', jouwSlot: 'Your close',
+    vanJou: 'This conversation is yours.', alleenHier: 'It only lives in this browser. Close it and it’s gone.',
+    bewaar: 'Save as text', verder: 'Want to go on? You’ll continue in this conversation.',
+    maand: '€9.99 a month, cancel monthly', jaar: '€99.90 a year, two months free',
+    email: 'We only ask for your email address when you pay, through Stripe.', klaar: 'Done for now',
+    open: { pam: 'Good that you’re here. Tell me, in your own time, what’s on your mind.', sam: 'Good that you’re here. Where do you want to start?' },
+    pam: ['That sounds like something you’ve carried for a while. What do you feel, now that you’ve written it down?', 'What makes it weigh so much right now?', 'Look at yourself the way a good friend would. What do you see?', 'What do you actually need, apart from what’s expected of you?', 'We’ll wrap up soon. One more question: what do you know now that you didn’t at the start?', 'What do you take with you?'],
+    sam: ['Clear. What exactly is the problem, in one sentence?', 'What have you tried so far, and what did it get you?', 'What happens if you do nothing?', 'Which step is small enough to take tomorrow?', 'We’ll wrap up soon. Last question: what matters most now?', 'What do you take with you?'],
+    wissel: { pam: 'Pam here. I’ve read along. Take your time.', sam: 'Sam here. I’ve read along. Let’s go on.' }
+  }
+};
+
+// De taal staat op één plek: die van de pagina. Een andere stem kiezen verandert haar nooit.
+const params = new URLSearchParams(location.search);
+const TAAL = params.get('lang') === 'en' ? 'en' : 'nl';
+const t = TAAL === 'en' ? T.en : T.nl;
+document.documentElement.lang = TAAL;
+if (TAAL === 'en') {
+  document.querySelectorAll('[data-t]').forEach(e => { const v = T.en[e.dataset.t]; if (typeof v === 'string') { if (v) e.textContent = v; else e.remove(); } });
+  document.querySelectorAll('[data-th]').forEach(e => { const v = T.en[e.dataset.th]; if (v) e.innerHTML = v; });
+  document.getElementById('veld').placeholder = T.en.veldPh; document.getElementById('veld').setAttribute('aria-label', 'Write what’s going on');
+  const tl = document.getElementById('taal'); tl.href = '?'; tl.lang = 'nl';
+}
+
+const MAX = 6, NAAM = { pam: 'Pam', sam: 'Sam' };
+let stem = null, gebruikt = 0, stap = 0, log = [];
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+
+t.chips.forEach(c => { const b = document.createElement('button'); b.className = 'chip'; b.textContent = c; b.onclick = () => { $('veld').value = c + '. '; $('veld').focus(); }; $('chips').append(b); });
+
+function bel(wie, tekst, slot) {
+  const d = document.createElement('div');
+  d.className = 'bel in-anim ' + (slot ? 'jij slot' : wie);
+  if (slot) d.innerHTML = `<span class="wie">${t.jouwSlot}</span>${esc(tekst)}`;
+  else d.textContent = tekst;
+  $('berichten').append(d);
+  log.push((wie === 'jij' ? t.jij : NAAM[wie]) + ': ' + tekst);
+}
+
+function kop() {
+  $('kop').hidden = false;
+  $('av').className = 'av ' + stem; $('av').textContent = NAAM[stem][0];
+  $('naam').textContent = NAAM[stem];
+  $('teller').textContent = gebruikt < MAX ? t.teller(gebruikt + 1, MAX) : '';
+  $('wissel').textContent = t.wisselNaar(NAAM[stem === 'pam' ? 'sam' : 'pam']);
+  $('stuur').className = 'btn ' + stem;
+}
+
+function antwoord(tekst, klaar) {
+  const w = document.createElement('p'); w.className = 'typt'; w.textContent = t.denkt(NAAM[stem]);
+  $('berichten').append(w); $('stuur').disabled = true;
+  setTimeout(() => { w.remove(); bel(stem, tekst); $('stuur').disabled = false; klaar && klaar(); }, stem === 'pam' ? 1600 : 900);
+}
+
+function start(naar) {
+  const tekst = $('veld').value; if (!tekst.trim()) { $('veld').focus(); return; }
+  stem = naar;
+  $('chips').remove(); $('startknoppen').remove(); $('stuurknop').hidden = false;
+  bel(stem, t.open[stem]); kop(); verstuur(tekst);
+}
+
+function verstuur(tekst) {
+  if (!tekst.trim()) return;
+  if (params.get('druk') === '1' && gebruikt === 1) {
+    params.delete('druk'); $('veld').value = tekst; $('melding').textContent = t.druk; $('melding').hidden = false; return;
+  }
+  $('melding').hidden = true;
+  bel('jij', tekst); gebruikt++; $('veld').value = '';
+  if (gebruikt >= MAX) { $('start').hidden = true; $('wissel').hidden = true; antwoord(t[stem][5], slot); }
+  else antwoord(t[stem][Math.min(stap++, 4)], () => $('veld').focus());
+  kop();
+}
+
+// Het gratis gesprek heeft een eigen einde: eerst jouw slot, dan pas het aanbod.
+function slot() {
+  const s = document.createElement('div'); s.className = 'in-anim'; s.style.marginTop = '16px';
+  s.innerHTML = `<p class="feit" style="margin:0 0 6px">${t.slotHint}</p><textarea id="slotveld" aria-label="${t.jouwSlot}"></textarea><div class="knoppen"><button class="btn ${stem}" id="sluit">${t.slotKnop}</button></div>`;
+  $('einde').append(s); $('slotveld').focus();
+  $('sluit').onclick = () => { const v = $('slotveld').value.trim(); if (!v) return; s.remove(); bel('jij', v, true); aanbod(); };
+}
+
+function aanbod() {
+  const v = document.createElement('div'); v.className = 'aanbod in-anim';
+  v.innerHTML = `<h3>${t.vanJou}</h3><p>${t.alleenHier}</p>
+    <div class="knoppen" style="margin:0 0 16px"><button class="btn licht" id="bewaar">${t.bewaar}</button></div>
+    <p>${t.verder}</p>
+    <div class="knoppen" style="margin:0 0 12px"><a class="btn ${stem}" href="#">${t.maand}</a><a class="btn licht" href="#">${t.jaar}</a></div>
+    <p class="feit" style="margin:0 0 4px">${t.email}</p>
+    <button class="linkknop" onclick="location.href=location.pathname+(${TAAL === 'en'} ? '?lang=en' : '')">${t.klaar}</button>`;
+  $('einde').append(v);
+  $('bewaar').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([log.join('\n\n')], { type: 'text/plain' })); a.download = 'pam-en-sam-gesprek.txt'; a.click(); };
+}
+
+document.querySelectorAll('[data-naar]').forEach(b => b.onclick = () => start(b.dataset.naar));
+document.querySelectorAll('[data-kies]').forEach(b => b.onclick = () => {
+  // De kaarten verder op de pagina sturen terug naar het ene gesprek bovenaan.
+  if (!stem) { const k = document.querySelector(`[data-naar=${b.dataset.kies}]`); document.querySelectorAll('[data-naar]').forEach(x => x.style.order = x === k ? -1 : 0); }
+  $('kaart').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  $('veld').focus({ preventScroll: true });
+});
+$('stuur').onclick = () => verstuur($('veld').value);
+$('wissel').onclick = () => { stem = stem === 'pam' ? 'sam' : 'pam'; bel(stem, t.wissel[stem]); kop(); };
+</script>
+</body>
+</html>
