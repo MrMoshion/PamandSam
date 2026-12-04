@@ -166,3 +166,69 @@ Wat is dit · Prijs · Privacy · 113
 - **Dan Begin,** en Pam en Sam stellen allebei hun eerste vraag. Je kiest door te antwoorden.
 
 Zo is de site één scherm lang, en kies je de stem op gevoel. De smaak en de keuze zijn aan Edu.
+
+---
+
+## Tweede blik: de site is twee dingen
+*Observatie van Edu (4 december 2026): de website is twee dingen, het aanbod en het product.*
+
+**Het aanbod en het product hebben elk een andere lezer, in een andere gemoedstoestand.**
+
+| | Het aanbod | Het product |
+|---|---|---|
+| Wie | Iemand die wil weten wat het is: de gebruiker zelf vooraf, een werkgever, een praktijk | Iemand die het nu nodig heeft, om 23:00 |
+| Vraagt | Wat is het, wie leest mee, wat kost het, wie zit erachter, wat als het slecht gaat | Niets. Hij wil beginnen |
+| Heeft nodig | Overzicht en vertrouwen, één keer gezegd | Rust. Alleen het gesprek |
+| Systeem | De discipline van Studio.Edu, met Tweespraak als stem | Tweespraak, volledig |
+
+**Wat de huidige site fout doet:** die twee zitten door elkaar. De chat staat halverwege de uitleg, de uitleg komt terug in de chat, en een terugkerende gebruiker moet eerst door het aanbod heen (de focusmodus uit 39).
+
+**Dit lost ook de spanning met de stijl van Studio.Edu op.** Volgens 6c, punt 8 krijgt elk medium een eigen systeem, met dezelfde identiteit. Het aanbod is helder en redactioneel. Het product is een gesprek op papier.
+
+### Wat dit doet met de routes
+- **A (het gesprek is de pagina) sterft.** Het is precies de vermenging die Edu ziet.
+- **B (het briefje) wordt het aanbod.** Het is één vel, en "Begin" gaat naar het product.
+- **C (alleen de cursor) wordt het begin van het product.** Pam en Sam stellen allebei een eerste vraag, en je kiest door te antwoorden. Het risico rond de AVG verdwijnt: de toestemming is de eerste regel van het product, vóór je schrijft.
+
+### Drie nieuwe routes
+
+**1. Twee plekken.**
+- **Het idee:** pamandsam.com is het aanbod, op één vel. Het gesprek heeft een eigen plek (bijvoorbeeld pamandsam.com/gesprek), zonder menu en zonder uitleg. Er is één uitgang (Over Pam & Sam), en 113 staat er altijd.
+- **Wie terugkomt,** via het icoon op het beginscherm of via een bladwijzer, komt direct in het gesprek.
+- **Geleend van:** het theater. De foyer en de zaal zijn twee ruimtes, met één deur ertussen. In de zaal hangt geen reclame.
+- **Vraag:** voelt de stap van aanbod naar gesprek als een drempel?
+- **Antwoord:** nee, als de deur "Begin" heet en het gesprek meteen open staat.
+- **Wat overblijft:** groeit.
+
+**2. Voorkant en achterkant.**
+- **Het idee:** één plek, één vel. De voorkant is het gesprek. Op de achterkant staat het aanbod, zoals de achterflap van een boek. Je draait het vel om met één knop: "Wat is dit?".
+- **Geleend van:** het boek. Op de voorkant begin je, en op de achterflap lees je waar het over gaat.
+- **Vraag:** wie nieuw is, ziet eerst het gesprek, zonder te weten wat het is. Is dat niet de fout van route A?
+- **Antwoord:** half. De voorkant heeft één regel met het belangrijkste (zes vragen gratis, niemand leest mee, 113). De rest staat achterop.
+- **Wat overblijft:** verandert. Het is sterk voor wie terugkomt, en zwakker voor wie nieuw is.
+
+**3. Geen aanbod (ongemakkelijk ver).**
+- **Het idee:** er is alleen het product. Vragen over het aanbod stel je in het gesprek: "Wat kost het?" of "Wie leest mee?". Sam antwoordt met vaste teksten. Die zijn letterlijk overgenomen en niet door de AI bedacht. Voor organisaties is er één aparte pagina.
+- **Geleend van:** de balie, waar je het gewoon vraagt.
+- **Vraag:** vertrouw je een AI die zelf vertelt dat niemand meeleest?
+- **Antwoord:** nee. Vertrouwen moet je kunnen nalezen voordat je schrijft. Daarom is er een privacyverklaring die op zichzelf staat.
+- **Wat overblijft:** sterft als route. Het idee overleeft binnen het product: Sam kan je in het gesprek doorwijzen naar de vaste tekst.
+
+### Organisaties
+Werkgevers en praktijken bereiken we via het netwerk en de pilot (75), niet via de site. Het aanbod krijgt daarom één regel voor hen, met één pagina erachter. Het product krijgt er twee standen bij: toegang met een code van de werkgever, en de stand voor een praktijk (maximaal drie vragen, die eindigt met "wat neem je mee naar het gesprek?", 80). Op de voorpagina staat daar niets over.
+
+### Waar de fouten horen
+- **Het aanbod:** het menu met dubbele knoppen.
+- **Het product:**
+  - de taal na het wisselen;
+  - de betaalmuur, die een oefening afbreekt;
+  - de kale 429-pagina.
+
+Doordat de twee gescheiden zijn, heeft elke fout één eigenaar.
+
+### Mijn voorkeur
+**Route 1, twee plekken.** Het is de eenvoudigste structuur:
+- het aanbod op één vel, voor wie wil weten wat het is;
+- het gesprek op een eigen plek, voor wie wil beginnen.
+
+Elk heeft één taak. Dat is wat Pardo bedoelt met "houd het simpel": niet alleen minder tekst, maar elke plek één taak.
