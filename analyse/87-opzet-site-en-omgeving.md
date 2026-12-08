@@ -60,3 +60,18 @@ In het menu staat alleen het logo, EN en Inloggen. Al het andere is weg van de s
 
 ## Voor de vormgeving (ronde 2 van 86)
 Deze opzet is het kader voor de vorm. De route die ongemakkelijk ver gaat, C (avond en ochtend), werk ik in ronde 2 uit binnen deze zes blokken: zo simpel als het kan, met één beeld en één verloop.
+
+## Besluit (8 december 2026)
+Edu kiest het simpelste alternatief: **de site en het product zijn gesplitst.**
+- **pamandsam.com is alleen uitleg.** "Probeer het gratis" brengt je direct in de omgeving, als gast, zonder inlogscherm ertussen.
+- **De omgeving is het product,** en de enige plek waar het gesprek bestaat:
+  - het proefgesprek van zes vragen;
+  - na het betalen ga je verder in hetzelfde gesprek;
+  - inloggen, geschiedenis, geheugen, focusmodus en abonnement staan ook hier.
+- **Ter vergelijking:** Anthropic, OpenAI en Google splitsen uitleg en product ook. Anthropic heeft anthropic.com en claude.com tegenover claude.ai, OpenAI heeft openai.com tegenover chatgpt.com, en Google heeft een eigen adres voor de app van Gemini. Bij ChatGPT kun je ook zonder account beginnen. Dit komt uit kennis van Claude en is niet opnieuw nagegaan.
+- **Eisen:**
+  - de overgang naar de omgeving voelt als één beweging;
+  - de zin over AI en bewaren staat in de omgeving, vóór het eerste bericht.
+- **Nog bij Pardo na te gaan:** of hij de omgeving zo kan bouwen, en of het gesprek na het betalen mee kan.
+
+De site heeft dan nog vijf blokken: wat het is (met de knop), hoe het werkt, het verschil met een gratis chatbot, wat het kost en wie meeleest, en wat het niet is. Daarna komen de vragen.
