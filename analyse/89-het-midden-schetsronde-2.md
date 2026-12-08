@@ -137,3 +137,65 @@
 
 ## Volgende stap
 Edu kiest sporen voor ronde 3, de eerste grove beeldschets van de site en de omgeving samen. Dat mag uit één route zijn, of uit meerdere.
+
+---
+
+## Correctie na feedback van Edu (8 december 2026)
+> "Product moet wel echt hetzelfde blijven, dit is aanscherpen en veranderen in vormgeving."
+
+**C "Om de beurt" vervalt.** Het verandert hoe het gesprek werkt, en dat valt buiten deze opdracht.
+
+**A en B nagelopen.** Ze veranderen het product niet: kiezen tussen Pam en Sam, wisselen en de zes vragen blijven zoals ze zijn. Eén ding wel:
+- **"Jouw slot" bestaat in het product van nu niet.** Het komt uit 83 en 85, als UX-voorstel.
+- In A en B is het slot daarom geen vast onderdeel meer. Waar het slot stond (de plek waar de inkten samenkomen, en terug naar het midden), geldt dat nu voor het einde van het gesprek zoals het product dat nu heeft.
+- Of het slot er komt, is een aparte beslissing over het product, voor Pardo.
+
+### C opnieuw, alleen in de vormgeving
+**De voorwaarde:** het gaat ongemakkelijk ver, het idee is simpel, het product blijft hetzelfde, en het respecteert wat er nu staat (paars en groen).
+
+**Schetsen**
+1. **Alleen typografie:** geen kleur, Pam en Sam verschillen alleen in de letter.
+   - *Vraag:* respecteert dat paars en groen?
+   - **Sterft.** Dat is Tweespraak (06). Het gooit weg wat er staat.
+2. **Alleen het & als logo, zonder de namen.**
+   - *Vraag:* weet je dan hoe het heet?
+   - **Sterft.** De naam moet erin.
+3. **De namen enorm groot, over het hele scherm.**
+   - *Vraag:* is dat niet het bekende tijdschriftcliché?
+   - **Sterft als route.**
+4. **Geen wit. Pam is een volledig paars scherm, Sam een volledig groen scherm.**
+   - *Vraag:* is zoveel kleur niet te heftig voor iemand onder stress?
+   - **Groeit, als de tinten gedempt zijn.** Als gekleurd papier, niet als reclame.
+5. **De site is de naad tussen die twee:** links paars, rechts groen, en waar ze elkaar raken, staat het &.
+   - *Vraag:* verwart dat, als je op de site nog niet kiest?
+   - **Groeit.** De naad is het merk, niet de keuze. De ene knop staat op de naad.
+6. **Geen kaarten, ballonnen, schaduwen of rondingen. Alleen kleurvlakken en tekst.**
+   - *Vraag:* is het dan nog warm?
+   - **Groeit, als onderdeel van 4.** De warmte zit in de kleur, niet in de vorm.
+
+### De nieuwe C: Volle kleur
+**Het idee in één zin:** er is geen wit. Pam is paars, Sam is groen, van rand tot rand, en het merk is de naad ertussen.
+
+- **Waarom het ver gaat:** bijna elke site voor mentale gezondheid is wit of pastel, met kaartjes. Deze kleurt het hele scherm. Zo heeft het niemand in deze groep (88).
+- **Waarom het simpel is:** je hoeft niets uit te leggen. Paars is Pam, groen is Sam, en dat zie je overal.
+- **Waarom het respect heeft:** het zijn de kleuren van nu, alleen gedempt en helemaal doorgevoerd.
+- **Op de site:** het scherm is in tweeën gedeeld, met paars links en groen rechts, en op een telefoon boven en onder. Op de naad staat het & en de knop "Probeer het gratis". Daaronder volgen de uitlegblokken in een neutrale tint.
+- **In de omgeving:** dit is hetzelfde product. Kies je Pam, dan is het hele scherm paars; kies je Sam, dan groen. Wissel je, dan wisselt het hele scherm. Jouw tekst staat op een licht vlak in die kleur.
+- **Het verloop:** alleen op de naad, smal, waar paars overgaat in groen. Dat is de inspiratie, zonder er een effect van te maken.
+- **Het logo:** "Pam & Sam" in tekst. Het & is de naad: half paars, half groen.
+
+**Kritische lezing**
+- **Contrast en rust:** de tinten moeten dan donker genoeg zijn voor witte tekst, of licht genoeg voor donkere tekst, en ook om 23:00 niet schreeuwen. Dat moet in ronde 3 blijken.
+- **Het lijkt op Couture (49–51),** waar ook elke stem een eigen muur had. Het verschil is dat het hier volle kleur is, en het idee van de naad.
+- **Op een telefoon** wordt de naad horizontaal. Dat moet ook sterk zijn, niet alleen het beeld op een breed scherm.
+
+### De drie, bijgewerkt
+
+| | A. Twee inkten | B. Het midden is van jou | C. Volle kleur |
+|---|---|---|---|
+| Idee | kleur alleen waar iemand praat | jij staat in het midden, en kiest een kant | geen wit, het merk is de naad |
+| Site | wit, zwart, het & in overdruk | één neutrale tint | gedeeld scherm, met de naad en het & |
+| Omgeving | een streep in de inkt van de stem | de achtergrond schuift naar de stem | het hele scherm in de kleur van de stem |
+| Ingreep | vormgeving | vormgeving en beweging | vormgeving |
+| Product | blijft gelijk | blijft gelijk | blijft gelijk |
+| Grootste risico | te braaf | wordt een effect | te heftig, of te veel zoals Couture |
