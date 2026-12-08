@@ -1,0 +1,301 @@
+<title>Pam &amp; Sam, het midden</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Hanken+Grotesk:wght@300;400&family=Lora:ital,wght@0,400;1,400&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap">
+<style>
+/* VOICE occasion, rustig: een vergelijking van drie vormgevingen van dezelfde site
+   IDEA een proefdruk: dezelfde pagina, drie keer gezet, je bladert ertussen
+   PICTURE de site zelf, op ware grootte, per tab
+   COLOUR per versie vast; de omlijsting neutraal grijs
+   TYPE per versie eigen; omlijsting DM Sans + Courier Prime
+   LAYOUT tabs bovenaan, daaronder de pagina, daaronder wat van waar komt */
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:#E7E7E3;color:#1E2020;font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip;hyphens:manual;-webkit-hyphens:manual}
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.chrome{padding-block:24px 18px;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 32px}
+.chrome h1{margin:0;font:400 1.375rem/1.2 "DM Sans",sans-serif;letter-spacing:-.01em}
+.chrome p{margin:4px 0 0;color:#4E5457;font-size:.9375rem}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:.9375rem;min-height:44px;padding:0 18px;border-radius:30px;border:1px solid #9A9F9C;background:transparent;color:#1E2020;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#1E2020;border-color:#1E2020;color:#fff}
+.tabs button:focus-visible{outline:2px solid #1E2020;outline-offset:3px}
+.frame{max-width:1280px;margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.06),0 24px 60px -40px rgba(0,0,0,.4)}
+.bar{display:flex;align-items:center;gap:8px;height:34px;padding:0 14px;background:#D6D6D1}
+.bar i{width:10px;height:10px;border-radius:50%;background:#B9BAB5}
+.bar span{margin-left:12px;font:13px/1 "Courier Prime",monospace;color:#4E5457}
+.notes{max-width:1280px;margin:0 auto;padding-block:28px 56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.notes h2{margin:0 0 6px;font:400 1rem/1.3 "Courier Prime",monospace}
+.notes ul{margin:0;padding-left:1.1em;color:#3A3F41}
+.notes li{margin-top:4px}
+.notes a{color:inherit;text-underline-offset:3px}
+@media(max-width:860px){.notes{grid-template-columns:1fr;gap:20px}}
+
+/* ===== de site, gemeenschappelijk ===== */
+.site{--w:1120px;background:var(--bg);color:var(--ink)}
+.in{max-width:var(--w);margin:0 auto;padding-left:clamp(16px,5vw,64px);padding-right:clamp(16px,5vw,64px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.nav ul{display:flex;align-items:center;gap:26px;list-style:none;margin:0;padding:0}
+.logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:inherit;white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:88px 96px}
+.hero h1,.sec h2{margin:0;font-weight:400}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;text-decoration:none;white-space:nowrap}
+.voices{display:grid;gap:8px}
+.voice{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 16px;padding:26px 24px}
+.voice h3{margin:0;font-weight:400;grid-column:2}
+.voice p{margin:0;grid-column:2}
+.voice .lab{grid-row:1/3}
+.voice .more{grid-row:1;grid-column:3;white-space:nowrap}
+.sec{padding-block:88px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px;list-style:none;padding:0}
+.steps h3{margin:10px 0 6px;font-weight:400}
+.steps p{margin:0}
+.talk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:56px;align-items:center}
+.win{padding:28px;min-height:420px;display:flex;flex-direction:column;justify-content:flex-end}
+.turn{margin-top:22px}
+.turn:first-child{margin-top:0}
+.field{margin-top:28px;display:flex;align-items:center;gap:12px}
+.field .ph{flex:1}
+.foot{padding-block:36px;border-top:1px solid var(--line)}
+.only{display:none}
+[hidden]{display:none!important}
+.v-nu .ctas.o-nu,.v-midden .ctas.o-mid{display:flex}
+.v-midden .after.o-mid,.v-register .after.o-reg{display:block}
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:40px;padding-block:56px 64px}
+  .steps{grid-template-columns:1fr;gap:28px}
+  .talk{grid-template-columns:1fr;gap:28px}
+  .nav ul li.hide{display:none}
+  .sec{padding-block:64px}
+  .voice{grid-template-columns:52px minmax(0,1fr);padding:22px 18px}
+  .voice .more{grid-row:auto;grid-column:2;margin-top:8px}
+}
+
+/* ===== NU: de live site ===== */
+.v-nu{--bg:#FFFFFF;--ink:#1F1F1F;--line:#E6E6E6;--pam:#7B59C5;--sam:#1F7A5F;font:17px/1.7 "DM Sans",sans-serif}
+.v-nu .o-nu{display:block}.v-nu span.o-nu,.v-nu a.o-nu{display:inline-flex}
+.v-nu .nav{border-bottom:1px solid var(--line)}
+.v-nu .logo{font:400 1.375rem "Lora",serif}
+.v-nu .logo img{width:44px;height:32px}
+.v-nu .logo .p{color:#4A3A7A}.v-nu .logo .s{color:var(--sam)}.v-nu .logo .a{color:#B9A6E3}
+.v-nu .nav ul{font-size:.95rem}
+.v-nu .nav .ghost{border:1px solid var(--pam);color:var(--pam);border-radius:8px;padding:8px 14px}
+.v-nu .nav .cta{color:#1F1F1F;text-decoration:none;border:1.5px solid #1F1F1F;border-radius:8px;padding:10px 16px}
+.v-nu .eyebrow{font:400 1.75rem "Lora",serif;color:#5B3FA0;text-transform:uppercase;letter-spacing:.02em}
+.v-nu h1{font:400 clamp(2.5rem,5vw,3.75rem)/1.15 "Lora",serif;margin-top:12px}
+.v-nu h1 .pam{color:var(--pam);font-style:italic}.v-nu h1 .sam{color:var(--sam);font-style:italic}
+.v-nu .lead{margin-top:20px;color:#555;font-size:1.125rem}
+.v-nu .btn{border-radius:6px;color:#fff;font-weight:500}
+.v-nu .b-pam{background:var(--pam)}.v-nu .b-sam{background:#24A27C}
+.v-nu .meta{margin-top:16px;font-size:.8125rem;color:#777}
+.v-nu .card{border:1px solid #E2E2E2;border-radius:16px;box-shadow:0 20px 50px -30px rgba(0,0,0,.25);font-size:.9375rem}
+.v-nu .card .hd{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid #EEE}
+.v-nu .av{width:34px;height:34px;border-radius:50%;background:var(--pam);color:#fff;display:grid;place-items:center;font-family:"Lora",serif}
+.v-nu .card .bd{padding:16px}
+.v-nu .bub{background:#F0ECF9;border-radius:10px;padding:12px 14px}
+.v-nu .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.v-nu .chips span{border:1px solid var(--pam);color:#5B3FA0;border-radius:20px;padding:4px 12px;font-size:.8125rem}
+.v-nu .inp{margin-top:14px;border:1px solid #DDD;border-radius:10px;padding:10px 12px;color:#888;display:flex;justify-content:space-between}
+.v-nu .inp b{width:30px;height:30px;border-radius:8px;background:var(--pam)}
+.v-nu .sec{background:#F7F7F7}
+.v-nu .kick{font-size:.8125rem;letter-spacing:.12em;text-transform:uppercase;color:#777}
+.v-nu .sec h2{font:400 clamp(2rem,3.4vw,2.75rem)/1.2 "Lora",serif;margin-top:10px}
+.v-nu .steps .n{font:400 1.5rem "Lora",serif;color:var(--pam)}
+.v-nu .steps h3{font-size:1.125rem;font-weight:500}
+.v-nu .steps p,.v-nu .talk p{color:#555}
+.v-nu .win{background:#fff;border:1px solid #E2E2E2;border-radius:16px}
+.v-nu .turn.u{align-self:flex-end;background:#F3F3F3;border-radius:10px;padding:10px 14px;max-width:80%}
+.v-nu .turn.p{background:#F0ECF9;border-radius:10px;padding:10px 14px;max-width:85%}
+.v-nu .turn .who{display:none}
+.v-nu .win .field{border:1px solid #DDD;border-radius:10px;padding:10px 12px;color:#888}
+.v-nu .send{width:30px;height:30px;border-radius:8px;background:var(--pam)}
+.v-nu .send span{display:none}
+.v-nu .foot{font-size:.875rem;color:#777}
+
+/* ===== HET MIDDEN ===== */
+.v-midden{--bg:#F8F8F5;--ink:#1A1C1C;--soft:#4E5457;--line:#DADBD6;--pam:#6E5A9E;--sam:#38705F;--pl:#EEEAF5;--sl:#E4EFEA;
+  --lavmint:linear-gradient(90deg,#D9D1EE,#DDE7EC 50%,#CFE6DA);font:17px/1.65 "DM Sans",sans-serif}
+.v-midden .o-mid{display:block}.v-midden span.o-mid{display:inline}
+.v-midden .mono,.v-midden .lab,.v-midden .who,.v-midden .n{font-family:"Courier Prime",monospace;font-size:14px;color:var(--soft)}
+.v-midden .nav ul{font-size:14px}
+.v-midden .logo{font:400 17px "Newsreader",serif;letter-spacing:.01em}
+.v-midden .logo b{font-weight:400;padding:0 3px 1px;background:linear-gradient(90deg,#CBBFEA,#C2E2D2) no-repeat 0 88%/100% 42%}
+.v-midden .nav .cta{background:var(--ink);color:#fff;border-radius:30px;padding:10px 18px;text-decoration:none}
+.v-midden h1,.v-midden .sec h2{font:300 clamp(2.25rem,4.6vw,3.375rem)/1.08 "Newsreader",serif;letter-spacing:-.015em}
+.v-midden h1{margin-top:14px}
+.v-midden h1 .pam{color:var(--pam)}.v-midden h1 .sam{color:var(--sam)}
+.v-midden .after{color:var(--soft)}
+.v-midden .lead{margin-top:22px;color:var(--soft);max-width:34em}
+.v-midden .btn{border-radius:30px;color:#fff;font-size:17px}
+.v-midden .b-pam{background:var(--pam)}.v-midden .b-sam{background:var(--sam)}
+.v-midden .meta{margin-top:18px;line-height:1.5}
+.v-midden .voice.pam{background:linear-gradient(100deg,#E7E1F3,#EEEFF0)}
+.v-midden .voice.sam{background:linear-gradient(100deg,#EEEFF0,#DCEDE3)}
+.v-midden .voice h3{font:400 17px/1.4 "Newsreader",serif;font-size:1.375rem}
+.v-midden .voice.sam h3{font-family:"DM Sans",sans-serif;font-size:17px;font-weight:500}
+.v-midden .voice p{color:var(--soft)}
+.v-midden .voice .more{font:14px "Courier Prime",monospace;text-decoration:none}
+.v-midden .voice.pam .more{color:var(--pam)}.v-midden .voice.sam .more{color:var(--sam)}
+.v-midden .sec{border-top:1px solid var(--line)}
+.v-midden .sec h2{margin-top:10px}
+.v-midden .steps h3{font-size:17px;font-weight:500}
+.v-midden .steps p,.v-midden .talk p{color:var(--soft)}
+.v-midden .win{background:var(--pl)}
+.v-midden .who::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;vertical-align:1px;background:var(--dot,#9A9F9C)}
+.v-midden .turn.p{--dot:var(--pam);font-family:"Newsreader",serif;font-size:1.375rem;line-height:1.4;color:#3E3260}
+.v-midden .turn .who{display:block;font-family:"Courier Prime",monospace;font-size:14px;margin-bottom:2px}
+.v-midden .turn.p.open .who{background:linear-gradient(90deg,#D9D1EE,transparent) no-repeat 0 60%/9em 70%}
+.v-midden mark{background:linear-gradient(100deg,#F4E86E,#F7EE96);padding:0 2px;border-radius:2px;color:inherit}
+.v-midden .win .field{border-bottom:1px solid rgba(0,0,0,.5);padding-bottom:10px;color:var(--soft)}
+.v-midden .send{background:var(--pam);color:#fff;border-radius:30px;padding:8px 18px;font-size:14px}
+.v-midden .foot{font-size:14px;color:var(--soft)}
+
+/* ===== REGISTER: zoals op 10 november ===== */
+.v-register{--bg:#F1F1EE;--ink:#22221F;--soft:#5A5A55;--line:#D6D6D0;position:relative;font:300 17px/1.65 "Hanken Grotesk",sans-serif}
+.v-register .o-reg{display:block}.v-register span.o-reg{display:inline}
+.v-register::after{content:"";position:absolute;top:0;bottom:0;right:0;width:12px;background:linear-gradient(#BFC2EC,#DCE6EA 50%,#8FD3B5)}
+.v-register .nav,.v-register .mono,.v-register .lab,.v-register .who,.v-register .n,.v-register .more{font-family:"Courier Prime",monospace;font-size:14px;color:#3A3A36}
+.v-register .nav ul{font-size:14px}
+.v-register .nav .cta{background:linear-gradient(100deg,#F2E35A,#F6EE9C);padding:12px 16px;text-decoration:none;color:#22221F}
+.v-register h1,.v-register .sec h2{font:300 clamp(2.5rem,5vw,4rem)/1.05 "Newsreader",serif;letter-spacing:-.02em}
+.v-register h1{margin-top:22px}
+.v-register .after{margin-top:20px;font:300 1.375rem "Hanken Grotesk",sans-serif;color:var(--soft)}
+.v-register .after::after{content:"";display:inline-block;width:3px;height:1.1em;background:#22221F;margin-left:6px;vertical-align:-.15em}
+.v-register .meta{margin-top:24px;line-height:1.6;font-size:13px}
+.v-register .voice.pam{background:linear-gradient(100deg,#C6C8EA,#DCEAE7)}
+.v-register .voice.sam{background:linear-gradient(100deg,#DCEAE7,#BFE1D3)}
+.v-register .voice h3{font:300 1.625rem/1.3 "Newsreader",serif}
+.v-register .voice.sam h3{font:400 1.5rem/1.3 "Hanken Grotesk",sans-serif}
+.v-register .voice p{color:var(--soft)}
+.v-register .voice .more{text-decoration:none}
+.v-register .sec h2{margin-top:10px}
+.v-register .steps h3{font:300 1.5rem "Newsreader",serif}
+.v-register .steps p,.v-register .talk p{color:var(--soft)}
+.v-register .win{background:#F7F7F4;outline:1px solid var(--line)}
+.v-register .turn .who{display:block;margin-bottom:2px}
+.v-register .turn.p{font-family:"Newsreader",serif;font-size:1.375rem;line-height:1.4}
+.v-register .turn.p.open .who span{background:#C9CBEB;padding:0 4px}
+.v-register mark{background:linear-gradient(100deg,#F2E35A,#F6EE9C);color:inherit;padding:0 2px}
+.v-register .win .field{border-bottom:1px solid #22221F;padding-bottom:10px;color:var(--soft)}
+.v-register .send{background:#C9CBEB;color:#22221F;padding:8px 18px;font-size:14px}
+.v-register .foot{font-size:14px;color:var(--soft)}
+</style>
+
+<header class="chrome gut">
+  <div>
+    <h1>Pam &amp; Sam, het midden</h1>
+    <p>Preview, geen klikbare site. Dezelfde inhoud in drie vormgevingen. De zinnen in het gesprek zijn voorbeeldzinnen.</p>
+  </div>
+  <div class="tabs" role="group" aria-label="Versie">
+    <button id="t-nu" data-v="nu" aria-pressed="false">Nu</button>
+    <button id="t-midden" data-v="midden" aria-pressed="true">Het midden</button>
+    <button id="t-register" data-v="register" aria-pressed="false">Register</button>
+  </div>
+</header>
+
+<div class="gut">
+<div class="frame">
+  <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>pamandsam.com</span></div>
+  <div id="site" class="site v-midden">
+    <div class="in">
+      <nav class="nav">
+        <a class="logo" href="#top"><img class="only o-nu" src="data:image/jpeg;base64,BEL" alt=""><span class="only o-nu"><span class="p">Pam</span>&nbsp;<span class="a">&amp;</span>&nbsp;<span class="s">Sam</span></span><span class="only o-mid"><b>Pam &amp; Sam</b></span><span class="only o-reg">Pam &amp; Sam</span></a>
+        <ul>
+          <li class="hide">Aanpak</li><li class="hide">Tarieven</li><li class="hide">Contact</li>
+          <li class="hide only o-nu">EN</li><li class="hide"><span class="only o-nu ghost">Inloggen</span></li>
+          <li><a class="cta" href="#top">Probeer gratis</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero">
+        <div>
+          <div class="only o-nu eyebrow">Te veel aan je hoofd?</div>
+          <div class="only o-mid mono">(Iedereen worstelt weleens met zichzelf.)</div>
+          <div class="only o-reg mono">Iedereen worstelt weleens met zichzelf.</div>
+          <h1>Bespreek het met <span class="pam">Pam</span>&nbsp;of&nbsp;<span class="sam">Sam</span>.<span class="only o-mid after">Jij komt op het&nbsp;antwoord.</span><span class="only o-reg after">Jij komt op het ant</span></h1>
+          <p class="only o-nu lead">Twee persoonlijke AI-gesprekspartners die doorvragen tot je ziet wat er echt speelt. Kies <i>Pam</i> voor warm en empathisch. Kies <i>Sam</i> voor direct en&nbsp;nuchter.</p>
+          <p class="only o-mid lead">Twee AI-gesprekspartners die doorvragen tot je ziet wat er echt speelt. Je praat met AI, niet met een&nbsp;mens.</p>
+          <div class="only o-nu ctas"><a class="btn b-pam" href="#top">Start gratis met Pam</a><a class="btn b-sam" href="#top">Start gratis met Sam</a></div>
+          <div class="only o-mid ctas"><a class="btn b-pam" href="#top">Begin met Pam</a><a class="btn b-sam" href="#top">Begin met Sam</a></div>
+          <p class="meta mono">6 vragen gratis, geen creditcard, anoniem.<br>Gratis gesprekken bewaren we&nbsp;niet.</p>
+        </div>
+
+        <div>
+          <div class="only o-nu card" aria-hidden="true">
+            <div class="hd"><span class="av">P</span><div><div>Pam</div><div style="font-size:.8125rem;color:#777">Gesprekspartner · AI</div></div></div>
+            <div class="bd">
+              <div class="bub">Fijn dat je er bent. Vertel me rustig waar je mee zit.</div>
+              <div class="chips"><span>Ik zit met een keuze waar ik niet uitkom</span><span>Er speelt iets in m'n relatie</span><span>Het loopt vast op werk</span></div>
+              <div class="inp">Typ je bericht… <b></b></div>
+            </div>
+          </div>
+          <div class="only o-mid o-reg-v voices">
+            <div class="voice pam"><span class="lab">(Pam)</span><h3>Warm en empathisch</h3><p>Ze geeft eerst ruimte aan wat je&nbsp;voelt.</p><a class="more" href="#top">lees meer →</a></div>
+            <div class="voice sam"><span class="lab">(Sam)</span><h3>Direct en nuchter</h3><p>Hij gaat zonder omweg naar de&nbsp;kern.</p><a class="more" href="#top">lees meer →</a></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="sec">
+      <div class="in">
+        <div class="only o-nu kick">Hoe het werkt</div>
+        <div class="only o-mid mono">(Hoe het werkt)</div>
+        <div class="only o-reg mono">(Hoe het werkt)</div>
+        <h2>Drie stappen. Niet&nbsp;meer.</h2>
+        <ol class="steps">
+          <li><span class="n">01</span><h3>Vertel wat er speelt</h3><p>Pam of Sam stelt vragen tot de kern op tafel ligt. Geen oordeel, geen&nbsp;jargon.</p></li>
+          <li><span class="n">02</span><h3>Ontdek de echte vraag</h3><p>Vaak is het probleem niet wat het lijkt. Je zoekt de oorzaak, niet het&nbsp;symptoom.</p></li>
+          <li><span class="n">03</span><h3>Jij komt op het antwoord</h3><p>Geen advies van buitenaf. Wat je vindt, komt van jezelf, en dat&nbsp;blijft.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="in talk">
+        <div>
+          <div class="only o-nu kick">Het gesprek</div>
+          <div class="only o-mid mono">(Het gesprek)</div>
+          <div class="only o-reg mono">(Het gesprek)</div>
+          <h2>Zo ziet het eruit.</h2>
+          <p style="margin-top:16px">Het gesprek opent in een eigen omgeving. Je kunt woorden markeren of doorstrepen, voor&nbsp;jezelf.</p>
+        </div>
+        <div class="win" aria-label="Voorbeeld van het gesprek, met voorbeeldzinnen">
+          <div class="turn p"><span class="who"><span class="only o-mid">(01) Pam</span><span class="only o-reg">(01) Pam</span></span>Fijn dat je er bent. Waar zit je mee?</div>
+          <div class="turn u"><span class="who"><span class="only o-mid">(02) Jij</span><span class="only o-reg">(02) Jij</span></span>Ik twijfel of ik moet stoppen met mijn werk. Ik ben <mark>vooral moe</mark> van&nbsp;het&nbsp;moeten.</div>
+          <div class="turn p open"><span class="who"><span class="only o-mid">(03) Pam</span><span class="only o-reg">(03) Pam</span></span>Wat bedoel je met het moeten? Van wie komt&nbsp;dat?</div>
+          <div class="field"><span class="ph">Schrijf wat er&nbsp;speelt.</span><span class="send"><span>Versturen</span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="in foot">Donkere gedachten? Bel 113 of 0800&#8209;0113, dag en&nbsp;nacht.</div>
+  </div>
+</div>
+</div>
+
+<section class="notes gut" aria-live="polite">
+  <div><h2>(Van nu)</h2><ul><li>Paars en groen als stemkleur, gedempt naar #6E5A9E en&nbsp;#38705F.</li><li>Twee duidelijke knoppen, één per&nbsp;stem.</li><li>De uitlegzin in de kop, en dat je met AI&nbsp;praat.</li><li>DM Sans voor de&nbsp;tekst.</li></ul></div>
+  <div><h2>(Van het register)</h2><ul><li>Newsreader voor koppen en wat Pam&nbsp;zegt.</li><li>Typemachineletter voor labels en&nbsp;nummers.</li><li>Het verloop van lavendel naar mint, onder het logo en door de twee&nbsp;vlakken.</li><li>Het gesprek als verslag: (01) Pam, (02)&nbsp;Jij.</li><li>Geel alleen voor wat jij zelf&nbsp;markeert.</li></ul></div>
+  <div><h2>(Valt weg)</h2><ul><li>Hoofdletters met spatiëring en cursief in de&nbsp;kop.</li><li>Het chatvenster in de kop: site en product zijn gesplitst&nbsp;(87).</li><li>De duimindex en geel als&nbsp;knopkleur.</li><li>Het belletjeslogo en&nbsp;Lora.</li></ul><p style="margin:10px 0 0;color:#3A3F41">Het register zelf: <a href="https://claude.ai/artifact/KRG2p6k7NDBdEWTGvfj7bB">origineel van 10&nbsp;november</a>.</p></div>
+</section>
+
+<script>
+{
+  const site=document.getElementById('site');
+  const tabs=[...document.querySelectorAll('.tabs button')];
+  const notes=document.querySelector('.notes');
+  function show(v){
+    if(!['nu','midden','register'].includes(v)) v='midden';
+    site.className='site v-'+v;
+    tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v?'true':'false'));
+    notes.hidden=v!=='midden';
+  }
+  tabs.forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.v);show(b.dataset.v)}));
+  window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+  show(location.hash.slice(1));
+}
+</script>
