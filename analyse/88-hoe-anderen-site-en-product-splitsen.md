@@ -1,96 +1,96 @@
 # 88 · Hoe anderen de stap van uitleg naar product maken
 
-*8 december 2026. De vraag van Edu: "Ik wil eerst ook weten hoe anderen het doen waarbij het chatproduct ook nog niet bekend is." Hulpskill: `marketing:competitive-brief`, beperkt tot dit ene onderwerp. Het blogbeleid, SEO en battlecards uit de skill vallen buiten de vraag.*
+*8 december 2026. De vraag van Edu: "Ik wil eerst ook weten hoe anderen het doen waarbij het chatproduct ook nog niet bekend is." Hulpskill: `marketing:competitive-brief`, beperkt tot dit ene onderwerp. Blogbeleid, SEO en battlecards vallen buiten de vraag.*
 
-> **Niet nagegaan.** Twee pogingen om de pagina's te lezen zijn geblokkeerd door de beveiliging van de sessie. Op verzoek van Edu komt alles hieronder uit de eigen kennis van Claude, met een stand van ongeveer medio 2025. Sites veranderen vaak. Bij elk punt staat hoe zeker het is: **zeker**, **waarschijnlijk** of **onzeker**. Wat ik niet weet, staat als onbekend. Gebruik dit als richting, niet als bron, en controleer het voordat je het naar buiten brengt.
+## Wat is nagegaan, en wat niet
+- **Gelezen op 8 december 2026,** met toestemming van Edu (kaart voor het netwerk):
+  - de voorpagina's van **Mindsera, Rosebud en Stoic**;
+  - de pagina's waar hun knop "proberen" heen gaat.
+
+  Ik heb alleen openbare pagina's gelezen. Ik heb niets ingevuld, en me niet voorgedaan als een browser.
+- **Niet gelukt:**
+  - **Wysa** gaf een serverfout (520);
+  - **Pi** weigerde de toegang (403);
+  - **de webapp van Stoic** laadde in deze omgeving leeg.
+
+  Daar heb ik niet omheen gewerkt. Wat over Wysa, Pi en de grote drie (ChatGPT, Claude en Gemini) staat, komt uit de eigen kennis van Claude, met een stand van ongeveer medio 2025, en is **niet nagegaan**.
 
 ## Samenvatting
-- **Er zijn vier manieren om van uitleg naar product te gaan:**
-  1. de chat is de voorpagina;
-  2. een site met daarachter een account;
-  3. een site met daarachter een app store;
-  4. eerst anoniem, en pas later een account.
-- **Het onbekende product dat het meest lijkt op wat Edu wil, is Pi.** Je opent het en je praat. Het gesprek legt zelf uit wat het is. Een account komt pas als je iets wilt bewaren.
-- **Het grootste risico voor Pam & Sam** is de manier waarop de meeste dagboekapps met AI het doen: eerst een account, dan pas proberen. Dat is precies de drempel die we weghalen.
+- **De drie die ik kon lezen, splitsen allemaal site en product.** Ze hebben een eigen adres voor het product: beta.mindsera.com, next.rosebud.app en app.getstoic.com. Dat is precies de opzet van het besluit in 87.
+- **Bij twee van de drie moet je eerst een account maken,** voordat je ook maar één zin kunt schrijven. Dat heb ik bij Rosebud en Mindsera gezien.
+- **Het enige onbekende product dat je direct laat praten, is Pi.** Dat komt uit eigen kennis en is niet nagegaan. In deze groep is beginnen als gast dus ongewoon. Dat is de kans voor Pam & Sam.
 
 ## Per product
 
-### Pi (pi.ai, van Inflection AI)
-- **Eerste scherm:** een begroeting in de vorm van een gesprek, iets als "Hey there, great to meet you. I'm Pi, your personal AI." Er is bijna geen uitleg. *Waarschijnlijk.*
-- **Proberen:** je begint meteen te praten op dezelfde site. Er is geen aparte uitlegsite. *Waarschijnlijk.*
-- **Zonder account:** ja. Na een paar berichten vraagt Pi om een account, zodat het gesprek bewaard blijft. *Waarschijnlijk.*
-- **Splitsing site en product:** nee, het product is de site.
-- **Overgang:** er is er geen. De eerste zin van Pi is de uitleg.
-- **Les:** een onbekende chat kan zichzelf uitleggen door te praten. Het risico: wie eerst wil weten wat er met zijn tekst gebeurt, krijgt dat niet vooraf te zien.
+### Mindsera (gelezen)
+- **Titel:** "AI Journal for Mental Wellbeing".
+- **Kop:** "AI journal that reflects back", met daaronder "Analyze your thoughts, detect emotions, and reveal patterns over time to improve your mental wellbeing, mindset, and cognitive skills."
+- **Knoppen:**
+  - "Start free trial" gaat naar de prijzen op dezelfde pagina;
+  - "Web app" gaat naar beta.mindsera.com/join;
+  - daarnaast een iPhone-app, een Android-app, en "Login" naar beta.mindsera.com.
+- **Wat je in het product als eerste ziet:** "Sign up for Mindsera", met een e-mailadres of "Sign up with Google". Op die pagina staan ook cijfers en citaten van gebruikers.
+- **Zonder account:** nee.
+- **Les:** uitleg, dan prijzen, dan aanmelden. Het product zelf zie je pas als je je hebt vastgelegd.
 
-### Mindsera (mindsera.com)
-- **Eerste scherm:** een dagboek met AI, voor helder denken, met mentale modellen en analyse van je stemming. *Onzeker over de precieze woorden.*
-- **Proberen:** de knop gaat naar aanmelden in een webapp of naar de app stores. *Waarschijnlijk.*
-- **Zonder account:** nee, je moet je eerst aanmelden. *Waarschijnlijk.*
-- **Splitsing:** uitlegsite en app apart. *Waarschijnlijk.*
-- **Overgang:** uitleg, dan aanmelden, dan het product.
-- **Les:** zo doet het de categorie meestal. De uitleg moet zo overtuigend zijn dat je een account aanmaakt.
+### Rosebud (gelezen)
+- **Titel:** "AI Journaling App For Personal Growth".
+- **Kop:** "Accelerate your personal growth with the world's best AI journal", met daaronder "Feel better in minutes, not months. … Try it free."
+- **Knoppen:** "Start free trial" en "Try Rosebud free" gaan via go.rosebud.app naar next.rosebud.app.
+- **Wat je in het product als eerste ziet:** "Welcome to Rosebud", met naam, e-mailadres, wachtwoord, "Sign up", of aanmelden met Apple of Google.
+- **Zonder account:** nee.
+- **Les:** het idee lijkt het meest op dat van Pam & Sam: doorvragen bij wat je schrijft. Maar je ervaart het pas na een account met wachtwoord.
+- **Opvallend:** "Feel better in minutes, not months" is een belofte over gezondheid. Pam & Sam doet dat bewust niet.
 
-### Rosebud (rosebud.app)
-- **Eerste scherm:** een dagboek met AI voor persoonlijke groei, dat je doorvraagt bij wat je schrijft. Dat lijkt het meest op het idee achter Pam & Sam. *Waarschijnlijk.*
-- **Proberen:** vooral de app downloaden. Er is ook een webversie. *Onzeker.*
-- **Zonder account:** nee. *Waarschijnlijk.*
-- **Splitsing:** uitlegsite en app apart.
-- **Overgang:** uitleg, dan de app store of aanmelden.
-- **Les:** het idee van doorvragen staat in de uitleg, maar je ervaart het pas na een account.
+### Stoic (gelezen, het product niet)
+- **Titel:** "Stoic — AI Journal for Daily Reflection".
+- **Kop:** "Your Journal for a Healthier Mind", met daaronder "Daily reflections to help you slow down, reflect and find balance. Private & Free to start with optional Premium."
+- **Knoppen:** de app stores voor iOS, Android en Mac, en "Use on Web" of "Start Writing", die naar app.getstoic.com gaan.
+- **Zonder account:** niet kunnen zien, omdat de webapp leeg laadde.
+- **Les:** ook hier zijn site en product gesplitst, met de app store als hoofdroute.
 
-### Stoic (getstoic.com)
-- **Eerste scherm:** een dagboek en een app voor je mentale gezondheid. AI is een onderdeel, niet de kern. *Waarschijnlijk.*
-- **Proberen:** alleen downloaden uit de app store. *Waarschijnlijk.*
-- **Zonder account:** onbekend.
-- **Splitsing:** de site is alleen uitleg, en het product is alleen de app.
-- **Overgang:** je verlaat het web.
-- **Les:** het verschil tussen site en product is hier het grootst. Voor iemand die om 23:00 iets wil kwijt, is dat de zwaarste route.
+### Wysa (niet gelukt, eigen kennis)
+- **Wat ik weet:** twee ingangen, één voor jezelf en één voor organisaties zoals werkgevers en zorginstellingen. Voor jezelf download je de app; voor een organisatie vraag je een demo aan.
+- **Anoniem:** Wysa legt nadruk op anoniem gebruik.
+- **Niet nagegaan.**
 
-### Wysa (wysa.com)
-- **Eerste scherm:** een chat met AI voor je mentale gezondheid. Wysa heeft twee ingangen: voor jezelf, en voor organisaties zoals werkgevers en zorginstellingen. *Waarschijnlijk.*
-- **Proberen:** voor jezelf de app downloaden. Voor organisaties een demo aanvragen. *Waarschijnlijk.*
-- **Zonder account:** Wysa legt nadruk op anoniem gebruik, zonder dat je gegevens over jezelf hoeft te geven. *Waarschijnlijk, maar het precieze aanmelden ken ik niet.*
-- **Splitsing:** uitlegsite en app apart, en daarbinnen een aparte route voor organisaties.
-- **Les:**
-  - anoniem beginnen kan een belofte van het merk zijn, niet alleen een functie;
-  - de aparte route voor organisaties is relevant voor Pam & Sam (60: organisaties en particulieren).
+### Pi (niet gelukt, eigen kennis)
+- **Wat ik weet:** de chat is de voorpagina. Je begint direct, en na een paar berichten vraagt Pi om een account, zodat het gesprek bewaard blijft.
+- **Niet nagegaan.**
 
-### Ter vergelijking: de bekende
-- **ChatGPT:** uitleg op openai.com, product op chatgpt.com. Sinds 2024 kun je zonder account beginnen; het product opent direct met een invoerveld. *Waarschijnlijk.*
-- **Claude:** uitleg op anthropic.com en claude.com, product op claude.ai. Je moet inloggen om te chatten. *Waarschijnlijk.*
-- **Gemini:** het product heeft een eigen adres, gemini.google.com. Of je kunt beginnen zonder Google-account: onbekend.
-- **Les:** bij de bekende producten is de splitsing gewoon. Maar zij hoeven niet uit te leggen wat het is; de naam doet dat al.
+### De bekende producten (eigen kennis, niet nagegaan)
+- **ChatGPT:** uitleg op openai.com, product op chatgpt.com. Sinds 2024 kun je zonder account beginnen.
+- **Claude:** uitleg op anthropic.com en claude.com, product op claude.ai. Je moet inloggen.
+- **Gemini:** het product staat op gemini.google.com. Of je zonder account kunt beginnen, is onbekend.
 
 ## Vergelijking
 
-| | Eerste scherm | Proberen gaat naar | Zonder account | Site en product apart |
-|---|---|---|---|---|
-| Pi | het gesprek zelf | dezelfde pagina | ja, account later | nee |
-| Mindsera | uitleg | aanmelden | nee | ja |
-| Rosebud | uitleg | app store of aanmelden | nee | ja |
-| Stoic | uitleg | app store | onbekend | ja |
-| Wysa | uitleg, twee ingangen | app store of demo | anoniem (belofte) | ja |
-| ChatGPT | uitleg (openai.com) | chatgpt.com | ja | ja |
-| Claude | uitleg (claude.com) | claude.ai | nee | ja |
-| **Pam & Sam (besluit 87)** | uitleg | de omgeving, als gast | **ja** | **ja** |
+| | Kop | Proberen gaat naar | Zonder account | Site en product apart | Bron |
+|---|---|---|---|---|---|
+| Mindsera | "AI journal that reflects back" | beta.mindsera.com/join | **nee**: e-mailadres of Google | ja | gelezen |
+| Rosebud | "…the world's best AI journal" | next.rosebud.app | **nee**: naam, e-mailadres, wachtwoord | ja | gelezen |
+| Stoic | "Your Journal for a Healthier Mind" | app stores, app.getstoic.com | niet kunnen zien | ja | gelezen |
+| Wysa | twee ingangen | app store of demo | anoniem (belofte) | ja | eigen kennis |
+| Pi | het gesprek zelf | dezelfde pagina | ja, account later | nee | eigen kennis |
+| ChatGPT | uitleg op openai.com | chatgpt.com | ja | ja | eigen kennis |
+| **Pam & Sam (87)** | uitleg | de omgeving, als gast | **ja** | **ja** | besluit |
 
 ## Wat dit betekent voor Pam & Sam
 
-**De kans.** In de groep van reflectie en dagboeken met AI vraagt bijna iedereen eerst om een account of een download. Een gesprek dat je als gast opent, zonder account, met een eigen einde, is daar ongewoon. In feite combineert het besluit van 87 drie dingen:
-- de **splitsing** van ChatGPT;
-- het **direct praten** van Pi;
-- de **anonimiteit als belofte** van Wysa.
+**De splitsing is gewoon in deze groep.** Alle drie de sites die ik kon lezen, doen het. Het besluit van 87 is dus geen gok, maar wat er in deze groep gebruikelijk is.
 
-Dat kan een concurrent wel nadoen, maar in deze groep doet niemand het, voor zover ik weet. Dat is niet nagegaan.
+**Beginnen als gast is ongewoon, en dat is de kans.** Bij Mindsera en Rosebud schrijf je geen zin voordat je een account hebt. Rosebud vraagt zelfs een wachtwoord. Pam & Sam kan het eerste product in deze groep zijn waar je de methode ervaart voordat je je vastlegt. Dat sluit aan op de belofte "je komt zelf op het antwoord": je merkt het, in plaats van dat je het leest.
 
-**De dreigingen:**
-- **ChatGPT is gratis en direct.** Wie toch al in ChatGPT zit, kan het daar vragen. De vergelijking "Waarom niet gewoon een gratis chatbot?" blijft daarom nodig op de site.
-- **Pi laat zien wat er misgaat zonder uitleg:** je weet niet wat er met je tekst gebeurt. Bij gezondheid (AVG artikel 9) kan dat bij Pam & Sam niet. De zin over AI en bewaren moet vóór het eerste bericht staan.
+**Wat je niet moet overnemen:**
+- **Beloftes over gezondheid,** zoals "Feel better in minutes, not months" en "for a Healthier Mind".
+- **Cijfers en citaten van gebruikers op de pagina waar je je aanmeldt,** zoals bij Mindsera. Pam & Sam heeft geen echte cijfers of reviews, en verzint ze niet.
 
-**Wat ik aanraad:**
-1. **"Probeer het gratis" opent direct een gesprek in de omgeving,** zoals bij Pi en ChatGPT. Daar staat eerst één zin over AI en bewaren, met een knop om door te gaan, en dan de vraag van Pam of Sam.
-2. **Laat het eerste bericht van Pam of Sam een deel van de uitleg doen.** Dan kan de site nog korter.
-3. **Een account pas bij het betalen of bij het bewaren,** nooit om te beginnen. Wie betaalt, houdt zijn gesprek.
-4. **Een aparte route voor organisaties,** zoals bij Wysa. Dat is één regel op de site, geen tweede site. Dit is voor later, en hoort bij 60.
-5. **Controleer deze vergelijking,** door zelf de vijf sites te openen of door me toestemming te geven ze te lezen, voordat je hem aan Pardo laat zien.
+**De opzet:**
+1. **"Probeer het gratis" opent direct een gesprek in de omgeving.** Eerst staat er één zin over AI en wat er met je tekst gebeurt, dan de vraag van Pam of Sam.
+2. **Het eerste bericht van Pam of Sam doet een deel van de uitleg.** Dan kan de site korter.
+3. **Een account pas bij het betalen of bij het bewaren,** en het gesprek gaat mee.
+4. **Later:** één regel op de site voor organisaties, zoals bij Wysa (zie 60).
+
+**Nog open:**
+- Pi en Wysa zijn niet nagegaan. Wil je dat ze in deze vergelijking zekerder worden, dan kun je ze zelf openen, of ik probeer het later nog eens.
+- Of Pardo de omgeving met gasten kan bouwen (87).
