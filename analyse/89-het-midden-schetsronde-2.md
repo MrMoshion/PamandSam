@@ -199,3 +199,6 @@ Edu kiest sporen voor ronde 3, de eerste grove beeldschets van de site en de omg
 | Ingreep | vormgeving | vormgeving en beweging | vormgeving |
 | Product | blijft gelijk | blijft gelijk | blijft gelijk |
 | Grootste risico | te braaf | wordt een effect | te heftig, of te veel zoals Couture |
+
+## Keuze van Edu (8 december 2026)
+**A en B gaan mee naar ronde 3. C vervalt.** Edu was teleurgesteld in C. Zowel "Om de beurt" als "Volle kleur" voldeden niet. Dat is stuurinformatie: in ronde 3 alleen A en B.
