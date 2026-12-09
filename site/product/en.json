@@ -187,14 +187,11 @@
 "Onderwerp": "Topic",
 "Sommige beslissingen overleven elke lijst met voor- en nadelen. Je denkt erover onder de douche, in de auto, om drie uur 's nachts, en je komt geen stap verder. Dat is meestal een teken dat de echte vraag niet de vraag is die je stelt.": "Some decisions survive every list of pros and cons. You think about it in the shower, in the car, at three in the morning, and you don’t get any further. That is usually a sign that the real question isn’t the one you’re asking.",
 "Pam en Sam blijven vragen tot je hem vindt. Geen kant-en-klaar advies dat je morgen weer kwijt bent. Alleen de vragen die je jezelf niet stelde, en één stap die je vandaag kunt zetten.": "Pam and Sam keep asking until you find it. No ready-made advice you’ve forgotten by tomorrow. Just the questions you didn’t ask yourself, and one step you can take today.",
-"Zit je er zo doorheen dat je donkere gedachten krijgt? Bel 113 of 0800‑0113, dag en nacht. Bij direct gevaar: 112.": "So worn out that you’re having dark thoughts? In the Netherlands call 113 or 0800‑0113, day and night. In immediate danger: 112.",
 "← Alle onderwerpen": "← All topics",
 "Soms gaat het niet om de afwas of de planning. Het is dezelfde discussie in een ander jasje, of juist de stilte die blijft hangen. Je weet dat er iets speelt, maar niet precies wat.": "Sometimes it isn’t about the dishes or the schedule. It’s the same argument in a different guise, or the silence that lingers. You know something is going on, but not exactly what.",
 "Pam en Sam helpen je dat uit elkaar te halen. Wat voel jij, wat wil je eigenlijk, en wat zou je willen zeggen? Niet om te bepalen wie gelijk heeft, maar zodat jij helder hebt waar je staat voordat je het gesprek aangaat.": "Pam and Sam help you untangle it. What do you feel, what do you actually want, and what would you like to say? Not to decide who is right, but so you are clear about where you stand before you have the conversation.",
-"Voel je je niet veilig thuis? Bel Veilig Thuis op 0800‑2000, gratis en dag en nacht. Bij direct gevaar: 112.": "Don’t feel safe at home? In the Netherlands call Veilig Thuis on 0800‑2000, free, day and night. In immediate danger: 112.",
 "Je lijst wordt langer, je energie korter. Je zegt ja terwijl je nee bedoelt, of je ligt 's nachts te malen over maandag. Harder werken lost het niet op, want het probleem is zelden alleen de hoeveelheid.": "Your list gets longer, your energy shorter. You say yes when you mean no, or you lie awake at night worrying about Monday. Working harder doesn’t solve it, because the problem is rarely just the amount.",
 "Pam en Sam vragen door: wat kost je het meest energie, wat houd je in stand, en wat zou je morgen anders kunnen doen? Zo krijg je grip terug, één stap tegelijk.": "Pam and Sam keep asking: what costs you the most energy, what keeps it going, and what could you do differently tomorrow? That way you get a grip again, one step at a time.",
-"Houden klachten als uitputting of slecht slapen langer aan? Praat er ook met je huisarts of bedrijfsarts over. Bij donkere gedachten: 113 of 0800‑0113.": "Do complaints like exhaustion or poor sleep go on for longer? Talk to your GP or company doctor as well. With dark thoughts: 113 or 0800‑0113.",
 "Aantal gesprekken in je organisatie": "Number of conversations in your organisation",
 "opgeteld": "combined",
 "Hoeveel gesprekken afronden": "How many conversations are completed",
@@ -245,7 +242,6 @@
 "Uit": "Off",
 "Testversie: alleen je keuze wordt bewaard, er komt nog geen&nbsp;seintje.": "Test version: only your choice is saved, no nudge is sent&nbsp;yet.",
 "Hulp nodig?": "Need help?",
-"Bij donkere gedachten: bel <span class=\"tel\">113</span> of <span class=\"tel\">0800‑0113</span>, dag en nacht. Bij acuut gevaar: <span class=\"tel\">112</span>. Pam en Sam zijn AI, geen&nbsp;hulpverleners.": "With dark thoughts: in the Netherlands call <span class=\"tel\">113</span> or <span class=\"tel\">0800‑0113</span>, day and night. In acute danger: <span class=\"tel\">112</span>. Pam and Sam are AI, not healthcare&nbsp;professionals.",
 "Naar de site": "To the site",
 "Alles wissen": "Delete everything",
 "Hoe vaak": "How often",
@@ -259,5 +255,9 @@
 "Bericht": "Message",
 "uit": "off",
 "Schrijf wat er speelt.": "Write what’s going on.",
-"Voorbeeld": "Example"
+"Voorbeeld": "Example",
+"Zit je er zo doorheen dat je donkere gedachten krijgt? Bel 113 of 0800‑0113, dag en nacht. Bij direct gevaar: 112. Buiten Nederland: findahelpline.com.": "So worn out that you’re having dark thoughts? In the Netherlands call 113 or 0800‑0113, day and night. In immediate danger: 112. Outside the Netherlands: findahelpline.com.",
+"Voel je je niet veilig thuis? Bel Veilig Thuis op 0800‑2000, gratis en dag en nacht. Bij direct gevaar: 112. Buiten Nederland: findahelpline.com.": "Don’t feel safe at home? In the Netherlands call Veilig Thuis on 0800‑2000, free, day and night. In immediate danger: 112. Outside the Netherlands: findahelpline.com.",
+"Houden klachten als uitputting of slecht slapen langer aan? Praat er ook met je huisarts of bedrijfsarts over. Bij donkere gedachten: 113 of 0800‑0113. Buiten Nederland: findahelpline.com.": "Do complaints like exhaustion or poor sleep go on for longer? Talk to your GP or company doctor as well. With dark thoughts: 113 or 0800‑0113. Outside the Netherlands: findahelpline.com.",
+"Bij donkere gedachten: bel <span class=\"tel\">113</span> of <span class=\"tel\">0800‑0113</span>, dag en nacht. Bij acuut gevaar: <span class=\"tel\">112</span>. Buiten Nederland: findahelpline.com. Pam en Sam zijn AI, geen&nbsp;hulpverleners.": "With dark thoughts: in the Netherlands call <span class=\"tel\">113</span> or <span class=\"tel\">0800‑0113</span>, day and night. In acute danger: <span class=\"tel\">112</span>. Outside the Netherlands: findahelpline.com. Pam and Sam are AI, not healthcare&nbsp;professionals."
 }

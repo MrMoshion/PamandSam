@@ -64,4 +64,4 @@ Het gesprek volgt de taal van de gebruiker. Pam en Sam antwoorden dus in het Eng
 
 ## Open
 
-- **113 en Veilig Thuis zijn Nederlandse nummers.** Wie vanuit het buitenland komt, ziet findahelpline.com alleen op de tarievenpagina.
+- ~~113 en Veilig Thuis zijn Nederlandse nummers.~~ Opgelost: "Buiten Nederland: findahelpline.com" staat nu ook bij de drie onderwerpen en bij "Hulp nodig?" in het product, in beide talen. Voor de echte site: ook in de hulpteksten die Pam en Sam zelf geven.
