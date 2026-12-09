@@ -42,7 +42,7 @@ De keuze wordt onthouden in de browser.
 
 ## Eigen adres voor Engels
 
-- **Op de echte site:** Engels krijgt een eigen adres, pamandsam.com/en. Gedeelde links in het Engels wijzen daarnaartoe: pamandsam.com/en/#proef voor het gesprek en pamandsam.com/en/#bedrijven voor werkgevers.
+- **Op de echte site:** Engels heeft al een eigen adres, pamandsam.com/en (bevestigd door de ontwerper, 9 december 2026). Gedeelde links in het Engels wijzen daarnaartoe: pamandsam.com/en/#proef voor het gesprek en pamandsam.com/en/#bedrijven voor werkgevers.
 - **In de klikbare site** zet `#en` (of `#nl`) achter de link de taal meteen goed.
 
 ## Nagelezen
@@ -64,5 +64,4 @@ Het gesprek volgt de taal van de gebruiker. Pam en Sam antwoorden dus in het Eng
 
 ## Open
 
-- **Voor Pardo:** bevestigen dat de echte site /en krijgt.
 - **113 en Veilig Thuis zijn Nederlandse nummers.** Wie vanuit het buitenland komt, ziet findahelpline.com alleen op de tarievenpagina.
