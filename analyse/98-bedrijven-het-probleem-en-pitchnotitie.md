@@ -58,7 +58,7 @@ In een gesprek met een werkgever mag het verhaal verder gaan, omdat je daar kunt
 - **Kop:** "Geef je mensen hetzelfde."
 - **Wat ze krijgen:** "Wat jij net kon proberen, kan iedereen in je organisatie, wanneer het hen uitkomt. Ze praten met Pam of Sam en komen zelf op het antwoord."
 - **Privacy als reden:** "Jij ziet hoe vaak het gebruikt wordt, nooit door wie. Daarom durven ze het."
-- **Register:** het opent nu op "Wat je medewerker krijgt", met de nieuwe regel "Een gesprek met Pam of Sam: wanneer het jou uitkomt". "Wat jij ziet" is de tweede tab.
+- **Register:** het opent nu op "Wat je medewerker krijgt", met de nieuwe regel "Praten met Pam of Sam: wanneer jij wilt". "Wat jij ziet" is de tweede tab.
 - **Drie punten, positief geformuleerd:**
   1. "Vooraf te controleren"
   2. "Eén vaste prijs voor de hele organisatie, zodat iedereen het vrij kan gebruiken"

@@ -594,7 +594,7 @@ async function doShare(k){const d=SHARE[k];const outs=[...document.querySelector
  catch(e){say('Stuur dit door: “'+d.text+' '+d.show+'”');}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b)return;doShare(b.dataset.share);});
 const SEE={w:[['Aantal gesprekken in je organisatie','opgeteld',0],['Hoeveel gesprekken afronden','opgeteld',0],['Hoeveel mensen terugkomen','opgeteld',0],['Wie een gesprek voert','nooit',1],['Wat er gezegd wordt','nooit',1],['Wanneer iemand praat','nooit',1],['Welke afdeling','nooit',1]],
- m:[['Een gesprek met Pam of Sam','wanneer het jou uitkomt',0],['Het hele gesprek','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
+ m:[['Praten met Pam of Sam','wanneer jij wilt',0],['Het hele gesprek','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
 function drawSee(k){$('#seeReg').innerHTML=SEE[k].map(([t,v,no])=>`<div class="r${no?' no':''}"><span class="t">${t}</span><span class="v">${no?'<span class="blk" aria-hidden="true"></span>':''}${v}</span></div>`).join('')+`<p class="note">${k==='w'?'De opbouw, zonder echte cijfers. Wat er precies in komt, spreken we voor de pilot&nbsp;af.':'Dit leest je medewerker bij de&nbsp;start.'}</p>`;}
 $$('.seeSeg button').forEach(b=>b.onclick=()=>{$$('.seeSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));drawSee(b.dataset.as);});
 drawSee('m');
