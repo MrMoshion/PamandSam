@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bedrijven, drie richtingen</title>
+<meta name="claude:search" content="Een preview met drie richtingen voor een bedrijvenpagina van een website voor zelfhulpgesprekken. Je wisselt met tabbladen tussen drie paginaschetsen, elk met de stappen op de site en een kritische lezing. Rustige grijze grond, gele markering en een kleurstrook langs de rand.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Hanken+Grotesk:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap">
+<style>
+:root{color-scheme:light;--bg:#F1F1EE;--paper:#F7F7F4;--ink:#222321;--soft:#55574F;--line:rgba(34,35,33,.16);
+ --pamG:linear-gradient(100deg,#C6C8EA,#D5D9F2 50%,#DCEAE7);--samG:linear-gradient(100deg,#DCEAE7,#CFE3DE 50%,#BFE1D3);
+ --pamV:linear-gradient(180deg,#B5B9EA,#D5D9F2 60%,#DCEAE7);--samV:linear-gradient(180deg,#DCEAE7,#BFE1D3 50%,#7FCBB0);
+ --ps:linear-gradient(90deg,#C6C8EA,#D5D9F2 40%,#CFE3DE 65%,#BFE1D3);--yel:#F4E86E;--pamB:#C9CBEB;
+ --serif:"Newsreader",Georgia,serif;--sans:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--mono:"Courier Prime",ui-monospace,monospace;
+ --s:14px;--m:18px;--l:clamp(2.375rem,4.2vw,3.875rem)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:300 var(--m)/1.62 var(--sans);overflow-x:clip;hyphens:manual;-webkit-hyphens:manual}
+h1,h2,h3,p,ul,ol{margin:0}
+h1,h2{font:300 var(--l)/1.05 var(--serif);letter-spacing:-.018em;text-wrap:balance}
+h3{font-size:var(--m);font-weight:400}
+p,li{text-wrap:pretty}
+button{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.soft{color:var(--soft)}.small{font-size:var(--s)}.mono{font-family:var(--mono);font-size:var(--s)}
+.hl{background:linear-gradient(var(--yel),var(--yel)) no-repeat 0 88%/100% 46%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.in{max-width:1200px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(calc(5vw + 10px),26px)}
+.edge{position:fixed;top:0;bottom:0;right:0;width:10px;display:flex;flex-direction:column;gap:4px;z-index:30;pointer-events:none}
+.edge i{flex:1}.edge .ep{background:var(--pamV)}.edge .es{background:var(--samV)}
+@media(max-width:760px){.edge{width:6px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:0;cursor:pointer;text-decoration:none;font-weight:400;white-space:nowrap;background:transparent;box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.y{background:var(--yel);box-shadow:none}
+.lnk{text-decoration:none;font-weight:400;background:linear-gradient(var(--yel),var(--yel)) no-repeat 0 100%/100% 3px;padding-bottom:2px}
+
+/* kop van de preview */
+.ph{padding-block:56px 28px}
+.ph .kick{font-family:var(--mono);font-size:var(--s);color:var(--soft)}
+.ph h1{margin-top:14px}
+.ph p{margin-top:16px;max-width:40em;color:var(--soft)}
+.cliche{margin-top:28px;background:var(--paper);padding:20px 22px;max-width:52rem}
+.cliche p{margin-top:6px;color:var(--soft)}
+.cliche s{color:var(--soft)}
+.tabs{position:sticky;top:0;z-index:20;background:rgba(241,241,238,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.tabs .in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.tabs button{border:0;background:none;cursor:pointer;min-height:56px;padding:0 14px;white-space:nowrap;font-size:var(--s);color:var(--soft)}
+.tabs button .mono{margin-right:8px}
+.tabs button[aria-selected=true]{color:var(--ink);background:linear-gradient(var(--yel),var(--yel)) no-repeat 0 calc(100% - 12px)/100% 3px}
+
+/* de pagina-mock in een kader */
+.frame{margin-top:32px;background:var(--bg);box-shadow:0 0 0 1px var(--line),0 30px 80px -50px rgba(0,0,0,.35)}
+.fbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 22px;border-bottom:1px solid var(--line);font-size:var(--s)}
+.logo{font:400 1.125rem var(--serif);padding:0 3px;background:var(--ps) no-repeat 0 88%/100% 40%;white-space:nowrap}
+.fbar nav{display:flex;gap:18px;color:var(--soft)}
+.fbar nav b{font-weight:400;color:var(--ink);background:linear-gradient(var(--yel),var(--yel)) no-repeat 0 100%/100% 3px}
+@media(max-width:700px){.fbar nav span{display:none}}
+.pg{padding:clamp(32px,6vw,72px) clamp(18px,5vw,64px)}
+.pg+.pg{border-top:1px solid var(--line)}
+.pg .kick{font-size:var(--s);color:var(--soft)}
+.pg h2{margin-top:14px}
+.lead{margin-top:18px;color:var(--soft);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:30px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:32px}}
+.list{list-style:none;padding:0;margin-top:22px}
+.list li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:2px 12px;padding:16px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list li p{grid-column:2;color:var(--soft)}
+.list .mono{padding-top:3px;color:var(--soft)}
+
+/* A: proef */
+.mini{background:var(--paper);display:flex;flex-direction:column;gap:16px;padding:22px}
+.mini .who{font:400 1.125rem var(--serif);align-self:flex-start;padding:0 3px;background:linear-gradient(90deg,#C6C8EA,#DCEAE7) no-repeat 0 88%/100% 40%}
+.mini .q{font:400 var(--m)/1.5 var(--serif)}
+.mini .field{display:flex;gap:8px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);padding:6px 6px 6px 14px;align-items:center}
+.mini .field span{flex:1;color:var(--soft)}
+.mini .send{width:44px;height:44px;border:0;background:var(--pamB);font-size:var(--m)}
+.mini .foot{font-size:var(--s);color:var(--soft);text-align:center}
+.after{background:var(--paper);padding:22px;display:flex;flex-direction:column;gap:10px;border-right:8px solid transparent;border-image:linear-gradient(180deg,#B5B9EA,#D5D9F2 35%,#DCEAE7 55%,#BFE1D3 75%,#7FCBB0) 1}
+.form{display:grid;gap:10px;margin-top:6px}
+.form label{display:grid;gap:4px;font-size:var(--s);color:var(--soft)}
+.form .inp{background:#fff;box-shadow:inset 0 0 0 1px var(--line);min-height:44px}
+
+/* B: wat je niet ziet */
+.seg{display:inline-flex;box-shadow:inset 0 0 0 1px var(--line);margin-top:26px}
+.seg button{border:0;background:none;min-height:44px;padding:0 16px;cursor:pointer;font-size:var(--s)}
+.seg button[aria-pressed=true]{background:var(--yel)}
+.reg{margin-top:18px;background:var(--paper);padding:8px 22px}
+.reg .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:14px 0;border-top:1px solid var(--line);align-items:baseline}
+.reg .r:first-child{border-top:0}
+.reg .v{font-family:var(--mono);font-size:var(--s);white-space:nowrap}
+.reg .r.no .t{text-decoration:line-through;color:var(--soft)}
+.reg .r.no .v{color:var(--soft)}
+.bar{display:inline-block;height:.9em;width:7em;background:var(--ink);vertical-align:-.1em}
+.reg .note{font-size:var(--s);color:var(--soft);padding:10px 0 12px;border-top:1px solid var(--line)}
+
+/* C: de brief */
+.letter{background:#fff;box-shadow:0 0 0 1px var(--line);padding:clamp(22px,4vw,40px);font-family:var(--mono);font-size:var(--m);line-height:1.6;white-space:pre-wrap;color:var(--ink)}
+.letter .edit{background:linear-gradient(var(--yel),var(--yel)) no-repeat 0 88%/100% 46%}
+.who2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.who2 > div{padding:22px;display:flex;flex-direction:column;gap:8px}
+.who2 .p{background:var(--pamG)}.who2 .s{background:var(--samG)}
+@media(max-width:700px){.who2{grid-template-columns:1fr}}
+
+/* analyse onder elke richting */
+.an{padding-block:48px 72px}
+.steps{list-style:none;padding:0;margin-top:20px;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:3em minmax(0,1fr) minmax(0,1fr);gap:4px 20px;padding:14px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li span:last-child{color:var(--soft)}
+@media(max-width:700px){.steps li{grid-template-columns:3em minmax(0,1fr)}.steps li span:last-child{grid-column:2}}
+.crit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.crit > div{background:var(--paper);padding:22px;display:flex;flex-direction:column;gap:8px}
+.crit p{color:var(--soft)}
+@media(max-width:860px){.crit{grid-template-columns:1fr}}
+.src{margin-top:44px;font-size:var(--s);color:var(--soft);border-top:1px solid var(--line);padding-top:18px}
+.src ul{padding-left:1.1em;margin-top:8px}
+footer{border-top:1px solid var(--line);padding-block:32px;font-size:var(--s);color:var(--soft)}
+</style>
+</head>
+<body>
+<span class="edge" aria-hidden="true"><i class="ep"></i><i class="es"></i></span>
+
+<header class="in ph">
+  <p class="kick">Pam &amp; Sam · bedrijvenpagina · drie richtingen · 9 december 2026</p>
+  <h1>Hoe haal je een werkgever&nbsp;binnen?</h1>
+  <p>Drie richtingen die elkaar uitsluiten. Elk is een eigen idee met een eigen eerste stap. De presentatie voor Pardo is losgelaten; alleen de feiten erin blijven staan. Onder elke richting staan de stappen op de site en een kritische&nbsp;lezing.</p>
+  <div class="cliche"><span class="mono">Het cliché, uitgesloten</span>
+    <p><s>“Investeer in het welzijn van je team.”</s> Een rij logo's, een getal over verzuim, een schermafbeelding van een dashboard, en één knop: <s>Boek een demo</s>. Dat zegt OpenUp, Headspace en elke HR-tool ook. En wij hebben nog geen logo's, geen bewijs en geen&nbsp;prijs.</p></div>
+</header>
+
+<div class="tabs" role="tablist" aria-label="Richtingen">
+  <div class="in">
+    <button role="tab" aria-selected="true" aria-controls="r1" id="t1"><span class="mono">01</span>Proef het zelf</button>
+    <button role="tab" aria-selected="false" aria-controls="r2" id="t2"><span class="mono">02</span>Wat je niet ziet</button>
+    <button role="tab" aria-selected="false" aria-controls="r3" id="t3"><span class="mono">03</span>Van onderop</button>
+  </div>
+</div>
+
+<main>
+<!-- ============ 01 PROEF ============ -->
+<section id="r1" role="tabpanel" aria-labelledby="t1">
+  <div class="in">
+    <div class="frame">
+      <div class="fbar"><span class="logo">Pam &amp; Sam</span><nav><span>Aanpak</span><span>Tarieven</span><b>Bedrijven</b></nav></div>
+      <div class="pg">
+        <div class="two">
+          <div>
+            <p class="kick">Voor werkgevers</p>
+            <h2>Probeer het eerst&nbsp;zelf.</h2>
+            <p class="lead">Je hoeft ons niet te geloven. Voer één gesprek met Pam of Sam, over iets dat bij jou speelt. Daarna weet je wat je mensen&nbsp;krijgen.</p>
+            <p class="small soft" style="margin-top:14px">Geen account, geen e-mail. Het gesprek wordt niet&nbsp;bewaard.</p>
+          </div>
+          <div class="mini" aria-label="Voorbeeld van het proefgesprek">
+            <span class="who">Pam</span>
+            <p class="q">Hoi, ik ben Pam. Wat houdt jou als werkgever op dit moment het meest&nbsp;bezig?</p>
+            <div class="field"><span>Schrijf aan Pam wat er speelt.</span><button class="send" type="button" aria-label="Versturen" tabindex="-1">↑</button></div>
+            <p class="foot">Je praat met AI. Niets wordt bewaard. Donkere gedachten? Bel&nbsp;113.</p>
+          </div>
+        </div>
+      </div>
+      <div class="pg">
+        <div class="two">
+          <div>
+            <h2>Na je&nbsp;gesprek.</h2>
+            <p class="lead">Pas als je zelf hebt gepraat, vragen we iets. Kort, en zonder&nbsp;verkooppraatje.</p>
+          </div>
+          <div class="after">
+            <span class="mono">Wil je dit voor je&nbsp;mensen?</span>
+            <p class="soft">Een pilot van drie maanden, voor een vaste prijs per organisatie. Je ziet geen gesprekken en geen&nbsp;namen.</p>
+            <div class="form"><label>Je naam<span class="inp"></span></label><label>Je bedrijf, en hoeveel mensen er werken<span class="inp"></span></label><label>Je e-mail<span class="inp"></span></label></div>
+            <button class="btn y" type="button" style="align-self:flex-start;margin-top:6px">Vraag een pilot aan</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="in an">
+    <h2>Het idee: de proef is het&nbsp;bewijs.</h2>
+    <p class="lead">Geleend van een proefles of een wijnproeverij, niet van software. Wij hebben geen bewijs en geen klanten; wat we wel hebben, is een gesprek dat je zelf kunt voeren. De pagina doet daarom één ding: je laten&nbsp;proeven.</p>
+    <ol class="steps">
+      <li><span class="mono">01</span><span>Landt op Bedrijven</span><span>Eén knop: begin het gesprek. Geen tweede knop ernaast.</span></li>
+      <li><span class="mono">02</span><span>Voert een proefgesprek</span><span>Pam of Sam opent met een vraag voor werkgevers. Zelfde gesprek als voor medewerkers.</span></li>
+      <li><span class="mono">03</span><span>Het gesprek rondt af</span><span>Pas dan het aanbod: pilot, vaste prijs, niemand kijkt mee.</span></li>
+      <li><span class="mono">04</span><span>Laat drie dingen achter</span><span>Naam, bedrijf met aantal mensen, e-mail. Niet meer.</span></li>
+      <li><span class="mono">05</span><span>Kennismaking met Pardo</span><span>Daarna een pilot van drie maanden.</span></li>
+    </ol>
+    <div class="crit">
+      <div><span class="mono">Waarom</span><p>Bij een eenvoudig product werkt zelf proberen beter dan een demo aanvragen, en één knop beter dan twee. Het past bij de belofte: je komt zelf op het&nbsp;antwoord.</p></div>
+      <div><span class="mono">Zwak punt</span><p>Een werkgever voert misschien geen echt gesprek, maar test even. Dan proeft hij de vorm, niet de waarde. En de vraag aan de werkgever kan voelen als een slimme&nbsp;verkooptruc.</p></div>
+      <div><span class="mono">Cliché?</span><p>“Probeer gratis” zegt elk softwarebedrijf. Wat het eigen maakt, is dat het aanbod pas na een afgerond gesprek komt, nooit&nbsp;ervoor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 WAT JE NIET ZIET ============ -->
+<section id="r2" role="tabpanel" aria-labelledby="t2" hidden>
+  <div class="in">
+    <div class="frame">
+      <div class="fbar"><span class="logo">Pam &amp; Sam</span><nav><span>Aanpak</span><span>Tarieven</span><b>Bedrijven</b></nav></div>
+      <div class="pg">
+        <p class="kick">Voor werkgevers</p>
+        <h2>Dit is alles wat je te zien&nbsp;krijgt.</h2>
+        <p class="lead">Je betaalt voor iets waar je niet in kunt kijken. Dat is de bedoeling. Alleen zo durven je mensen het te&nbsp;gebruiken.</p>
+        <div class="seg" role="group" aria-label="Bekijk als"><button type="button" aria-pressed="true" data-as="w">Wat jij ziet</button><button type="button" aria-pressed="false" data-as="m">Wat je medewerker ziet</button></div>
+        <div class="reg" id="reg"></div>
+        <div class="cta"><button class="btn y" type="button">Vraag een pilot aan</button><span class="small soft">Drie maanden, een vaste prijs per&nbsp;organisatie.</span></div>
+      </div>
+      <div class="pg">
+        <div class="two">
+          <div><h2>Stuur dit door aan je&nbsp;mensen.</h2><p class="lead">Eén pagina die uitlegt wat de werkgever wel en niet ziet. Voor je medewerkers, of je&nbsp;ondernemingsraad.</p></div>
+          <ul class="list"><li><span class="mono">01</span><h3>Geen namen, geen gesprekken</h3><p>De werkgever ziet alleen opgetelde cijfers.</p></li><li><span class="mono">02</span><h3>Aangetoond voor de start</h3><p>We laten zien hoe het werkt, voordat de pilot begint.</p></li><li><span class="mono">03</span><h3>Per organisatie, niet per persoon</h3><p>Zo wordt niemand gevolgd.</p></li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="in an">
+    <h2>Het idee: minder zien is het&nbsp;product.</h2>
+    <p class="lead">Geleend van het stemhokje en de zwartgelakte akte: geheimhouding als vorm. Andere aanbieders laten werkgevers soms zien wie zich aanmeldt. Wij zetten op de pagina wat je juist niet krijgt, doorgestreept.</p>
+    <ol class="steps">
+      <li><span class="mono">01</span><span>Landt op Bedrijven</span><span>Ziet meteen het hele overzicht, met wat doorgestreept is.</span></li>
+      <li><span class="mono">02</span><span>Wisselt naar “Wat je medewerker ziet”</span><span>Begrijpt in één tik waarom het zo moet.</span></li>
+      <li><span class="mono">03</span><span>Stuurt de uitlegpagina door</span><span>Aan medewerkers of de ondernemingsraad. Zij moeten het vertrouwen, niet alleen de baas.</span></li>
+      <li><span class="mono">04</span><span>Vraagt een pilot aan</span><span>Daarna een kennismaking.</span></li>
+    </ol>
+    <div class="crit">
+      <div><span class="mono">Waarom</span><p>Vertrouwen is de grootste voorwaarde. Mozilla's onderzoek naar werkgever-apps laat zien dat medewerkers juist daar twijfelen. Wij maken van die zorg de eerste&nbsp;zin.</p></div>
+      <div><span class="mono">Zwak punt</span><p>Een werkgever die wil sturen op cijfers, haakt af. En het overzicht moet echt zo gebouwd worden; dat is nog open (O29). Zonder bouw is dit een&nbsp;belofte.</p></div>
+      <div><span class="mono">Ongemakkelijk ver</span><p>De pagina verkoopt wat je niet krijgt. Dat schrikt een deel af. Dat is ook de bedoeling: het sluit werkgevers uit die mee willen&nbsp;kijken.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 VAN ONDEROP ============ -->
+<section id="r3" role="tabpanel" aria-labelledby="t3" hidden>
+  <div class="in">
+    <div class="frame">
+      <div class="fbar"><span class="logo">Pam &amp; Sam</span><nav><span>Aanpak</span><span>Tarieven</span><b>Bedrijven</b></nav></div>
+      <div class="pg">
+        <p class="kick">Voor medewerkers, en hun werkgever</p>
+        <h2>Laat je werkgever het&nbsp;betalen.</h2>
+        <p class="lead">Heb je Pam of Sam geprobeerd en wil je dat je collega's het ook kunnen gebruiken? Stuur je werkgever deze brief. Je hoeft niet te zeggen dat je het zelf&nbsp;gebruikt.</p>
+        <div class="letter" style="margin-top:28px">Beste <span class="edit">naam</span>,
+
+Ik kwam Pam &amp; Sam tegen: twee gesprekspartners die je helpen nadenken als je ergens mee worstelt, op het werk of thuis. Ze geven geen advies. Je komt zelf op het antwoord, en het gesprek rondt af.
+
+Als werkgever zie je geen gesprekken en geen namen. Je betaalt een vaste prijs per organisatie, niet per persoon. Er is een pilot van drie maanden.
+
+Misschien iets voor ons? Meer staat op pamandsam.com/bedrijven.
+
+Groet,
+<span class="edit">jouw naam, of laat leeg</span></div>
+        <div class="cta"><button class="btn y" type="button">Kopieer de brief</button><span class="lnk small">Of mail hem direct</span></div>
+      </div>
+      <div class="pg">
+        <h2>Ben je de werkgever die de brief&nbsp;kreeg?</h2>
+        <div class="who2">
+          <div class="p"><span class="mono">Iemand vroeg erom</span><p>Een medewerker wil dit. Dat is meer dan een advertentie kan zeggen. Probeer het zelf, en vraag een pilot&nbsp;aan.</p><button class="btn" type="button" style="align-self:flex-start;background:rgba(247,247,244,.7);box-shadow:none">Probeer het zelf</button></div>
+          <div class="s"><span class="mono">Je weet niet wie</span><p>En dat blijft zo. Je ziet geen gesprekken en geen namen, alleen opgetelde&nbsp;cijfers.</p><button class="btn" type="button" style="align-self:flex-start;background:rgba(247,247,244,.7);box-shadow:none">Vraag een pilot aan</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="in an">
+    <h2>Het idee: de gebruiker verkoopt aan de&nbsp;betaler.</h2>
+    <p class="lead">Geleend van congressen, die een kant-en-klare brief geven om je baas te overtuigen, en van de bibliotheek, waar je een boek kunt laten aanschaffen. Wie het al gebruikt, opent de deur. Dat sluit aan op “Ken je iemand die hier iets aan heeft?” en op groeien van mens tot&nbsp;mens.</p>
+    <ol class="steps">
+      <li><span class="mono">01</span><span>Particulier rondt een gesprek af</span><span>Op de site of in het product.</span></li>
+      <li><span class="mono">02</span><span>Ziet één regel: “Laat je werkgever het betalen”</span><span>Niet tijdens het gesprek, alleen erna.</span></li>
+      <li><span class="mono">03</span><span>Kopieert of mailt de brief</span><span>Met of zonder eigen naam.</span></li>
+      <li><span class="mono">04</span><span>Werkgever opent Bedrijven</span><span>Ziet: iemand vroeg erom, en je weet niet wie.</span></li>
+      <li><span class="mono">05</span><span>Werkgever probeert het en vraagt een pilot aan</span><span>Daarna een kennismaking.</span></li>
+    </ol>
+    <div class="crit">
+      <div><span class="mono">Waarom</span><p>De werkgever betaalt, de medewerker gebruikt. Een vraag van binnenuit weegt zwaarder dan onze eigen woorden, en kost geen&nbsp;advertenties.</p></div>
+      <div><span class="mono">Zwak punt</span><p>Het vraagt moed van de medewerker: in een klein bedrijf raadt de baas wie het stuurde. Dat botst met anoniem. Het werkt pas als er al particulieren&nbsp;zijn.</p></div>
+      <div><span class="mono">Ongemakkelijk ver</span><p>De bedrijvenpagina is hier eigenlijk een pagina voor medewerkers. De werkgever is de tweede lezer. Dat draait de hele verkoop&nbsp;om.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="in">
+  <div class="src">
+    <span class="mono">Gebruikt, opgezocht op 9 december 2026</span>
+    <ul>
+      <li>Arbowet: werkgevers moeten psychosociale arbeidsbelasting (werkdruk) voorkomen of beperken; in alle drie de richtingen niet gebruikt als verkoopargument, omdat Pam &amp; Sam die plicht niet&nbsp;vervult.</li>
+      <li>Mozilla Foundation, Privacy Not Included: wat werkgevers zien bij een mentale-gezondheidsapp (richting 02).</li>
+      <li>Navattic en anderen over proberen tegenover demo, en één knop tegenover twee (richting 01). Cijfers uit die bronnen zijn van leveranciers en niet overgenomen.</li>
+      <li>OpenUp: prijs op aanvraag, demo als eerste stap (het cliché).</li>
+    </ul>
+  </div>
+</div>
+</main>
+<footer><div class="in">Preview van Studio.Edu voor Pam &amp; Sam. Geen echte knoppen, geen verzonnen cijfers of klanten. Analyse 95.</div></footer>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+$$('[role=tab]').forEach(t=>t.onclick=()=>{$$('[role=tab]').forEach(x=>x.setAttribute('aria-selected',String(x===t)));$$('[role=tabpanel]').forEach(p=>p.hidden=p.id!==t.getAttribute('aria-controls'));try{localStorage.setItem('bedr-tab',t.id)}catch(e){}scrollTo({top:$('.tabs').offsetTop,behavior:'auto'});});
+try{const k=localStorage.getItem('bedr-tab');if(k&&$('#'+k)&&k!=='t1')$('#'+k).click();}catch(e){}
+const ROWS={
+ w:[['Aantal gesprekken in je organisatie','opgeteld',0],['Hoeveel gesprekken afronden','opgeteld',0],['Hoeveel mensen terugkomen','opgeteld',0],['Wie een gesprek voert','nooit',1],['Wat er gezegd wordt','nooit',1],['Wanneer iemand praat','nooit',1],['Welke afdeling','nooit',1]],
+ m:[['Het hele gesprek, met Pam of Sam','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
+function draw(k){$('#reg').innerHTML=ROWS[k].map(([t,v,no])=>`<div class="r${no?' no':''}"><span class="t">${t}</span><span class="v">${no&&k==='w'?'<span class="bar" aria-hidden="true"></span> ':''}${v}</span></div>`).join('')+`<p class="note">${k==='w'?'Voorbeeld van de opbouw, zonder echte cijfers. Wat er precies in komt, spreken we voor de pilot&nbsp;af.':'Dit is wat de medewerker te lezen krijgt bij de start.'}</p>`;}
+$$('.seg button').forEach(b=>b.onclick=()=>{$$('.seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw(b.dataset.as);});
+draw('w');
+}
+</script>
+</body>
+</html>
