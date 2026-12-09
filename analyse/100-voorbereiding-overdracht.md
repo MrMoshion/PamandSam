@@ -67,7 +67,7 @@ De overdracht wordt pas geschreven **na het gesprek met Pardo** (10 december 202
 - de Focusmodus;
 - de app voor op het beginscherm.
 
-Of de introvideo blijft, bespreken we met Pardo.
+**De introvideo gaat weg** (besluit Edu, 9 december 2026): we willen weg van het beeld van AI.
 
 ## Na het gesprek
 
