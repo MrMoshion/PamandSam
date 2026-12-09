@@ -69,6 +69,12 @@ De overdracht wordt pas geschreven **na het gesprek met Pardo** (10 december 202
 
 **De introvideo gaat weg** (besluit Edu, 9 december 2026): we willen weg van het beeld van AI.
 
+## Vaste stappen in de overdracht (besluit Edu, 9 december 2026)
+
+1. **Testen op een kopie:** eerst op een testadres (bijvoorbeeld test.pamandsam.com), zodat betalen en inloggen blijven werken voor abonnees.
+2. **Oude links laten doorwijzen:** bijvoorbeeld /?start=keuze en de huidige onderwerpadressen, zodat links die al rondgaan blijven werken.
+3. **Controle door de eigen Claude Code van Pardo:** die loopt de live site na tegen het ontwerp (teksten, opmaak, beide talen, mobiel) aan de hand van een controlelijst in de overdracht.
+
 ## Na het gesprek
 
 De uitkomsten van het gesprek verwerken, en daarna de overdracht schrijven als `site/product/OVERDRACHT.md`, met de ontwerpbestanden erbij.
