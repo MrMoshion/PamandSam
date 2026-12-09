@@ -78,6 +78,9 @@ section{padding-block:88px}
 .hero .kick{color:var(--soft);font-size:var(--s)}
 .hero h1{margin-top:22px}
 .typed{margin-top:18px;color:var(--soft)}
+.hero .lead{margin-top:22px;max-width:30em}
+.rowsNote{margin-top:6px}
+.heroNote{grid-column:1/-1;margin-top:calc(32px - 6vw)}
 @keyframes blink{50%{opacity:0}}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:40px}
 .rows{display:flex;flex-direction:column;gap:8px;padding-top:44px}
@@ -447,16 +450,14 @@ footer a{text-decoration:none}
       <div>
         <p class="kick">Voor werkgevers</p>
         <h1>Help jezelf met Pam&nbsp;&amp;&nbsp;Sam.</h1>
-        <p style="margin-top:18px">Mensen lopen vaak lang ergens mee rond voordat ze uitvallen. Pam &amp; Sam is er&nbsp;eerder.</p>
-        <p class="small soft" style="margin-top:8px">20,7% van de werknemers heeft burn&#8209;outklachten. Bron: <a class="lnk" href="https://www.rivm.nl/mentale-gezondheid/monitor/werkenden/burn-out-klachten" target="_blank" rel="noopener">RIVM, Nationale Enquête Arbeidsomstandigheden&nbsp;2025</a></p>
-        <p class="typed">Waar worstel jij mee? Probeer het uit, over iets dat bij jou speelt. Daarna weet je wat je mensen&nbsp;krijgen.</p>
-        <p class="small soft" style="margin-top:22px">6 vragen gratis. Geen account, geen e&#8209;mail. Het gesprek wordt niet&nbsp;bewaard.</p>
-        <p class="small" style="margin-top:14px"><a class="lnk" href="#zien" data-jump="zien">Eerst lezen wat je als werkgever&nbsp;ziet</a></p>
+        <p class="lead">Mensen lopen vaak lang ergens mee rond voordat ze uitvallen. Pam &amp; Sam is er eerder. Probeer het zelf, over iets dat bij jou&nbsp;speelt.</p>
       </div>
       <div class="rows">
         <button class="row pam" type="button" data-test="pam" data-topic="werkgever"><span class="name">Pam</span><span class="go">begin →</span><span><b>Warm en empathisch</b><span class="d"> Ze geeft eerst ruimte aan wat je&nbsp;voelt.</span></span></button>
         <button class="row sam" type="button" data-test="sam" data-topic="werkgever"><span class="name">Sam</span><span class="go">begin →</span><span><b style="font-family:var(--sans)">Direct en nuchter</b><span class="d"> Hij gaat zonder omweg naar de&nbsp;kern.</span></span></button>
+        <p class="small soft rowsNote">6 vragen gratis. Geen account. Niets&nbsp;bewaard.</p>
       </div>
+      <p class="small soft heroNote">20,7% van de werknemers heeft burn&#8209;outklachten. Bron: <a href="https://www.rivm.nl/mentale-gezondheid/monitor/werkenden/burn-out-klachten" target="_blank" rel="noopener" style="color:inherit">RIVM, Nationale Enquête Arbeidsomstandigheden&nbsp;2025</a></p>
     </div>
 
     <section id="zien" style="border-top:1px solid var(--line)">
@@ -598,13 +599,13 @@ function drawSee(k){$('#seeReg').innerHTML=SEE[k].map(([t,v,no])=>`<div class="r
 $$('.seeSeg button').forEach(b=>b.onclick=()=>{$$('.seeSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));drawSee(b.dataset.as);});
 drawSee('w');
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth'});});
-const card=(k,t)=>`<li><a href="#${k}"><span class="mono soft">P. ${t.p}</span><h3>${t.title}</h3><p>${t.card}</p><span class="lnk small">Lees meer →</span></a></li>`;
+const card=(k,t)=>`<li><a href="#${k}"><h3>${t.title}</h3><p>${t.card}</p><span class="lnk small">Lees meer →</span></a></li>`;
 $('#topicCards').innerHTML=Object.entries(TOPICS).map(([k,t])=>card(k,t)).join('');
 $('#topicCards2').innerHTML=$('#topicCards').innerHTML;
 $('#faq').innerHTML=FAQ.map(([q,a],i)=>`<details${i?'':' open'}><summary><span class="mono">V${String(i+1).padStart(2,'0')}</span><span>${q}</span></summary><p>${a}</p></details>`).join('');
 function topicPage(k){const t=TOPICS[k];
  $('#topicPage').innerHTML=`<div class="spread"><div class="l"><img src="data:image/jpeg;base64,${t.img}" alt="" width="1000" height="1250"></div><div class="r">
-  <div class="rh mono soft"><span>Onderwerp</span><span>P. ${t.p}</span></div><h1>${t.title}</h1><p>${t.lead}</p><p>${t.body}</p>
+  <div class="rh mono soft"><span>Onderwerp</span></div><h1>${t.title}</h1><p>${t.lead}</p><p>${t.body}</p>
   <div class="rows"><button class="row pam" type="button" data-test="pam" data-topic="${k}"><span class="name">Pam</span><span class="go">begin →</span><span class="d">Warm en empathisch</span></button><button class="row sam" type="button" data-test="sam" data-topic="${k}"><span class="name">Sam</span><span class="go">begin →</span><span class="d">Direct en nuchter</span></button></div>
   <p class="fine">${t.fine}</p><a class="lnk small" href="#onderwerpen" style="align-self:flex-start">← Alle onderwerpen</a></div></div>`;}
 
