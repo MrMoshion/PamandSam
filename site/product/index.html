@@ -342,7 +342,7 @@ footer a{text-decoration:none}
         <div class="head"><h1>Pam of&nbsp;Sam?</h1><p class="soft">Beide gesprekspartners zijn geïnspireerd door gesprekken met Caren. Kies wie het beste bij jou past. Je kunt later altijd&nbsp;wisselen.</p></div>
         <div class="voices">
           <div class="voice pam"><span class="name">Pam</span><p>Pam geeft eerst ruimte aan wat je voelt. Betrokken, zorgzaam, maar ook duidelijk. Voor mensen die behoefte hebben aan begrip én&nbsp;richting.</p>
-            <p class="soft">Kies Pam als je:</p><ul><li>het gevoel hebt dat er iets niet klopt, maar het niet kunt benoemen</li><li>moeite hebt met stilstaan bij wat je echt voelt</li><li>jezelf of je relaties beter wilt begrijpen</li><li>ergens mee zit en het gewoon kwijt wilt</li></ul>
+            <p class="soft">Kies Pam als je:</p><ul><li>het gevoel hebt dat er iets niet klopt, maar het niet kunt benoemen</li><li>moeite hebt met stilstaan bij wat je echt voelt</li><li>jezelf of je relaties beter wilt begrijpen</li><li>ergens mee zit en het eerst voor jezelf helder wilt&nbsp;krijgen</li></ul>
             <button class="btn" type="button" data-test="pam">Begin bij Pam</button></div>
           <div class="voice sam"><span class="name">Sam</span><p>Sam gaat snel naar de kern. Direct, nuchter, soms confronterend. Altijd goed bedoeld. Voor mensen die duidelijkheid willen zonder&nbsp;omwegen.</p>
             <p class="soft">Kies Sam als je:</p><ul><li>een keuze moet maken maar blijft hangen</li><li>steeds dezelfde patronen herhaalt in werk of relaties</li><li>behoefte hebt aan duidelijkheid en structuur</li><li>een situatie wilt doorbreken die al te lang duurt</li></ul>
@@ -673,7 +673,7 @@ function makeChat(host,opt){
   closePop();
   const c=C.conv,sw=$('.a-switch',el); if(!c){pick.hidden=false;log.hidden=true;count.hidden=true;sw.hidden=true;return;}
   pick.hidden=true;log.hidden=false;
-  sw.hidden=!opt.switch;sw.textContent='Wissel naar '+NAME[c.voice==='pam'?'sam':'pam'];
+  sw.hidden=!opt.switch||C.ended;sw.textContent='Wissel naar '+NAME[c.voice==='pam'?'sam':'pam'];
   if(opt.limit){count.hidden=false;count.textContent=`${Math.min(userCount(c),opt.limit)} van ${opt.limit}`;}
   log.innerHTML=c.msgs.map((m,i)=>{const v=m.voice||c.voice;
    const words=(m.text||'').split(/(\s+)/).map((w,j)=>/^\s+$/.test(w)||!w?esc(w):`<span class="w${(m.mk||[]).includes(j)?' mk':''}${(m.st||[]).includes(j)?' st':''}" data-m="${i}" data-j="${j}">${esc(w)}</span>`).join('');
@@ -735,7 +735,7 @@ function makeChat(host,opt){
 const T={chat:null};
 function openTest(v,topic){
  const host=$('#test');host.hidden=false;document.body.style.overflow='hidden';
- T.chat=makeChat(host,{limit:6,topic,pickH:topic?TOPICS[topic].title:'Wat speelt er?',
+ T.chat=makeChat(host,{limit:6,switch:true,topic,pickH:topic?TOPICS[topic].title:'Wat speelt er?',
   foot:'Je praat met AI. Niets wordt bewaard. Tik op een woord om het te markeren. Donkere gedachten? Bel 113.',
   newConv:(v,t)=>({voice:v,topic:t||null,msgs:[{who:'q',voice:v,text:INTRO[v]}]}),
   onVoice:v=>{document.body.dataset.voice=v||'';},
