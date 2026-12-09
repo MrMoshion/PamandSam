@@ -60,7 +60,9 @@ body[data-voice=pam] .edge .es,body[data-voice=sam] .edge .ep{display:none}
 .menuBtn{display:none;background:none;border:0;min-height:44px;padding:0 6px;cursor:pointer;font-size:var(--s)}
 @media(max-width:900px){.nav ul li.w{display:none}.menuBtn{display:inline-flex;align-items:center}}
 .sheet{position:fixed;inset:64px 14px auto 14px;z-index:25;background:var(--paper);padding:10px;box-shadow:0 24px 60px -24px rgba(0,0,0,.3)}
-.sheet a{display:flex;align-items:center;min-height:48px;padding:0 12px;text-decoration:none}
+.sheet a,.sheet .langBtn{display:flex;align-items:center;min-height:48px;padding:0 12px;text-decoration:none}
+.langBtn{background:none;border:0;cursor:pointer;font:inherit;color:var(--soft);padding:0;min-height:44px}
+.sheet .langBtn{width:100%;text-align:left}
 
 /* pagina's */
 .page{animation:fade .45s var(--ease)}
@@ -288,6 +290,7 @@ footer a{text-decoration:none}
           <li class="w"><a href="#bedrijven">Bedrijven</a></li>
           <li class="w"><a href="#vragen">Vragen</a></li>
           <li class="w"><a href="#product">Inloggen</a></li>
+          <li class="w"><button class="langBtn" type="button" data-lang lang="en">English</button></li>
           <li><button class="btn y" type="button" data-test="">Probeer gratis</button></li>
           <li><button class="menuBtn" type="button" id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button></li>
         </ul>
@@ -295,7 +298,7 @@ footer a{text-decoration:none}
     </div>
   </div>
   <div class="sheet" id="sheet" hidden>
-    <a href="#aanpak">Aanpak</a><a href="#onderwerpen">Onderwerpen</a><a href="#tarieven">Tarieven</a><a href="#bedrijven">Bedrijven</a><a href="#vragen">Vragen</a><a href="#product">Inloggen</a>
+    <a href="#aanpak">Aanpak</a><a href="#onderwerpen">Onderwerpen</a><a href="#tarieven">Tarieven</a><a href="#bedrijven">Bedrijven</a><a href="#vragen">Vragen</a><a href="#product">Inloggen</a><button class="langBtn" type="button" data-lang lang="en">English</button>
   </div>
 
   <main id="main" tabindex="-1">
@@ -586,12 +589,12 @@ const FAQ=[
 ];
 const EXTRA={werkgever:{title:'Waar worstel jij mee?',rule:'De gebruiker is een werkgever die Pam & Sam zelf uitprobeert. Hij of zij praat over iets dat hem of haar zelf bezighoudt, als mens. Neem geen rol aan en praat niet over het product of over medewerkers, tenzij de gebruiker daar zelf over begint.'}};
 const topicTitle=k=>(TOPICS[k]||EXTRA[k]||{}).title;
-const SHARE={proef:{text:'Help jezelf met Pam & Sam.',url:'https://pamandsam.com/#proef',show:'pamandsam.com/#proef'},
- werkgever:{text:'Misschien iets voor ons? Help jezelf met Pam & Sam.',url:'https://pamandsam.com/#bedrijven',show:'pamandsam.com/#bedrijven'}};
+const SHARE={proef:{get text(){return L('Help jezelf met Pam & Sam.','Help yourself with Pam & Sam.');},url:'https://pamandsam.com/#proef',show:'pamandsam.com/#proef'},
+ werkgever:{get text(){return L('Misschien iets voor ons? Help jezelf met Pam & Sam.','Something for us? Help yourself with Pam & Sam.');},url:'https://pamandsam.com/#bedrijven',show:'pamandsam.com/#bedrijven'}};
 async function doShare(k){const d=SHARE[k];const outs=[...document.querySelectorAll(`[data-shared="${k}"]`)];const say=t=>outs.forEach(o=>o.textContent=t);
  if(navigator.share){try{await navigator.share({text:d.text,url:d.url});return;}catch(e){if(e&&e.name==='AbortError')return;}}
- try{await navigator.clipboard.writeText(d.text+' '+d.url);say('Gekopieerd: “'+d.text+' '+d.show+'”. Plak het in een bericht.');}
- catch(e){say('Stuur dit door: “'+d.text+' '+d.show+'”');}}
+ try{await navigator.clipboard.writeText(d.text+' '+d.url);say(L('Gekopieerd: “'+d.text+' '+d.show+'”. Plak het in een bericht.','Copied: “'+d.text+' '+d.show+'”. Paste it into a message.'));}
+ catch(e){say(L('Stuur dit door: “'+d.text+' '+d.show+'”','Send this on: “'+d.text+' '+d.show+'”'));}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b)return;doShare(b.dataset.share);});
 const SEE={w:[['Aantal gesprekken in je organisatie','opgeteld',0],['Hoeveel gesprekken afronden','opgeteld',0],['Hoeveel mensen terugkomen','opgeteld',0],['Wie een gesprek voert','nooit',1],['Wat er gezegd wordt','nooit',1],['Wanneer iemand praat','nooit',1],['Welke afdeling','nooit',1]],
  m:[['Praten met Pam of Sam','wanneer jij wilt',0],['Het hele gesprek','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
@@ -638,6 +641,12 @@ const NAME={pam:'Pam',sam:'Sam'};
 const INTRO={pam:'Hoi, ik ben Pam. Fijn dat je er bent. Even vooraf: ik geef je geen kant-en-klaar advies. Ik luister en stel je vragen die je helpen zelf helder te krijgen wat voor jou klopt. Vertel me rustig wat er speelt.',
  sam:'Hoi, ik ben Sam. Verwacht van mij geen kant-en-klaar advies: ik stel scherpe vragen zodat jij zelf de kern vindt. Vertel me wat er speelt.'};
 const HANDOVER={pam:'Hoi, ik ben Pam. Ik neem het van Sam over en heb meegelezen.',sam:'Ik ben Sam, ik neem het over.'};
+const INTRO_EN={pam:'Hi, I’m Pam. Glad you’re here. Just so you know: I won’t give you ready-made advice. I listen and ask you questions that help you get clear on what feels right for you. Take your time and tell me what’s going on.',
+ sam:'Hi, I’m Sam. Don’t expect ready-made advice from me: I ask sharp questions so you find the core yourself. Tell me what’s going on.'};
+const HANDOVER_EN={pam:'Hi, I’m Pam. I’m taking over from Sam and I’ve been reading along.',sam:'I’m Sam, I’ll take over.'};
+const FALLBACK_EN={pam:['What touches you most about that?','What do you feel when you think about it now?','What would you like to be different?','What do you actually already know, deep down?','If you said it in one sentence: what do you take away from this?','Which small step do you choose for today?'],
+ sam:['What exactly is the problem?','What have you already tried?','What is holding you back?','What do you want, apart from others?','What is your conclusion, in one sentence?','What is your first step?']};
+const IN=(nl,en)=>LANG==='en'?en:nl;
 const FALLBACK={pam:['Wat raakt je daar het meest aan?','Wat voel je als je daar nu aan denkt?','Wat zou je willen dat er anders was?','Wat weet je eigenlijk al, diep vanbinnen?','Als je het in één zin zou zeggen: wat neem je hieruit mee?','Welke kleine stap kies je zelf voor vandaag?'],
  sam:['Wat is precies het probleem?','Wat heb je al geprobeerd?','Wat houdt je tegen?','Wat wil jij, los van anderen?','Wat is je conclusie, in één zin?','Wat is je eerste stap?']};
 const RULES=(v,topic)=>(v==='pam'
@@ -651,7 +660,7 @@ Regels:
 - Werk toe naar een conclusie. Na vier à zes vragen vraag je de gebruiker om in één zin zelf te zeggen wat hij of zij nu weet. Daarna vraag je welke ene kleine stap de gebruiker zelf kiest.
 - Heeft de gebruiker een eigen conclusie en een stap genoemd, sluit dan af met één korte zin zonder vraag.
 - Beurten van de andere gesprekspartner staan in het gesprek met hun naam tussen blokhaken, zoals [Sam]. Die zijn niet van jou.
-- Schrijf in het Nederlands. Geen opsommingstekens, geen vetgedrukte tekst, geen emoji, geen aanhalingstekens rond je antwoord.
+- Schrijf in de taal waarin de gebruiker schrijft (meestal Nederlands). Geen opsommingstekens, geen vetgedrukte tekst, geen emoji, geen aanhalingstekens rond je antwoord.
 - Noem jezelf nooit therapeut. Bij signalen van acuut gevaar verwijs je rustig naar 113 Zelfmoordpreventie (113 of 0800-0113) of 112.
 - Antwoord alleen met jouw volgende beurt, zonder je naam ervoor.`;
 let sampleP=null;
@@ -704,8 +713,8 @@ function makeChat(host,opt){
    q.text=clean(out);
   }catch(e){
    if(!e||['no_sample','not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed'].includes(e.code))C.live=false;
-   const list=FALLBACK[c.voice];c.fb=c.fb||0;
-   q.text=(extra?HANDOVER[c.voice]+' ':'')+(last?'Dank je. Neem mee wat je net zelf zei; dat is van jou.':list[Math.min(c.fb++,list.length-1)]);
+   const list=IN(FALLBACK,FALLBACK_EN)[c.voice];c.fb=c.fb||0;
+   q.text=(extra?IN(HANDOVER,HANDOVER_EN)[c.voice]+' ':'')+(last?IN('Dank je. Neem mee wat je net zelf zei; dat is van jou.','Thank you. Take with you what you just said yourself; it’s yours.'):list[Math.min(c.fb++,list.length-1)]);
    status.textContent=C.live?'Dit antwoord kwam niet door. Probeer het zo nog eens.':'';
    if(!reduce){await new Promise(r=>setTimeout(r,700));}
   }finally{ if(id!==C.ask)return; q.thinking=false;C.busy=false;if(last)C.ended=true;opt.save&&opt.save();render();ta.focus({preventScroll:true});}
@@ -721,7 +730,7 @@ function openTest(v,topic){
  const host=$('#test');host.hidden=false;document.body.style.overflow='hidden';
  T.chat=makeChat(host,{limit:6,switch:true,topic,pickH:topic?topicTitle(topic):'Wat speelt er?',
   foot:'Je praat met AI. Niets wordt bewaard. Donkere gedachten? Bel 113.',
-  newConv:(v,t)=>({voice:v,topic:t||null,msgs:[{who:'q',voice:v,text:INTRO[v]}]}),
+  newConv:(v,t)=>({voice:v,topic:t||null,msgs:[{who:'q',voice:v,text:IN(INTRO,INTRO_EN)[v]}]}),
   onVoice:v=>{document.body.dataset.voice=v||'';},
   close:()=>tryClose(),
   endHtml:topic==='werkgever'
@@ -752,7 +761,7 @@ const P={chat:null,voice:null,
   const host=$('#product');
   this.chat=makeChat(host,{title:true,switch:true,pickH:'Wat speelt er?',
    foot:'Je praat met AI. Bewaard in deze browser. Donkere gedachten? Bel 113.',
-   newConv:(v,t)=>{const c={id:Date.now().toString(36),voice:v,topic:t||null,title:'Nieuw gesprek',msgs:[{who:'q',voice:v,text:INTRO[v]}],at:Date.now()};convs.unshift(c);saveAll();return c;},
+   newConv:(v,t)=>{const c={id:Date.now().toString(36),voice:v,topic:t||null,title:'Nieuw gesprek',msgs:[{who:'q',voice:v,text:IN(INTRO,INTRO_EN)[v]}],at:Date.now()};convs.unshift(c);saveAll();return c;},
    onVoice:v=>{P.voice=v;document.body.dataset.voice=v||'';},
    save:saveAll});
   const el=this.chat.el,mb=$('.a-menu',el);mb.hidden=false;mb.onclick=()=>drawer(el);
@@ -767,9 +776,9 @@ function drawer(el){
   +(convs.length?'<span class="mono" style="margin-top:14px">Gesprekken</span>'+convs.map((x,i)=>`<button class="item" type="button" data-i="${i}"${x===c?' aria-current="true"':''}><span class="mono">${NAME[x.voice]} · ${new Date(x.at).toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</span><br>${esc(x.title)}</button>`).join(''):'<p class="soft small" style="margin-top:14px">Nog geen gesprekken.</p>')
   +'<div class="menu"><button class="ghost m-home" type="button" data-home aria-expanded="false">Zet op je beginscherm</button><div class="helptxt" data-hometxt hidden><p><b>iPhone</b>: tik in Safari op Deel, dan op Zet op beginscherm.</p><p><b>Android</b>: tik in Chrome op het menu (⋮), dan op Toevoegen aan startscherm.</p><p>Pam &amp; Sam opent dan als een app, zonder&nbsp;adresbalk.</p></div>'
   +'<button class="ghost" type="button" data-share="proef">Deel Pam &amp; Sam</button><span class="small soft shared" data-shared="proef" aria-live="polite"></span>'
-  +'<button class="ghost" type="button" data-sein aria-expanded="false">Af en toe een seintje <span class="mono soft" data-seinval>'+seintje+'</span></button><div class="helptxt" data-seintxt hidden><p>Een korte vraag als “Hoe gaat het vandaag met je?”. Nooit iets over je&nbsp;gesprek.</p><div class="seg" role="radiogroup" aria-label="Hoe vaak">'+['Wekelijks','Dagelijks','Uit'].map(o=>`<button type="button" role="radio" aria-checked="${seintje===o.toLowerCase()}" data-o="${o.toLowerCase()}">${o}</button>`).join('')+'</div><p>Testversie: alleen je keuze wordt bewaard, er komt nog geen&nbsp;seintje.</p></div>'
+  +'<button class="ghost" type="button" data-sein aria-expanded="false"><span>Af en toe een seintje</span> <span class="mono soft" data-seinval>'+seintje+'</span></button><div class="helptxt" data-seintxt hidden><p>Een korte vraag als “Hoe gaat het vandaag met je?”. Nooit iets over je&nbsp;gesprek.</p><div class="seg" role="radiogroup" aria-label="Hoe vaak">'+['Wekelijks','Dagelijks','Uit'].map(o=>`<button type="button" role="radio" aria-checked="${seintje===o.toLowerCase()}" data-o="${o.toLowerCase()}">${o}</button>`).join('')+'</div><p>Testversie: alleen je keuze wordt bewaard, er komt nog geen&nbsp;seintje.</p></div>'
   +'<button class="ghost" type="button" data-help aria-expanded="false">Hulp nodig?</button><div class="helptxt" data-helptxt hidden><p>Bij donkere gedachten: bel <span class="tel">113</span> of <span class="tel">0800&#8209;0113</span>, dag en nacht. Bij acuut gevaar: <span class="tel">112</span>. Pam en Sam zijn AI, geen&nbsp;hulpverleners.</p></div>'
-  +'<a class="ghost" href="#home">Naar de site</a><button class="ghost" type="button" data-wipe>Alles wissen</button></div>';
+  +'<button class="ghost" type="button" data-lang lang="'+(LANG==='en'?'nl':'en')+'">'+(LANG==='en'?'Nederlands':'English')+'</button><a class="ghost" href="#home">Naar de site</a><button class="ghost" type="button" data-wipe>Alles wissen</button></div>';
  el.appendChild(d);
  $('[data-x]',d).onclick=()=>d.remove();
  $('[data-new]',d).onclick=()=>{P.chat.load(null);d.remove();};
@@ -783,5 +792,50 @@ function drawer(el){
  $('[data-new]',d).focus();
 }
 route();
+/* ---------- taal: NL / EN ---------- */
+const EN=__ENJSON__;
+const ENRX=[[/^(\d+) van (\d+)$/,'$1 of $2']];
+const N=s=>s.replace(/\s+/g,' ').trim();
+let LANG='nl';try{LANG=localStorage.getItem('ps-lang')==='en'?'en':'nl';}catch(e){}
+const lookup=s=>{const k=N(s);if(!k)return null;if(Object.prototype.hasOwnProperty.call(EN,k))return EN[k];for(const [r,t] of ENRX)if(r.test(k))return k.replace(r,t);return null;};
+const hasText=el=>{for(const n of el.childNodes)if(n.nodeType===3&&n.textContent.trim())return true;return false;};
+const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT']);
+function trEl(el){
+ if(el.tagName==='SCRIPT'||el.tagName==='STYLE')return;
+ for(const a of ['aria-label','placeholder','title']){if(!el.hasAttribute(a))continue;const cur=el.getAttribute(a);
+  if(LANG==='en'){if(el['__a_'+a]===cur)continue;const t=lookup(cur);if(t!=null){el['__nla_'+a]=cur;el.setAttribute(a,t);el['__a_'+a]=t;}}
+  else if(el['__a_'+a]!==undefined){if(el['__a_'+a]===cur)el.setAttribute(a,el['__nla_'+a]);el['__a_'+a]=undefined;}}
+ if(SKIP.has(el.tagName)||el.closest('.log .turn'))return;
+ if(hasText(el)&&el.querySelector('input,textarea,select')){
+  for(const n of el.childNodes){if(n.nodeType!==3||!n.textContent.trim())continue;
+   if(LANG==='en'){if(n.__en===n.textContent)continue;const t=lookup(n.textContent);if(t!=null){n.__nl=n.textContent;n.textContent=t;n.__en=t;}}
+   else if(n.__en!==undefined){if(n.textContent===n.__en)n.textContent=n.__nl;n.__en=undefined;}}
+  return;
+ }
+ if(hasText(el)){
+  if(LANG==='en'){
+   if(el.__en!==undefined&&el.innerHTML===el.__en)return;
+   const t=lookup(el.innerHTML);
+   if(t!=null){el.__nl=el.innerHTML;el.innerHTML=t;el.__en=el.innerHTML;trAttrsBelow(el);return;}
+  }else if(el.__en!==undefined){
+   if(el.innerHTML===el.__en)el.innerHTML=el.__nl;el.__en=undefined;el.__nl=undefined;trAttrsBelow(el);return;
+  }
+ }
+ for(const c of el.children)trEl(c);
+}
+function trAttrsBelow(el){el.querySelectorAll('[aria-label],[placeholder],[title]').forEach(x=>{for(const a of ['aria-label','placeholder','title'])if(x.hasAttribute(a)){const t=LANG==='en'?lookup(x.getAttribute(a)):null;if(t!=null)x.setAttribute(a,t);}});}
+function trAttrOnly(x){for(const a of ['aria-label','placeholder','title']){if(!x.hasAttribute(a))continue;const cur=x.getAttribute(a);if(x['__a_'+a]===cur)continue;const t=lookup(cur);if(t!=null){x['__nla_'+a]=cur;x.setAttribute(a,t);x['__a_'+a]=t;}}}
+let trBusy=false;
+function trAll(){trBusy=true;document.documentElement.lang=LANG;trEl(document.body);
+ document.querySelectorAll('[data-lang]').forEach(b=>{b.textContent=LANG==='en'?'Nederlands':'English';b.setAttribute('lang',LANG==='en'?'nl':'en');});
+ obs.takeRecords();trBusy=false;}
+const obs=new MutationObserver(ms=>{if(trBusy)return;trBusy=true;
+ for(const m of ms){if(m.type==='attributes'){if(LANG==='en')trAttrOnly(m.target);continue;}const t=m.type==='characterData'?m.target.parentElement:m.target;if(!t||t.nodeType!==1)continue;
+  let up=t;while(up&&up!==document.body&&!hasText(up))up=up.parentElement;trEl(up&&up!==document.body?up:t);}
+ obs.takeRecords();trBusy=false;});
+obs.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['placeholder','aria-label','title']});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(!b)return;e.preventDefault();LANG=LANG==='en'?'nl':'en';try{localStorage.setItem('ps-lang',LANG);}catch(x){}trAll();const sh=$('#sheet');if(sh&&!sh.hidden){sh.hidden=true;$('#menuBtn').setAttribute('aria-expanded','false');}});
+const L=(nl,en)=>LANG==='en'?en:nl;
+trAll();
 }
 </script>
