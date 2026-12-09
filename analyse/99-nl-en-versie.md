@@ -40,8 +40,29 @@ De keuze wordt onthouden in de browser.
 - **Het RIVM-cijfer** staat er als *20.7% of employees in the Netherlands*, met de Engelse naam van de enquête. De bron zelf is Nederlandstalig.
 - **"Seintje"** werd *A nudge now and then*.
 
+## Eigen adres voor Engels
+
+- **Op de echte site:** Engels krijgt een eigen adres, pamandsam.com/en. Gedeelde links in het Engels wijzen daarnaartoe: pamandsam.com/en/#proef voor het gesprek en pamandsam.com/en/#bedrijven voor werkgevers.
+- **In de klikbare site** zet `#en` (of `#nl`) achter de link de taal meteen goed.
+
+## Nagelezen
+
+Alle Engelse teksten zijn opnieuw kritisch gelezen op natuurlijk Engels. De belangrijkste correcties:
+
+| Was | Wordt | Waarom |
+|---|---|---|
+| totalled | combined | "Totalled" betekent in het Engels ook "total loss" |
+| before they drop out | before they end up off sick | "Drop out" gaat over school |
+| That’s why they dare to use it | That’s why they feel safe using it | "Dare" klinkt vertaald |
+| Open to check beforehand | See it first | Korter en natuurlijker |
+| Getting to know us | Introduction | Voor het gratis tarief |
+| think along | think with you | "Think along" is Dutch English |
+| What touches you most | What affects you most | Natuurlijker |
+| Something for us? | Could this be for us? | Minder kortaf |
+
+Het gesprek volgt de taal van de gebruiker. Pam en Sam antwoorden dus in het Engels als de gebruiker Engels schrijft.
+
 ## Open
 
-- **De Engelse tekst is door Claude geschreven** en niet door een moedertaalspreker nagelezen. Voor de echte site is een native check nodig, vooral van de toon van Pam en Sam.
-- **Voor de echte site:** is EN een eigen adres (pamandsam.com/en)? Dat is beter voor zoekmachines en voor het delen. Dit is een vraag voor Pardo.
+- **Voor Pardo:** bevestigen dat de echte site /en krijgt.
 - **113 en Veilig Thuis zijn Nederlandse nummers.** Wie vanuit het buitenland komt, ziet findahelpline.com alleen op de tarievenpagina.

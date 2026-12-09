@@ -589,8 +589,8 @@ const FAQ=[
 ];
 const EXTRA={werkgever:{title:'Waar worstel jij mee?',rule:'De gebruiker is een werkgever die Pam & Sam zelf uitprobeert. Hij of zij praat over iets dat hem of haar zelf bezighoudt, als mens. Neem geen rol aan en praat niet over het product of over medewerkers, tenzij de gebruiker daar zelf over begint.'}};
 const topicTitle=k=>(TOPICS[k]||EXTRA[k]||{}).title;
-const SHARE={proef:{get text(){return L('Help jezelf met Pam & Sam.','Help yourself with Pam & Sam.');},url:'https://pamandsam.com/#proef',show:'pamandsam.com/#proef'},
- werkgever:{get text(){return L('Misschien iets voor ons? Help jezelf met Pam & Sam.','Something for us? Help yourself with Pam & Sam.');},url:'https://pamandsam.com/#bedrijven',show:'pamandsam.com/#bedrijven'}};
+const SHARE={proef:{get text(){return L('Help jezelf met Pam & Sam.','Help yourself with Pam & Sam.');},get url(){return 'https://'+this.show;},get show(){return L('pamandsam.com/#proef','pamandsam.com/en/#proef');}},
+ werkgever:{get text(){return L('Misschien iets voor ons? Help jezelf met Pam & Sam.','Could this be for us? Help yourself with Pam & Sam.');},get url(){return 'https://'+this.show;},get show(){return L('pamandsam.com/#bedrijven','pamandsam.com/en/#bedrijven');}}};
 async function doShare(k){const d=SHARE[k];const outs=[...document.querySelectorAll(`[data-shared="${k}"]`)];const say=t=>outs.forEach(o=>o.textContent=t);
  if(navigator.share){try{await navigator.share({text:d.text,url:d.url});return;}catch(e){if(e&&e.name==='AbortError')return;}}
  try{await navigator.clipboard.writeText(d.text+' '+d.url);say(L('Gekopieerd: “'+d.text+' '+d.show+'”. Plak het in een bericht.','Copied: “'+d.text+' '+d.show+'”. Paste it into a message.'));}
@@ -630,7 +630,7 @@ function route(){
  $('#sheet').hidden=true; $('#menuBtn').setAttribute('aria-expanded','false');
  scrollTo(0,0); if(page!=='home') $('#main').focus({preventScroll:true});
 }
-addEventListener('hashchange',route);
+addEventListener('hashchange',()=>{if(typeof hashLang==='function'&&hashLang()){trAll();}route();});
 $('#menuBtn').onclick=()=>{const s=$('#sheet');s.hidden=!s.hidden;$('#menuBtn').setAttribute('aria-expanded',String(!s.hidden));};
 
 /* formulieren in de testversie */
@@ -644,8 +644,8 @@ const HANDOVER={pam:'Hoi, ik ben Pam. Ik neem het van Sam over en heb meegelezen
 const INTRO_EN={pam:'Hi, I’m Pam. Glad you’re here. Just so you know: I won’t give you ready-made advice. I listen and ask you questions that help you get clear on what feels right for you. Take your time and tell me what’s going on.',
  sam:'Hi, I’m Sam. Don’t expect ready-made advice from me: I ask sharp questions so you find the core yourself. Tell me what’s going on.'};
 const HANDOVER_EN={pam:'Hi, I’m Pam. I’m taking over from Sam and I’ve been reading along.',sam:'I’m Sam, I’ll take over.'};
-const FALLBACK_EN={pam:['What touches you most about that?','What do you feel when you think about it now?','What would you like to be different?','What do you actually already know, deep down?','If you said it in one sentence: what do you take away from this?','Which small step do you choose for today?'],
- sam:['What exactly is the problem?','What have you already tried?','What is holding you back?','What do you want, apart from others?','What is your conclusion, in one sentence?','What is your first step?']};
+const FALLBACK_EN={pam:['What affects you most about that?','What do you feel when you think about it now?','What would you like to be different?','What do you actually already know, deep down?','If you put it in one sentence: what do you take away from this?','Which small step do you choose for today?'],
+ sam:['What exactly is the problem?','What have you already tried?','What is holding you back?','What do you want, regardless of others?','What is your conclusion, in one sentence?','What is your first step?']};
 const IN=(nl,en)=>LANG==='en'?en:nl;
 const FALLBACK={pam:['Wat raakt je daar het meest aan?','Wat voel je als je daar nu aan denkt?','Wat zou je willen dat er anders was?','Wat weet je eigenlijk al, diep vanbinnen?','Als je het in één zin zou zeggen: wat neem je hieruit mee?','Welke kleine stap kies je zelf voor vandaag?'],
  sam:['Wat is precies het probleem?','Wat heb je al geprobeerd?','Wat houdt je tegen?','Wat wil jij, los van anderen?','Wat is je conclusie, in één zin?','Wat is je eerste stap?']};
@@ -714,7 +714,7 @@ function makeChat(host,opt){
   }catch(e){
    if(!e||['no_sample','not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed'].includes(e.code))C.live=false;
    const list=IN(FALLBACK,FALLBACK_EN)[c.voice];c.fb=c.fb||0;
-   q.text=(extra?IN(HANDOVER,HANDOVER_EN)[c.voice]+' ':'')+(last?IN('Dank je. Neem mee wat je net zelf zei; dat is van jou.','Thank you. Take with you what you just said yourself; it’s yours.'):list[Math.min(c.fb++,list.length-1)]);
+   q.text=(extra?IN(HANDOVER,HANDOVER_EN)[c.voice]+' ':'')+(last?IN('Dank je. Neem mee wat je net zelf zei; dat is van jou.','Thank you. Hold on to what you just said; it’s yours.'):list[Math.min(c.fb++,list.length-1)]);
    status.textContent=C.live?'Dit antwoord kwam niet door. Probeer het zo nog eens.':'';
    if(!reduce){await new Promise(r=>setTimeout(r,700));}
   }finally{ if(id!==C.ask)return; q.thinking=false;C.busy=false;if(last)C.ended=true;opt.save&&opt.save();render();ta.focus({preventScroll:true});}
@@ -797,6 +797,8 @@ const EN=__ENJSON__;
 const ENRX=[[/^(\d+) van (\d+)$/,'$1 of $2']];
 const N=s=>s.replace(/\s+/g,' ').trim();
 let LANG='nl';try{LANG=localStorage.getItem('ps-lang')==='en'?'en':'nl';}catch(e){}
+const hashLang=()=>{const h=location.hash.slice(1);if(h==='en'||h==='nl'){LANG=h;try{localStorage.setItem('ps-lang',LANG);}catch(e){}history.replaceState(null,'',location.pathname+location.search+'#home');return true;}return false;};
+hashLang();
 const lookup=s=>{const k=N(s);if(!k)return null;if(Object.prototype.hasOwnProperty.call(EN,k))return EN[k];for(const [r,t] of ENRX)if(r.test(k))return k.replace(r,t);return null;};
 const hasText=el=>{for(const n of el.childNodes)if(n.nodeType===3&&n.textContent.trim())return true;return false;};
 const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT']);
