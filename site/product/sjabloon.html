@@ -419,8 +419,8 @@ footer a{text-decoration:none}
         <div class="head"><h1>Transparant. Geen kleine&nbsp;lettertjes.</h1><p class="soft">Niets op onze servers, je gesprek blijft van jou. 12% van onze jaarwinst voor belasting gaat naar een goed doel voor mentale gezondheid. Elk jaar maken we bekend hoeveel en aan welk&nbsp;doel.</p></div>
         <div class="prices">
           <div class="price"><span class="mono soft">Kennismaking</span><span class="big">Gratis</span><p class="soft">De eerste 6 vragen aan Pam of Sam. Ontdek of het bij je past. Geen&nbsp;verplichtingen.</p><button class="btn y" type="button" data-test="">Probeer gratis</button></div>
-          <div class="price"><span class="mono soft">Per maand</span><span class="big">€5,99</span><p class="soft">Onbeperkt praten met Pam én Sam. Spreken of typen. Opzegbaar per&nbsp;maand.</p><p class="later small soft">Kies je na de gratis&nbsp;kennismaking.</p></div>
-          <div class="price"><span class="mono soft">Per jaar</span><span class="big">€60</span><p class="soft">Hetzelfde, voor de prijs van tien maanden. Vooruit&nbsp;betaald.</p><p class="later small soft">Kies je na de gratis&nbsp;kennismaking.</p></div>
+          <div class="price"><span class="mono soft">Per maand · flexibel</span><span class="big">€9,99</span><p class="soft">Onbeperkt praten met Pam én Sam. Opzegbaar per&nbsp;maand.</p><p class="later small soft">Kies je na de gratis&nbsp;kennismaking.</p></div>
+          <div class="price"><span class="mono soft">Per jaar · 2 maanden gratis</span><span class="big">€99,90</span><p class="soft">Hetzelfde, een heel jaar voor de prijs van tien maanden. Vooruit&nbsp;betaald.</p><p class="later small soft">Kies je na de gratis&nbsp;kennismaking.</p></div>
         </div>
         <p class="small soft" style="margin-top:18px">Na betaling ontvang je een toegangscode per e-mail. Daarmee log je in, en kom je in Pam &amp; Sam&nbsp;zelf.</p>
       </div>
@@ -684,13 +684,14 @@ function makeChat(host,opt){
  $('form',el).addEventListener('submit',e=>{e.preventDefault();if(!send.disabled)go();});
  const userCount=c=>c.msgs.filter(m=>m.who==='a').length;
  function render(){
-  const c=C.conv,sw=$('.a-switch',el); if(!c){pick.hidden=false;log.hidden=true;count.hidden=true;sw.hidden=true;return;}
+  const c=C.conv,sw=$('.a-switch',el); $('form',el).hidden=false; if(!c){pick.hidden=false;log.hidden=true;count.hidden=true;sw.hidden=true;return;}
   pick.hidden=true;log.hidden=false;
   sw.hidden=!opt.switch||C.ended;sw.textContent='Wissel naar '+NAME[c.voice==='pam'?'sam':'pam'];
   if(opt.limit){count.hidden=false;count.textContent=`${Math.min(userCount(c),opt.limit)} van ${opt.limit}`;}
   log.innerHTML=c.msgs.map((m,i)=>{const v=m.voice||c.voice;
    return `<div class="turn ${m.who} ${v}"${m.who==='q'?` aria-label="${NAME[v]}"`:' aria-label="Jij"'}><div class="txt${m.thinking?' thinking':''}">${esc(m.text||'')}</div></div>`;}).join('')
    +(C.ended?`<div class="endcard">${opt.endHtml}</div>`:'');
+  $('form',el).hidden=!!C.ended;
   if(C.ended&&opt.onEnd) opt.onEnd($('.endcard',log));
   sc.scrollTop=sc.scrollHeight;sync();
  }

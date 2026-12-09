@@ -50,3 +50,14 @@ CLAUDE.md is bijgewerkt: punt 80 heeft nu de kernzin, en punt 87 beschrijft hoe 
 - **Het overzicht van wat je ziet is een belofte.** Het moet echt zo gebouwd worden (open vraag O29).
 - **De werkgeversversie is niet getest met echte antwoorden van Claude.** We weten dus niet of Pam en Sam echt bij de persoon blijven en niet over het product beginnen.
 - **De velden blijven staan.** Na de 6 vragen staan het invoerveld en de pijl nog onderaan, uitgeschakeld. Die kunnen weg.
+
+## Aanvulling (9 december 2026)
+
+- **Het invoerveld na de 6 vragen** is weg. De regel over AI en 113 blijft staan.
+- **Tarieven, voortaan volgens de echte site** (pamandsam.com, sectie Tarieven, gelezen op 9 december 2026):
+  - **Gratis:** 6 vragen.
+  - **Maandabonnement:** €9,99 per maand ("Flexibel"), opzegbaar per maand.
+  - **Jaarabonnement:** €99,90 per jaar ("2 maanden gratis"), voor de prijs van tien maanden, vooruit betaald.
+  - Het oude €5,99 en €60 zijn vervangen.
+- **Uit de site gehaald:** "Spreken of typen" stond bij het maandabonnement, maar staat niet op de echte site.
+- **Niet overgenomen:** "Doorlopende begeleiding" en "een heel jaar begeleiding" staan wel op de echte site. Het woord begeleiding past niet bij zelfhulp ("je komt zelf op het antwoord"). Dat is een punt voor Pardo.
