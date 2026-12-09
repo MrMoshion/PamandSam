@@ -156,6 +156,22 @@ section{padding-block:88px}
 .list li p{grid-column:2;color:var(--soft)}
 .list .mono{padding-top:3px}
 
+.reg{margin-top:18px;background:var(--paper);padding:6px 22px;max-width:52rem}
+.reg .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:14px 0;border-top:1px solid var(--line);align-items:baseline}
+.reg .r:first-child{border-top:0}
+.reg .v{font-family:var(--mono);font-size:var(--s);white-space:nowrap}
+.reg .r.no .t{text-decoration:line-through;color:var(--soft)}
+.reg .r.no .v{color:var(--soft)}
+.reg .blk{display:inline-block;height:.9em;width:5em;background:var(--ink);vertical-align:-.1em;margin-right:8px}
+.reg .note{font-size:var(--s);color:var(--soft);padding:10px 0 12px;border-top:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--yel)}
+.seen .seeSeg{display:inline-flex}
+.pilot{background:rgba(247,247,244,.95);padding:clamp(22px,4vw,36px);max-width:40rem;display:flex;flex-direction:column;gap:12px}
+.letter{width:100%;max-width:46rem;display:block;font:400 var(--m)/1.6 var(--mono);color:var(--ink);background:#fff;border:0;box-shadow:inset 0 0 0 1px var(--line);padding:clamp(18px,3vw,32px);resize:vertical}
+.letter:focus{outline:none;box-shadow:inset 0 0 0 1px var(--ink)}
+.share{display:flex;flex-direction:column;gap:10px;margin-top:6px;padding-top:16px;border-top:1px solid var(--line)}
+.share .letter{font-size:var(--s);padding:14px}
+
 /* tarieven */
 .prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .price{display:flex;flex-direction:column;gap:8px;padding:30px;background:var(--paper)}
@@ -286,7 +302,7 @@ footer a{text-decoration:none}
     <div class="in hero">
       <div>
         <p class="kick">Iedereen worstelt weleens met zichzelf.</p>
-        <h1>Bespreek het met Pam&nbsp;of&nbsp;Sam.</h1>
+        <h1>Help jezelf met Pam&nbsp;&amp;&nbsp;Sam.</h1>
         <p class="typed">Jij komt op het&nbsp;antwoord.</p>
         <div class="cta"><button class="btn y" type="button" data-test="">Probeer gratis</button><span class="small soft">6 vragen gratis, geen creditcard, anoniem. Gratis gesprekken bewaren we&nbsp;niet.</span></div>
       </div>
@@ -430,65 +446,56 @@ footer a{text-decoration:none}
     <div class="in hero">
       <div>
         <p class="kick">Voor werkgevers</p>
-        <h1>Een plek vóór de&nbsp;hulp.</h1>
-        <p class="typed">Werkgevers helpen wie om hulp vraagt. Pam &amp; Sam is er voor iedereen&nbsp;daarvóór.</p>
-        <div class="cta"><a class="btn y" href="mailto:info@pamandsam.com?subject=Pilot%20Pam%20%26%20Sam">Vraag een pilot aan</a><button class="btn" type="button" data-test="">Probeer het zelf</button></div>
+        <h1>Help jezelf met Pam&nbsp;&amp;&nbsp;Sam.</h1>
+        <p class="typed">Waar worstel jij mee? Probeer het uit, over iets dat bij jou speelt. Daarna weet je wat je mensen&nbsp;krijgen.</p>
+        <p class="small soft" style="margin-top:22px">6 vragen gratis. Geen account, geen e&#8209;mail. Het gesprek wordt niet&nbsp;bewaard.</p>
+        <p class="small" style="margin-top:14px"><a class="lnk" href="#zien" data-jump="zien">Eerst lezen wat je als werkgever&nbsp;ziet</a></p>
       </div>
       <div class="rows">
-        <div class="pay"><span class="mono soft">De werkgever</span><b>betaalt</b><p class="soft">Je bent verantwoordelijk voor het welzijn van je mensen. Pam &amp; Sam geeft ze een plek eerder dan de bedrijfsarts of een&nbsp;hulpverlener.</p></div>
-        <div class="pay"><span class="mono soft">De medewerker</span><b>gebruikt</b><p class="soft">Iemand worstelt met iets, op het werk of thuis, en zegt het niet hardop. Bij Pam of Sam kan het, anoniem, op het moment dat het&nbsp;speelt.</p></div>
+        <button class="row pam" type="button" data-test="pam" data-topic="werkgever"><span class="name">Pam</span><span class="go">begin →</span><span><b>Warm en empathisch</b><span class="d"> Ze geeft eerst ruimte aan wat je&nbsp;voelt.</span></span></button>
+        <button class="row sam" type="button" data-test="sam" data-topic="werkgever"><span class="name">Sam</span><span class="go">begin →</span><span><b style="font-family:var(--sans)">Direct en nuchter</b><span class="d"> Hij gaat zonder omweg naar de&nbsp;kern.</span></span></button>
       </div>
     </div>
 
-    <section style="border-top:1px solid var(--line)">
+    <section id="zien" style="border-top:1px solid var(--line)">
       <div class="in">
-        <div class="head"><h2><span class="hl">Niemand kijkt&nbsp;mee.</span></h2><p class="soft">De grootste voorwaarde. Als werkgever zie je geen gesprekken en geen namen, alleen opgetelde cijfers. Dat tonen we aan voordat de pilot&nbsp;begint.</p></div>
-        <ol class="list">
-          <li><span class="mono soft">01</span><h3>Op het moment dat het speelt</h3><p>Geen afspraak, geen wachtlijst. Ook 's avonds of in het&nbsp;weekend.</p></li>
-          <li><span class="mono soft">02</span><h3>Zelf op het antwoord</h3><p>Pam en Sam stellen vragen. Ze geven geen advies waar jij als werkgever voor moet&nbsp;instaan.</p></li>
-          <li><span class="mono soft">03</span><h3>Het gesprek rondt af</h3><p>Je medewerker neemt iets mee en raakt niet afhankelijk. Een gesprek eindigt met één stap die iemand zelf&nbsp;kiest.</p></li>
-          <li><span class="mono soft">04</span><h3>Doorverwijzen als het nodig is</h3><p>Pam &amp; Sam is zelfhulp, geen hulpverlening. Bij zware signalen wijzen Pam en Sam rustig de weg naar 113, de huisarts of de&nbsp;bedrijfsarts.</p></li>
-          <li><span class="mono soft">05</span><h3>Een vaste prijs</h3><p>Per organisatie, niet per gebruiker, zodat niemand gevolgd wordt. Zonder&nbsp;offertetraject.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section style="border-top:1px solid var(--line)">
-      <div class="in">
-        <div class="head"><h2>Wat doen je mensen&nbsp;nu?</h2><p class="soft">Daar vergelijk je Pam &amp; Sam mee. Niet met een groot platform, maar met wat er nu gebeurt als iemand ergens mee&nbsp;zit.</p></div>
-        <div class="cmp">
-          <div><h3>Zonder Pam &amp; Sam</h3><ul>
-            <li><b>ChatGPT of een andere app</b><br><span class="soft">Een gesprek zonder einde, dat meegaat met wat je&nbsp;denkt.</span></li>
-            <li><b>Vrienden en collega's</b><br><span class="soft">Waardevol, maar niet altijd beschikbaar. En niet alles zeg je&nbsp;hardop.</span></li>
-            <li><b>De bedrijfsarts</b><br><span class="soft">Pas als iemand al&nbsp;uitvalt.</span></li>
-            <li><b>Niets</b><br><span class="soft">Ze worstelen er alleen mee, en nemen het mee naar&nbsp;huis.</span></li></ul></div>
-          <div class="us"><h3>Met Pam &amp; Sam</h3><ul>
-            <li>Een gesprek dat <span class="hl">afrondt</span>, met één stap die je zelf&nbsp;kiest.</li>
-            <li>Altijd beschikbaar, en je hoeft het niemand te&nbsp;vertellen.</li>
-            <li>Eerder, voordat het te zwaar&nbsp;wordt.</li>
-            <li>Een plek om het eerst voor jezelf helder te&nbsp;krijgen.</li></ul></div>
+        <div class="head"><h2>Wil je dit ook voor je&nbsp;mensen?</h2><p class="soft">Dit is wat je te zien krijgt. Je betaalt voor iets waar je niet in kunt kijken, en dat is de bedoeling. Alleen zo durven je mensen het te&nbsp;gebruiken.</p></div>
+        <div class="seen">
+          <div class="seg seeSeg" role="group" aria-label="Bekijk als"><button type="button" aria-pressed="true" data-as="w">Wat jij ziet</button><button type="button" aria-pressed="false" data-as="m">Wat je medewerker ziet</button></div>
+          <div class="reg" id="seeReg"></div>
         </div>
+        <ol class="list" style="margin-top:40px">
+          <li><span class="mono soft">01</span><h3>Geen namen, geen gesprekken</h3><p>Je ziet alleen opgetelde cijfers. Dat tonen we aan voordat de pilot&nbsp;begint.</p></li>
+          <li><span class="mono soft">02</span><h3>Per organisatie, niet per persoon</h3><p>Een vaste prijs, zodat niemand gevolgd&nbsp;wordt.</p></li>
+          <li><span class="mono soft">03</span><h3>Naast de hulp die er al is</h3><p>Pam &amp; Sam is zelfhulp. Het vervangt de bedrijfsarts niet, en ook geen goed gesprek met een leidinggevende. Bij zware signalen wijzen Pam en Sam de weg naar 113 of de&nbsp;huisarts.</p></li>
+        </ol>
       </div>
     </section>
 
     <section class="wall">
       <div class="in">
-        <div class="head"><h2>Zo beginnen we: een&nbsp;pilot.</h2></div>
-        <ol class="steps">
-          <li><span class="mono soft">01</span><h3>Drie maanden</h3><p>Voor je medewerkers, op vrijwillige basis. We beginnen met drie tot vijf&nbsp;werkgevers.</p></li>
-          <li><span class="mono soft">02</span><h3>Vooraf afgesproken</h3><p>Wanneer de pilot geslaagd is, en wat het daarna kost. De prijs stellen we samen&nbsp;vast.</p></li>
-          <li><span class="mono soft">03</span><h3>Samen gemeten</h3><p>Wordt het gebruikt, komen mensen terug, ronden de gesprekken af? Alleen opgeteld, nooit per&nbsp;persoon.</p></li>
-        </ol>
+        <div class="head"><h2>Een pilot van drie&nbsp;maanden.</h2></div>
+        <div class="pilot">
+          <ul class="checks" style="margin:0;flex-direction:column;gap:6px"><li>✓ Voor je medewerkers, op vrijwillige basis</li><li>✓ Een vaste prijs per organisatie, die we samen vaststellen</li><li>✓ Vooraf afgesproken wanneer het geslaagd&nbsp;is</li></ul>
+          <form class="f" id="pilotForm" style="margin-top:8px"><label>Je naam<input id="pNaam" autocomplete="name"></label><label>Je bedrijf, en hoeveel mensen er werken<input id="pBedrijf" autocomplete="organization"></label><label>Je e&#8209;mailadres<input id="pMail" type="email" autocomplete="email" required></label><button class="btn y" type="submit">Vraag een pilot aan</button><p class="small soft" id="pDone" hidden>Dank je. In deze testversie wordt niets verstuurd. Liever mailen? info@pamandsam.com</p></form>
+        </div>
       </div>
     </section>
 
-    <section>
-      <div class="in start" style="grid-template-columns:minmax(0,1fr)">
-        <div style="max-width:40rem">
-          <h2>Probeer het eerst&nbsp;zelf.</h2>
-          <p class="soft" style="margin-top:16px">Je wilt goed zorgen voor je mensen. Voer zelf een gesprek met Pam of Sam, en vraag daarna een pilot aan. We spreken je graag, zonder&nbsp;verkooppraatje.</p>
-          <div class="cta" style="margin-top:28px"><button class="btn y" type="button" data-test="">Probeer gratis</button><a class="lnk" href="mailto:info@pamandsam.com?subject=Pilot%20Pam%20%26%20Sam">info@pamandsam.com</a></div>
+    <div class="next"><div class="in"><span class="soft">Werk je hier zelf en wil je dit voorstellen aan je&nbsp;werkgever?</span><a class="lnk" href="#voorstellen">Naar de brief →</a></div></div>
+  </div>
+
+  <!-- VOORSTELLEN (voor medewerkers) -->
+  <div class="page" data-page="voorstellen" hidden>
+    <section style="padding-top:64px">
+      <div class="in">
+        <div class="head"><h1>Stel het voor aan je&nbsp;werkgever.</h1><p class="soft">Pas de brief aan zoals je wilt en stuur hem zelf. Je hoeft niet te zeggen dat je Pam &amp; Sam gebruikt, en je naam mag eruit. Wij sturen niets namens&nbsp;jou.</p></div>
+        <div class="letterWrap">
+          <label class="sr" for="brief" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">De brief</label>
+          <textarea id="brief" class="letter" rows="14"></textarea>
+          <div class="cta" style="margin-top:18px"><button class="btn y" type="button" data-copy="brief">Kopieer de brief</button><span class="small soft" data-copied="brief" aria-live="polite"></span></div>
         </div>
+        <p class="small soft" style="margin-top:28px"><a class="lnk" href="#bedrijven">Ben je zelf de werkgever? Lees&nbsp;hier</a></p>
       </div>
     </section>
   </div>
@@ -513,7 +520,7 @@ footer a{text-decoration:none}
           <p class="soft" style="margin-top:14px">Een korte reactie helpt anderen. Je reactie verschijnt pas na een korte&nbsp;controle.</p>
           <form class="f" id="expForm"><label>Je ervaring<textarea id="eMsg" rows="4" required></textarea></label><button class="btn y" type="submit">Versturen</button><p class="small soft" id="eDone" hidden>Dank je. In deze testversie wordt niets&nbsp;verstuurd.</p></form>
           <h3 style="margin-top:40px">Ken je iemand die hier iets aan&nbsp;heeft?</h3>
-          <p class="soft" style="margin-top:6px">Pam &amp; Sam groeit van mens tot mens, niet via reclame. Stuur de link door: pamandsam.com</p>
+          <p class="soft" style="margin-top:6px">Pam &amp; Sam groeit van mens tot mens, niet via reclame. Stuur de link door: pamandsam.com. Werk je ergens? <a class="lnk" href="#voorstellen">Stel het voor aan je&nbsp;werkgever</a></p>
         </div>
       </div>
     </section>
@@ -523,7 +530,7 @@ footer a{text-decoration:none}
   <footer>
     <div class="in">
       <span>Pam &amp; Sam · info@pamandsam.com</span>
-      <span><a href="#aanpak">Aanpak</a> · <a href="#onderwerpen">Onderwerpen</a> · <a href="#tarieven">Tarieven</a> · <a href="#bedrijven">Bedrijven</a> · <a href="#vragen">Vragen</a></span>
+      <span><a href="#aanpak">Aanpak</a> · <a href="#onderwerpen">Onderwerpen</a> · <a href="#tarieven">Tarieven</a> · <a href="#bedrijven">Bedrijven</a> · <a href="#vragen">Vragen</a> · <a href="#voorstellen">Voorstellen aan je werkgever</a></span>
       <span class="mono">© 2026 SEC Pardo BV, Amsterdam · KVK 57637686</span>
       <span>Testversie van Studio.Edu. Gesprekken lopen via Claude. Alles blijft in deze&nbsp;browser.</span>
     </div>
@@ -589,6 +596,19 @@ const FAQ=[
  ['Kan ik praten in plaats van typen?','Ja. Als abonnee kun je spreken in plaats van typen, in hetzelfde gesprek.'],
  ['Hoe log ik in?','Na betaling krijg je een toegangscode per e-mail. Log in met je e-mailadres en die code. Code kwijt? Dan sturen we je een nieuwe.']
 ];
+const EXTRA={werkgever:{title:'Waar worstel jij mee?',rule:'De gebruiker is een werkgever die Pam & Sam zelf uitprobeert. Hij of zij praat over iets dat hem of haar zelf bezighoudt, als mens. Neem geen rol aan en praat niet over het product of over medewerkers, tenzij de gebruiker daar zelf over begint.'}};
+const topicTitle=k=>(TOPICS[k]||EXTRA[k]||{}).title;
+const SHARE='Ik kwam dit tegen: Pam & Sam. Twee gesprekspartners die je helpen nadenken als je ergens mee worstelt. Ze geven geen advies; je komt zelf op het antwoord. Je kunt het gratis proberen, zonder account.\n\nHelp jezelf met Pam & Sam: pamandsam.com';
+const BRIEF='Beste [naam],\n\nIk kwam Pam & Sam tegen: twee gesprekspartners die je helpen nadenken als je ergens mee worstelt, op het werk of thuis. Ze geven geen advies. Je komt zelf op het antwoord, en het gesprek rondt af.\n\nAls werkgever zie je geen gesprekken en geen namen, alleen opgetelde cijfers. Je betaalt een vaste prijs per organisatie, niet per persoon. Er is een pilot van drie maanden.\n\nMisschien iets voor ons? Meer staat op pamandsam.com/bedrijven.\n\nGroet,\n[jouw naam, of laat leeg]';
+$('#brief').value=BRIEF;
+async function copyFrom(id,out){const t=document.getElementById(id);let ok=false;try{await navigator.clipboard.writeText(t.value);ok=true;}catch(e){}if(!ok){t.focus();t.select();}if(out)out.textContent=ok?'Gekopieerd. Plak het in een bericht of mail.':'Kopiëren lukt hier niet. De tekst is geselecteerd: kopieer hem zelf.';}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;copyFrom(b.dataset.copy,document.querySelector(`[data-copied="${b.dataset.copy}"]`));});
+const SEE={w:[['Aantal gesprekken in je organisatie','opgeteld',0],['Hoeveel gesprekken afronden','opgeteld',0],['Hoeveel mensen terugkomen','opgeteld',0],['Wie een gesprek voert','nooit',1],['Wat er gezegd wordt','nooit',1],['Wanneer iemand praat','nooit',1],['Welke afdeling','nooit',1]],
+ m:[['Het hele gesprek, met Pam of Sam','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
+function drawSee(k){$('#seeReg').innerHTML=SEE[k].map(([t,v,no])=>`<div class="r${no?' no':''}"><span class="t">${t}</span><span class="v">${no?'<span class="blk" aria-hidden="true"></span>':''}${v}</span></div>`).join('')+`<p class="note">${k==='w'?'De opbouw, zonder echte cijfers. Wat er precies in komt, spreken we voor de pilot&nbsp;af.':'Dit leest je medewerker bij de&nbsp;start.'}</p>`;}
+$$('.seeSeg button').forEach(b=>b.onclick=()=>{$$('.seeSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));drawSee(b.dataset.as);});
+drawSee('w');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth'});});
 const card=(k,t)=>`<li><a href="#${k}"><span class="mono soft">P. ${t.p}</span><h3>${t.title}</h3><p>${t.card}</p><span class="lnk small">Lees meer →</span></a></li>`;
 $('#topicCards').innerHTML=Object.entries(TOPICS).map(([k,t])=>card(k,t)).join('');
 $('#topicCards2').innerHTML=$('#topicCards').innerHTML;
@@ -600,7 +620,7 @@ function topicPage(k){const t=TOPICS[k];
   <p class="fine">${t.fine}</p><a class="lnk small" href="#onderwerpen" style="align-self:flex-start">← Alle onderwerpen</a></div></div>`;}
 
 /* ---------- pagina's ---------- */
-const PAGES=['home','aanpak','onderwerpen','tarieven','bedrijven','vragen'];
+const PAGES=['home','aanpak','onderwerpen','tarieven','bedrijven','voorstellen','vragen'];
 let lastSite='home';
 function route(){
  let h=location.hash.slice(1)||'home';
@@ -620,7 +640,7 @@ addEventListener('hashchange',route);
 $('#menuBtn').onclick=()=>{const s=$('#sheet');s.hidden=!s.hidden;$('#menuBtn').setAttribute('aria-expanded',String(!s.hidden));};
 
 /* formulieren in de testversie */
-[['#contactForm','#cDone'],['#expForm','#eDone']].forEach(([f,d])=>$(f).addEventListener('submit',e=>{e.preventDefault();$(d).hidden=false;}));
+[['#contactForm','#cDone'],['#expForm','#eDone'],['#pilotForm','#pDone']].forEach(([f,d])=>$(f).addEventListener('submit',e=>{e.preventDefault();$(d).hidden=false;}));
 
 /* ---------- het gesprek ---------- */
 const NAME={pam:'Pam',sam:'Sam'};
@@ -632,7 +652,7 @@ const FALLBACK={pam:['Wat raakt je daar het meest aan?','Wat voel je als je daar
 const RULES=(v,topic)=>(v==='pam'
  ?'Je bent Pam van Pam & Sam: een warme, empathische gesprekspartner, geïnspireerd door de methode van coach Caren Pardovitch. Je geeft eerst kort ruimte aan wat iemand voelt, daarna stel je een vraag.'
  :'Je bent Sam van Pam & Sam: een directe, nuchtere gesprekspartner, geïnspireerd door de methode van coach Caren Pardovitch. Je gaat snel naar de kern, zonder omwegen, maar altijd goed bedoeld.')
- +(topic?`\nDe gebruiker kwam binnen via het onderwerp "${TOPICS[topic].title}".`:'')+`
+ +(topic&&EXTRA[topic]?'\n'+EXTRA[topic].rule:topic?`\nDe gebruiker kwam binnen via het onderwerp "${topicTitle(topic)}".`:'')+`
 Het doel: de gebruiker komt zelf op het antwoord. Jij geeft nooit advies, oplossingen, meningen of lijstjes.
 Regels:
 - Elke beurt is kort (${v==='pam'?'hooguit 40':'hooguit 25'} woorden) en eindigt met precies één vraag.
@@ -707,13 +727,16 @@ function makeChat(host,opt){
 const T={chat:null};
 function openTest(v,topic){
  const host=$('#test');host.hidden=false;document.body.style.overflow='hidden';
- T.chat=makeChat(host,{limit:6,switch:true,topic,pickH:topic?TOPICS[topic].title:'Wat speelt er?',
+ T.chat=makeChat(host,{limit:6,switch:true,topic,pickH:topic?topicTitle(topic):'Wat speelt er?',
   foot:'Je praat met AI. Niets wordt bewaard. Donkere gedachten? Bel 113.',
   newConv:(v,t)=>({voice:v,topic:t||null,msgs:[{who:'q',voice:v,text:INTRO[v]}]}),
   onVoice:v=>{document.body.dataset.voice=v||'';},
   close:()=>tryClose(),
-  endHtml:'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je verder, dan ga je naar Pam &amp; Sam zelf.</p><div class="acts"><a class="btn y" href="#tarieven" data-close>Bekijk de tarieven</a><button class="btn" type="button" data-close>Sluiten</button></div>',
-  onEnd:card=>$$('[data-close]',card).forEach(b=>b.addEventListener('click',()=>closeTest()))});
+  endHtml:topic==='werkgever'
+   ?'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je dit ook voor je mensen? Lees eerst wat je als werkgever te zien&nbsp;krijgt.</p><div class="acts"><button class="btn y" type="button" data-close data-goto="zien">Wat je te zien krijgt</button><button class="btn" type="button" data-close>Sluiten</button></div>'
+   :'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je verder, dan ga je naar Pam &amp; Sam zelf.</p><div class="acts"><a class="btn y" href="#tarieven" data-close>Bekijk de tarieven</a><button class="btn" type="button" data-close>Sluiten</button></div>'
+   +'<div class="share"><b style="font-weight:500">Ken je iemand die hier iets aan&nbsp;heeft?</b><label class="sr" for="shareTxt" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Bericht om door te sturen</label><textarea id="shareTxt" class="letter" rows="5"></textarea><div class="acts" style="align-items:center"><button class="btn" type="button" data-copy="shareTxt">Kopieer het bericht</button><span class="small soft" data-copied="shareTxt" aria-live="polite"></span></div><a class="lnk small" href="#voorstellen" data-close style="align-self:flex-start">Of stel het voor aan je&nbsp;werkgever</a></div>',
+  onEnd:card=>{const st=$('#shareTxt',card);if(st&&!st.value)st.value=SHARE;$$('[data-close]',card).forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.goto;closeTest();if(g){const t=document.getElementById(g);if(t)t.scrollIntoView();}}));}});
  if(v){T.chat.start(v,topic);}
  setTimeout(()=>$('textarea',host).focus(),50);
 }
