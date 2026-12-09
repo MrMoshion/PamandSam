@@ -462,15 +462,15 @@ footer a{text-decoration:none}
 
     <section id="zien" style="border-top:1px solid var(--line)">
       <div class="in">
-        <div class="head"><h2>Wil je dit ook voor je&nbsp;mensen?</h2><p class="soft">Dit is wat je te zien krijgt. Je betaalt voor iets waar je niet in kunt kijken, en dat is de bedoeling. Alleen zo durven je mensen het te&nbsp;gebruiken.</p></div>
+        <div class="head"><h2>Geef je mensen&nbsp;hetzelfde.</h2><div><p>Wat jij net kon proberen, kan iedereen in je organisatie, wanneer het hen uitkomt. Ze praten met Pam of Sam en komen zelf op het&nbsp;antwoord.</p><p class="soft" style="margin-top:14px">Jij ziet hoe vaak het gebruikt wordt, nooit door wie. Daarom durven&nbsp;ze&nbsp;het.</p></div></div>
         <div class="seen">
-          <div class="seg seeSeg" role="group" aria-label="Bekijk als"><button type="button" aria-pressed="true" data-as="w">Wat jij ziet</button><button type="button" aria-pressed="false" data-as="m">Wat je medewerker ziet</button></div>
+          <div class="seg seeSeg" role="group" aria-label="Bekijk als"><button type="button" aria-pressed="true" data-as="m">Wat je medewerker krijgt</button><button type="button" aria-pressed="false" data-as="w">Wat jij ziet</button></div>
           <div class="reg" id="seeReg"></div>
         </div>
         <ol class="list" style="margin-top:40px">
-          <li><span class="mono soft">01</span><h3>Geen namen, geen gesprekken</h3><p>Je ziet alleen opgetelde cijfers. Dat tonen we aan voordat de pilot&nbsp;begint.</p></li>
-          <li><span class="mono soft">02</span><h3>Per organisatie, niet per persoon</h3><p>Een vaste prijs, zodat niemand gevolgd&nbsp;wordt.</p></li>
-          <li><span class="mono soft">03</span><h3>Naast de hulp die er al is</h3><p>Pam &amp; Sam is zelfhulp. Het vervangt de bedrijfsarts niet, en ook geen goed gesprek met een leidinggevende. Bij zware signalen wijzen Pam en Sam de weg naar 113 of de&nbsp;huisarts.</p></li>
+          <li><span class="mono soft">01</span><h3>Vooraf te controleren</h3><p>Wat jij te zien krijgt, laten we zien voordat de pilot&nbsp;begint.</p></li>
+          <li><span class="mono soft">02</span><h3>Eén vaste prijs voor de hele organisatie</h3><p>Zodat iedereen het vrij kan&nbsp;gebruiken.</p></li>
+          <li><span class="mono soft">03</span><h3>Naast de hulp die er al is</h3><p>Pam &amp; Sam is zelfhulp, naast de bedrijfsarts en een goed gesprek met een leidinggevende. Bij zware signalen wijzen Pam en Sam de weg naar 113 of de&nbsp;huisarts.</p></li>
         </ol>
       </div>
     </section>
@@ -594,10 +594,10 @@ async function doShare(k){const d=SHARE[k];const outs=[...document.querySelector
  catch(e){say('Stuur dit door: “'+d.text+' '+d.show+'”');}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b)return;doShare(b.dataset.share);});
 const SEE={w:[['Aantal gesprekken in je organisatie','opgeteld',0],['Hoeveel gesprekken afronden','opgeteld',0],['Hoeveel mensen terugkomen','opgeteld',0],['Wie een gesprek voert','nooit',1],['Wat er gezegd wordt','nooit',1],['Wanneer iemand praat','nooit',1],['Welke afdeling','nooit',1]],
- m:[['Het hele gesprek, met Pam of Sam','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
+ m:[['Een gesprek met Pam of Sam','wanneer het jou uitkomt',0],['Het hele gesprek','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
 function drawSee(k){$('#seeReg').innerHTML=SEE[k].map(([t,v,no])=>`<div class="r${no?' no':''}"><span class="t">${t}</span><span class="v">${no?'<span class="blk" aria-hidden="true"></span>':''}${v}</span></div>`).join('')+`<p class="note">${k==='w'?'De opbouw, zonder echte cijfers. Wat er precies in komt, spreken we voor de pilot&nbsp;af.':'Dit leest je medewerker bij de&nbsp;start.'}</p>`;}
 $$('.seeSeg button').forEach(b=>b.onclick=()=>{$$('.seeSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));drawSee(b.dataset.as);});
-drawSee('w');
+drawSee('m');
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth'});});
 const card=(k,t)=>`<li><a href="#${k}"><h3>${t.title}</h3><p>${t.card}</p><span class="lnk small">Lees meer →</span></a></li>`;
 $('#topicCards').innerHTML=Object.entries(TOPICS).map(([k,t])=>card(k,t)).join('');
@@ -725,7 +725,7 @@ function openTest(v,topic){
   onVoice:v=>{document.body.dataset.voice=v||'';},
   close:()=>tryClose(),
   endHtml:topic==='werkgever'
-   ?'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je dit ook voor je mensen? Lees eerst wat je als werkgever te zien&nbsp;krijgt.</p><div class="acts"><button class="btn y" type="button" data-close data-goto="zien">Wat je te zien krijgt</button><button class="btn" type="button" data-close>Sluiten</button></div>'
+   ?'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je dit ook voor je&nbsp;mensen?</p><div class="acts"><button class="btn y" type="button" data-close data-goto="zien">Geef je mensen hetzelfde</button><button class="btn" type="button" data-close>Sluiten</button></div>'
    :'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je verder, dan ga je naar Pam &amp; Sam zelf.</p><div class="acts"><a class="btn y" href="#tarieven" data-close>Bekijk de tarieven</a><button class="btn" type="button" data-close>Sluiten</button></div>'
    +'<div class="share"><b style="font-weight:500">Ken je iemand die hier iets aan&nbsp;heeft?</b><p class="small soft">Je stuurt een link waarmee diegene meteen begint, met één zin: Help jezelf met Pam &amp;&nbsp;Sam.</p><div class="acts"><button class="btn" type="button" data-share="proef">Deel Pam &amp; Sam</button></div><span class="small soft shared" data-shared="proef" aria-live="polite"></span><p class="small"><button class="lnk" type="button" data-share="werkgever">Of stuur het naar je&nbsp;werkgever</button></p><span class="small soft shared" data-shared="werkgever" aria-live="polite"></span></div>',
   onEnd:card=>{$$('[data-close]',card).forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.goto;closeTest();if(g){const t=document.getElementById(g);if(t)t.scrollIntoView();}}));}});

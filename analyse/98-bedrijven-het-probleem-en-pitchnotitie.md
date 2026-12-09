@@ -50,3 +50,17 @@ In een gesprek met een werkgever mag het verhaal verder gaan, omdat je daar kunt
   - Het RIVM-cijfer is een voetnoot onderaan de hero geworden.
   - De link "Eerst lezen wat je ziet" is vervallen; dat deel volgt direct eronder.
 - **"P. 08" en de andere paginanummers** bij de onderwerpen zijn weg, zowel op de kaarten als op de onderwerppagina's. Ze voelden willekeurig.
+
+## Aanvulling: "Geef je mensen hetzelfde" in plaats van "Wil je dit ook voor je mensen?"
+
+**Waarom:** het blok opende met een beperking ("je betaalt voor iets waar je niet in kunt kijken"). Het register met doorgestreepte "nooit"-regels voerde de boventoon. Zo voelde het als kleine lettertjes, niet als een uitnodiging. Nu komt eerst de gift en dan het vertrouwen.
+
+- **Kop:** "Geef je mensen hetzelfde."
+- **Wat ze krijgen:** "Wat jij net kon proberen, kan iedereen in je organisatie, wanneer het hen uitkomt. Ze praten met Pam of Sam en komen zelf op het antwoord."
+- **Privacy als reden:** "Jij ziet hoe vaak het gebruikt wordt, nooit door wie. Daarom durven ze het."
+- **Register:** het opent nu op "Wat je medewerker krijgt", met de nieuwe regel "Een gesprek met Pam of Sam: wanneer het jou uitkomt". "Wat jij ziet" is de tweede tab.
+- **Drie punten, positief geformuleerd:**
+  1. "Vooraf te controleren"
+  2. "Eén vaste prijs voor de hele organisatie, zodat iedereen het vrij kan gebruiken"
+  3. "Zelfhulp, naast de bedrijfsarts en een goed gesprek met een leidinggevende"
+- **Eindkaart na de proef van de werkgever:** de knop heet nu "Geef je mensen hetzelfde".
