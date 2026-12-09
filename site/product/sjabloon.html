@@ -285,7 +285,6 @@ footer a{text-decoration:none}
         <a class="logo" href="#home">Pam &amp; Sam</a>
         <ul>
           <li class="w"><a href="#aanpak">Aanpak</a></li>
-          <li class="w"><a href="#onderwerpen">Onderwerpen</a></li>
           <li class="w"><a href="#tarieven">Tarieven</a></li>
           <li class="w"><a href="#bedrijven">Bedrijven</a></li>
           <li class="w"><a href="#vragen">Vragen</a></li>
@@ -298,7 +297,7 @@ footer a{text-decoration:none}
     </div>
   </div>
   <div class="sheet" id="sheet" hidden>
-    <a href="#aanpak">Aanpak</a><a href="#onderwerpen">Onderwerpen</a><a href="#tarieven">Tarieven</a><a href="#bedrijven">Bedrijven</a><a href="#vragen">Vragen</a><a href="#product">Inloggen</a><button class="langBtn" type="button" data-lang lang="en">English</button>
+    <a href="#aanpak">Aanpak</a><a href="#tarieven">Tarieven</a><a href="#bedrijven">Bedrijven</a><a href="#vragen">Vragen</a><a href="#product">Inloggen</a><button class="langBtn" type="button" data-lang lang="en">English</button>
   </div>
 
   <main id="main" tabindex="-1">
@@ -333,7 +332,7 @@ footer a{text-decoration:none}
     <section>
       <div class="in">
         <div class="head"><h2>Herken je jezelf&nbsp;hierin?</h2><p class="soft">Drie onderwerpen waar mensen vaak mee binnenkomen. Je mag ook met iets heel anders&nbsp;beginnen.</p></div>
-        <ul class="topics" id="topicCards"></ul>
+        <ul data-anchor="onderwerpen" class="topics" id="topicCards"></ul>
       </div>
     </section>
 
@@ -407,15 +406,6 @@ footer a{text-decoration:none}
     <div class="next"><div class="in"><span class="soft">Verder lezen</span><a class="lnk" href="#tarieven">Tarieven en wat Pam &amp; Sam niet&nbsp;is →</a></div></div>
   </div>
 
-  <!-- ONDERWERPEN -->
-  <div class="page" data-page="onderwerpen" hidden>
-    <section style="padding-top:64px">
-      <div class="in">
-        <div class="head"><h1>Waar gaat het&nbsp;over?</h1><p class="soft">Kies een onderwerp om te lezen, of begin gewoon. Pam en Sam beginnen waar jij&nbsp;bent.</p></div>
-        <ul class="topics" id="topicCards2"></ul>
-      </div>
-    </section>
-  </div>
   <div class="page" data-page="onderwerp" hidden><div id="topicPage"></div></div>
 
   <!-- TARIEVEN -->
@@ -521,7 +511,7 @@ footer a{text-decoration:none}
   <footer>
     <div class="in">
       <span>Pam &amp; Sam · info@pamandsam.com</span>
-      <span><a href="#aanpak">Aanpak</a> · <a href="#onderwerpen">Onderwerpen</a> · <a href="#tarieven">Tarieven</a> · <a href="#bedrijven">Bedrijven</a> · <a href="#vragen">Vragen</a></span>
+      <span><a href="#aanpak">Aanpak</a> · <a href="#tarieven">Tarieven</a> · <a href="#bedrijven">Bedrijven</a> · <a href="#vragen">Vragen</a></span>
       <span class="mono">© 2026 SEC Pardo BV, Amsterdam · KVK 57637686</span>
       <span>Testversie van Studio.Edu. Gesprekken lopen via Claude. Alles blijft in deze&nbsp;browser.</span>
     </div>
@@ -604,7 +594,6 @@ drawSee('m');
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth'});});
 const card=(k,t)=>`<li><a href="#${k}"><h3>${t.title}</h3><p>${t.card}</p><span class="lnk small">Lees meer →</span></a></li>`;
 $('#topicCards').innerHTML=Object.entries(TOPICS).map(([k,t])=>card(k,t)).join('');
-$('#topicCards2').innerHTML=$('#topicCards').innerHTML;
 $('#faq').innerHTML=FAQ.map(([q,a],i)=>`<details${i?'':' open'}><summary><span class="mono">V${String(i+1).padStart(2,'0')}</span><span>${q}</span></summary><p>${a}</p></details>`).join('');
 function topicPage(k){const t=TOPICS[k];
  $('#topicPage').innerHTML=`<div class="spread"><div class="l"><img src="data:image/jpeg;base64,${t.img}" alt="" width="1000" height="1250"></div><div class="r">
@@ -613,11 +602,12 @@ function topicPage(k){const t=TOPICS[k];
   <p class="fine">${t.fine}</p><a class="lnk small" href="#onderwerpen" style="align-self:flex-start">← Alle onderwerpen</a></div></div>`;}
 
 /* ---------- pagina's ---------- */
-const PAGES=['home','aanpak','onderwerpen','tarieven','bedrijven','vragen'];
+const PAGES=['home','aanpak','tarieven','bedrijven','vragen'];
 let lastSite='home';
 function route(){
  let h=location.hash.slice(1)||'home';
  if(h==='main'||h==='top') h='home';
+ let anchor=null; if(h==='onderwerpen'){h='home';anchor='onderwerpen';}
  if(h==='proef'){history.replaceState(null,'',location.pathname+location.search);h='home';setTimeout(()=>openTest(null,null),0);}
  const prod=h==='product';
  $('#product').hidden=!prod; $('#site').hidden=prod; document.body.dataset.voice=prod&&P.voice?P.voice:'';
@@ -625,10 +615,11 @@ function route(){
  let page=h; if(TOPICS[h]){page='onderwerp';topicPage(h);} else if(!PAGES.includes(h)) page='home';
  lastSite=h;
  $$('.page').forEach(p=>p.hidden=p.dataset.page!==page);
- $$('.nav ul a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+(page==='onderwerp'?'onderwerpen':page)));
+ $$('.nav ul a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+page));
  $$('.nav ul a[aria-current]').forEach(a=>a.setAttribute('aria-current','page'));
  $('#sheet').hidden=true; $('#menuBtn').setAttribute('aria-expanded','false');
  scrollTo(0,0); if(page!=='home') $('#main').focus({preventScroll:true});
+ if(anchor){const t=document.querySelector('[data-anchor="'+anchor+'"]');if(t)t.closest('section').scrollIntoView();}
 }
 addEventListener('hashchange',()=>{if(typeof hashLang==='function'&&hashLang()){trAll();}route();});
 $('#menuBtn').onclick=()=>{const s=$('#sheet');s.hidden=!s.hidden;$('#menuBtn').setAttribute('aria-expanded',String(!s.hidden));};

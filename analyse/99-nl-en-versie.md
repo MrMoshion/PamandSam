@@ -65,3 +65,7 @@ Het gesprek volgt de taal van de gebruiker. Pam en Sam antwoorden dus in het Eng
 ## Open
 
 - ~~113 en Veilig Thuis zijn Nederlandse nummers.~~ Opgelost: "Buiten Nederland: findahelpline.com" staat nu ook bij de drie onderwerpen en bij "Hulp nodig?" in het product, in beide talen. Voor de echte site: ook in de hulpteksten die Pam en Sam zelf geven.
+
+## Aanvulling: tab "Onderwerpen" weg
+
+De pagina Onderwerpen herhaalde de onderwerpkaarten van de homepage. De tab is weg uit het menu, het mobiele menu en de footer, en de pagina zelf is ook verwijderd. "← Alle onderwerpen" op een onderwerppagina brengt je nu naar de onderwerpkaarten op de homepage. De onderwerppagina's zelf (keuze, relatie, werk) blijven.
