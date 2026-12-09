@@ -36,3 +36,8 @@ In een gesprek met een werkgever mag het verhaal verder gaan, omdat je daar kunt
 
 - **"Pam & Sam is er eerder" is een belofte over timing.** Of mensen het echt eerder gebruiken dan de bedrijfsarts, weten we niet. Dat moet de pilot laten zien.
 - **Het cijfer gaat over burn-outklachten, niet over verzuim.** Dat klopt met de zin ("rondlopen voordat ze uitvallen"), maar een snelle lezer kan het als een verzuimcijfer lezen.
+
+## Aanvulling: delen door gebruikers
+
+- **Vragen-pagina:** het blok "Deel jouw ervaring" (een reactieformulier) is vervangen door "Geef het door." Daaronder staat: "Heeft het jou geholpen? Stuur Pam & Sam naar vrienden of familie." Dan volgen de knop "Deel Pam & Sam" en de kleine regel "Of stuur het naar je werkgever".
+- **Product:** "Deel Pam & Sam" staat nu in het menu, onder "Zet op je beginscherm". Het staat niet in het gesprek zelf, zodat niemand wordt aangespoord (regel 24).

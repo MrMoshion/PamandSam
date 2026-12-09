@@ -504,12 +504,9 @@ footer a{text-decoration:none}
           <form class="f" id="contactForm"><label>Naam<input id="cNaam" autocomplete="name"></label><label>E&#8209;mailadres<input id="cMail" type="email" autocomplete="email" required></label><label>Bericht<textarea id="cMsg" rows="4" required></textarea></label><button class="btn y" type="submit">Verstuur bericht</button><p class="small soft" id="cDone" hidden>Dank je. In deze testversie wordt niets&nbsp;verstuurd.</p></form>
         </div>
         <div>
-          <h2>Deel jouw&nbsp;ervaring.</h2>
-          <p class="soft" style="margin-top:14px">Een korte reactie helpt anderen. Je reactie verschijnt pas na een korte&nbsp;controle.</p>
-          <form class="f" id="expForm"><label>Je ervaring<textarea id="eMsg" rows="4" required></textarea></label><button class="btn y" type="submit">Versturen</button><p class="small soft" id="eDone" hidden>Dank je. In deze testversie wordt niets&nbsp;verstuurd.</p></form>
-          <h3 style="margin-top:40px">Ken je iemand die hier iets aan&nbsp;heeft?</h3>
-          <p class="soft" style="margin-top:6px">Pam &amp; Sam groeit van mens tot mens, niet via reclame. Stuur een link waarmee iemand meteen&nbsp;begint.</p>
-          <p style="margin-top:14px"><button class="btn" type="button" data-share="proef">Deel Pam &amp; Sam</button><span class="small soft shared" data-shared="proef" aria-live="polite"></span></p>
+          <h2>Geef het&nbsp;door.</h2>
+          <p class="soft" style="margin-top:14px">Heeft het jou geholpen? Stuur Pam &amp; Sam naar vrienden of familie. Ze krijgen een link waarmee ze meteen beginnen, met één zin: Help jezelf met Pam &amp;&nbsp;Sam.</p>
+          <p style="margin-top:22px"><button class="btn y" type="button" data-share="proef">Deel Pam &amp; Sam</button><span class="small soft shared" data-shared="proef" aria-live="polite"></span></p>
           <p class="small" style="margin-top:10px"><button class="lnk" type="button" data-share="werkgever">Of stuur het naar je werkgever</button><span class="small soft shared" data-shared="werkgever" aria-live="polite"></span></p>
         </div>
       </div>
@@ -633,7 +630,7 @@ addEventListener('hashchange',route);
 $('#menuBtn').onclick=()=>{const s=$('#sheet');s.hidden=!s.hidden;$('#menuBtn').setAttribute('aria-expanded',String(!s.hidden));};
 
 /* formulieren in de testversie */
-[['#contactForm','#cDone'],['#expForm','#eDone'],['#pilotForm','#pDone']].forEach(([f,d])=>$(f).addEventListener('submit',e=>{e.preventDefault();$(d).hidden=false;}));
+[['#contactForm','#cDone'],['#pilotForm','#pDone']].forEach(([f,d])=>$(f).addEventListener('submit',e=>{e.preventDefault();$(d).hidden=false;}));
 
 /* ---------- het gesprek ---------- */
 const NAME={pam:'Pam',sam:'Sam'};
@@ -768,6 +765,7 @@ function drawer(el){
  d.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center"><span class="logo">Pam &amp; Sam</span><button class="ghost" type="button" data-x style="padding-right:0">Sluiten</button></div><button class="btn y" type="button" data-new style="align-self:flex-start;margin-top:8px">Nieuw gesprek</button>'
   +(convs.length?'<span class="mono" style="margin-top:14px">Gesprekken</span>'+convs.map((x,i)=>`<button class="item" type="button" data-i="${i}"${x===c?' aria-current="true"':''}><span class="mono">${NAME[x.voice]} · ${new Date(x.at).toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</span><br>${esc(x.title)}</button>`).join(''):'<p class="soft small" style="margin-top:14px">Nog geen gesprekken.</p>')
   +'<div class="menu"><button class="ghost m-home" type="button" data-home aria-expanded="false">Zet op je beginscherm</button><div class="helptxt" data-hometxt hidden><p><b>iPhone</b>: tik in Safari op Deel, dan op Zet op beginscherm.</p><p><b>Android</b>: tik in Chrome op het menu (⋮), dan op Toevoegen aan startscherm.</p><p>Pam &amp; Sam opent dan als een app, zonder&nbsp;adresbalk.</p></div>'
+  +'<button class="ghost" type="button" data-share="proef">Deel Pam &amp; Sam</button><span class="small soft shared" data-shared="proef" aria-live="polite"></span>'
   +'<button class="ghost" type="button" data-sein aria-expanded="false">Af en toe een seintje <span class="mono soft" data-seinval>'+seintje+'</span></button><div class="helptxt" data-seintxt hidden><p>Een korte vraag als “Hoe gaat het vandaag met je?”. Nooit iets over je&nbsp;gesprek.</p><div class="seg" role="radiogroup" aria-label="Hoe vaak">'+['Wekelijks','Dagelijks','Uit'].map(o=>`<button type="button" role="radio" aria-checked="${seintje===o.toLowerCase()}" data-o="${o.toLowerCase()}">${o}</button>`).join('')+'</div><p>Testversie: alleen je keuze wordt bewaard, er komt nog geen&nbsp;seintje.</p></div>'
   +'<button class="ghost" type="button" data-help aria-expanded="false">Hulp nodig?</button><div class="helptxt" data-helptxt hidden><p>Bij donkere gedachten: bel <span class="tel">113</span> of <span class="tel">0800&#8209;0113</span>, dag en nacht. Bij acuut gevaar: <span class="tel">112</span>. Pam en Sam zijn AI, geen&nbsp;hulpverleners.</p></div>'
   +'<a class="ghost" href="#home">Naar de site</a><button class="ghost" type="button" data-wipe>Alles wissen</button></div>';
