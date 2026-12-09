@@ -167,10 +167,10 @@ section{padding-block:88px}
 .seg button[aria-pressed=true]{background:var(--yel)}
 .seen .seeSeg{display:inline-flex}
 .pilot{background:rgba(247,247,244,.95);padding:clamp(22px,4vw,36px);max-width:40rem;display:flex;flex-direction:column;gap:12px}
-.letter{width:100%;max-width:46rem;display:block;font:400 var(--m)/1.6 var(--mono);color:var(--ink);background:#fff;border:0;box-shadow:inset 0 0 0 1px var(--line);padding:clamp(18px,3vw,32px);resize:vertical}
-.letter:focus{outline:none;box-shadow:inset 0 0 0 1px var(--ink)}
 .share{display:flex;flex-direction:column;gap:10px;margin-top:6px;padding-top:16px;border-top:1px solid var(--line)}
-.share .letter{font-size:var(--s);padding:14px}
+.share .acts{align-items:center}
+button.lnk{border:0;font:inherit;color:inherit;cursor:pointer;padding:0 0 2px;text-align:left}
+.shared{display:block;margin-top:4px}
 
 /* tarieven */
 .prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -482,23 +482,9 @@ footer a{text-decoration:none}
       </div>
     </section>
 
-    <div class="next"><div class="in"><span class="soft">Werk je hier zelf en wil je dit voorstellen aan je&nbsp;werkgever?</span><a class="lnk" href="#voorstellen">Naar de brief →</a></div></div>
+    <div class="next"><div class="in"><span class="soft">Werk je ergens en is dit iets voor je&nbsp;werkgever?</span><span><button class="lnk" type="button" data-share="werkgever">Stuur deze pagina door →</button><span class="small soft shared" data-shared="werkgever" aria-live="polite"></span></span></div></div>
   </div>
 
-  <!-- VOORSTELLEN (voor medewerkers) -->
-  <div class="page" data-page="voorstellen" hidden>
-    <section style="padding-top:64px">
-      <div class="in">
-        <div class="head"><h1>Stel het voor aan je&nbsp;werkgever.</h1><p class="soft">Pas de brief aan zoals je wilt en stuur hem zelf. Je hoeft niet te zeggen dat je Pam &amp; Sam gebruikt, en je naam mag eruit. Wij sturen niets namens&nbsp;jou.</p></div>
-        <div class="letterWrap">
-          <label class="sr" for="brief" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">De brief</label>
-          <textarea id="brief" class="letter" rows="14"></textarea>
-          <div class="cta" style="margin-top:18px"><button class="btn y" type="button" data-copy="brief">Kopieer de brief</button><span class="small soft" data-copied="brief" aria-live="polite"></span></div>
-        </div>
-        <p class="small soft" style="margin-top:28px"><a class="lnk" href="#bedrijven">Ben je zelf de werkgever? Lees&nbsp;hier</a></p>
-      </div>
-    </section>
-  </div>
 
   <!-- VRAGEN -->
   <div class="page" data-page="vragen" hidden>
@@ -520,7 +506,9 @@ footer a{text-decoration:none}
           <p class="soft" style="margin-top:14px">Een korte reactie helpt anderen. Je reactie verschijnt pas na een korte&nbsp;controle.</p>
           <form class="f" id="expForm"><label>Je ervaring<textarea id="eMsg" rows="4" required></textarea></label><button class="btn y" type="submit">Versturen</button><p class="small soft" id="eDone" hidden>Dank je. In deze testversie wordt niets&nbsp;verstuurd.</p></form>
           <h3 style="margin-top:40px">Ken je iemand die hier iets aan&nbsp;heeft?</h3>
-          <p class="soft" style="margin-top:6px">Pam &amp; Sam groeit van mens tot mens, niet via reclame. Stuur de link door: pamandsam.com. Werk je ergens? <a class="lnk" href="#voorstellen">Stel het voor aan je&nbsp;werkgever</a></p>
+          <p class="soft" style="margin-top:6px">Pam &amp; Sam groeit van mens tot mens, niet via reclame. Stuur een link waarmee iemand meteen&nbsp;begint.</p>
+          <p style="margin-top:14px"><button class="btn" type="button" data-share="proef">Deel Pam &amp; Sam</button><span class="small soft shared" data-shared="proef" aria-live="polite"></span></p>
+          <p class="small" style="margin-top:10px"><button class="lnk" type="button" data-share="werkgever">Of stuur het naar je werkgever</button><span class="small soft shared" data-shared="werkgever" aria-live="polite"></span></p>
         </div>
       </div>
     </section>
@@ -530,7 +518,7 @@ footer a{text-decoration:none}
   <footer>
     <div class="in">
       <span>Pam &amp; Sam · info@pamandsam.com</span>
-      <span><a href="#aanpak">Aanpak</a> · <a href="#onderwerpen">Onderwerpen</a> · <a href="#tarieven">Tarieven</a> · <a href="#bedrijven">Bedrijven</a> · <a href="#vragen">Vragen</a> · <a href="#voorstellen">Voorstellen aan je werkgever</a></span>
+      <span><a href="#aanpak">Aanpak</a> · <a href="#onderwerpen">Onderwerpen</a> · <a href="#tarieven">Tarieven</a> · <a href="#bedrijven">Bedrijven</a> · <a href="#vragen">Vragen</a></span>
       <span class="mono">© 2026 SEC Pardo BV, Amsterdam · KVK 57637686</span>
       <span>Testversie van Studio.Edu. Gesprekken lopen via Claude. Alles blijft in deze&nbsp;browser.</span>
     </div>
@@ -598,11 +586,13 @@ const FAQ=[
 ];
 const EXTRA={werkgever:{title:'Waar worstel jij mee?',rule:'De gebruiker is een werkgever die Pam & Sam zelf uitprobeert. Hij of zij praat over iets dat hem of haar zelf bezighoudt, als mens. Neem geen rol aan en praat niet over het product of over medewerkers, tenzij de gebruiker daar zelf over begint.'}};
 const topicTitle=k=>(TOPICS[k]||EXTRA[k]||{}).title;
-const SHARE='Ik kwam dit tegen: Pam & Sam. Twee gesprekspartners die je helpen nadenken als je ergens mee worstelt. Ze geven geen advies; je komt zelf op het antwoord. Je kunt het gratis proberen, zonder account.\n\nHelp jezelf met Pam & Sam: pamandsam.com';
-const BRIEF='Beste [naam],\n\nIk kwam Pam & Sam tegen: twee gesprekspartners die je helpen nadenken als je ergens mee worstelt, op het werk of thuis. Ze geven geen advies. Je komt zelf op het antwoord, en het gesprek rondt af.\n\nAls werkgever zie je geen gesprekken en geen namen, alleen opgetelde cijfers. Je betaalt een vaste prijs per organisatie, niet per persoon. Er is een pilot van drie maanden.\n\nMisschien iets voor ons? Meer staat op pamandsam.com/bedrijven.\n\nGroet,\n[jouw naam, of laat leeg]';
-$('#brief').value=BRIEF;
-async function copyFrom(id,out){const t=document.getElementById(id);let ok=false;try{await navigator.clipboard.writeText(t.value);ok=true;}catch(e){}if(!ok){t.focus();t.select();}if(out)out.textContent=ok?'Gekopieerd. Plak het in een bericht of mail.':'Kopiëren lukt hier niet. De tekst is geselecteerd: kopieer hem zelf.';}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;copyFrom(b.dataset.copy,document.querySelector(`[data-copied="${b.dataset.copy}"]`));});
+const SHARE={proef:{text:'Help jezelf met Pam & Sam.',url:'https://pamandsam.com/#proef',show:'pamandsam.com/#proef'},
+ werkgever:{text:'Misschien iets voor ons? Help jezelf met Pam & Sam.',url:'https://pamandsam.com/#bedrijven',show:'pamandsam.com/#bedrijven'}};
+async function doShare(k){const d=SHARE[k];const outs=[...document.querySelectorAll(`[data-shared="${k}"]`)];const say=t=>outs.forEach(o=>o.textContent=t);
+ if(navigator.share){try{await navigator.share({text:d.text,url:d.url});return;}catch(e){if(e&&e.name==='AbortError')return;}}
+ try{await navigator.clipboard.writeText(d.text+' '+d.url);say('Gekopieerd: “'+d.text+' '+d.show+'”. Plak het in een bericht.');}
+ catch(e){say('Stuur dit door: “'+d.text+' '+d.show+'”');}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b)return;doShare(b.dataset.share);});
 const SEE={w:[['Aantal gesprekken in je organisatie','opgeteld',0],['Hoeveel gesprekken afronden','opgeteld',0],['Hoeveel mensen terugkomen','opgeteld',0],['Wie een gesprek voert','nooit',1],['Wat er gezegd wordt','nooit',1],['Wanneer iemand praat','nooit',1],['Welke afdeling','nooit',1]],
  m:[['Het hele gesprek, met Pam of Sam','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
 function drawSee(k){$('#seeReg').innerHTML=SEE[k].map(([t,v,no])=>`<div class="r${no?' no':''}"><span class="t">${t}</span><span class="v">${no?'<span class="blk" aria-hidden="true"></span>':''}${v}</span></div>`).join('')+`<p class="note">${k==='w'?'De opbouw, zonder echte cijfers. Wat er precies in komt, spreken we voor de pilot&nbsp;af.':'Dit leest je medewerker bij de&nbsp;start.'}</p>`;}
@@ -620,11 +610,12 @@ function topicPage(k){const t=TOPICS[k];
   <p class="fine">${t.fine}</p><a class="lnk small" href="#onderwerpen" style="align-self:flex-start">← Alle onderwerpen</a></div></div>`;}
 
 /* ---------- pagina's ---------- */
-const PAGES=['home','aanpak','onderwerpen','tarieven','bedrijven','voorstellen','vragen'];
+const PAGES=['home','aanpak','onderwerpen','tarieven','bedrijven','vragen'];
 let lastSite='home';
 function route(){
  let h=location.hash.slice(1)||'home';
  if(h==='main'||h==='top') h='home';
+ if(h==='proef'){history.replaceState(null,'',location.pathname+location.search);h='home';setTimeout(()=>openTest(null,null),0);}
  const prod=h==='product';
  $('#product').hidden=!prod; $('#site').hidden=prod; document.body.dataset.voice=prod&&P.voice?P.voice:'';
  if(prod){P.mount();return;}
@@ -736,8 +727,8 @@ function openTest(v,topic){
   endHtml:topic==='werkgever'
    ?'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je dit ook voor je mensen? Lees eerst wat je als werkgever te zien&nbsp;krijgt.</p><div class="acts"><button class="btn y" type="button" data-close data-goto="zien">Wat je te zien krijgt</button><button class="btn" type="button" data-close>Sluiten</button></div>'
    :'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je verder, dan ga je naar Pam &amp; Sam zelf.</p><div class="acts"><a class="btn y" href="#tarieven" data-close>Bekijk de tarieven</a><button class="btn" type="button" data-close>Sluiten</button></div>'
-   +'<div class="share"><b style="font-weight:500">Ken je iemand die hier iets aan&nbsp;heeft?</b><label class="sr" for="shareTxt" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Bericht om door te sturen</label><textarea id="shareTxt" class="letter" rows="5"></textarea><div class="acts" style="align-items:center"><button class="btn" type="button" data-copy="shareTxt">Kopieer het bericht</button><span class="small soft" data-copied="shareTxt" aria-live="polite"></span></div><a class="lnk small" href="#voorstellen" data-close style="align-self:flex-start">Of stel het voor aan je&nbsp;werkgever</a></div>',
-  onEnd:card=>{const st=$('#shareTxt',card);if(st&&!st.value)st.value=SHARE;$$('[data-close]',card).forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.goto;closeTest();if(g){const t=document.getElementById(g);if(t)t.scrollIntoView();}}));}});
+   +'<div class="share"><b style="font-weight:500">Ken je iemand die hier iets aan&nbsp;heeft?</b><p class="small soft">Je stuurt een link waarmee diegene meteen begint, met één zin: Help jezelf met Pam &amp;&nbsp;Sam.</p><div class="acts"><button class="btn" type="button" data-share="proef">Deel Pam &amp; Sam</button></div><span class="small soft shared" data-shared="proef" aria-live="polite"></span><p class="small"><button class="lnk" type="button" data-share="werkgever">Of stuur het naar je&nbsp;werkgever</button></p><span class="small soft shared" data-shared="werkgever" aria-live="polite"></span></div>',
+  onEnd:card=>{$$('[data-close]',card).forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.goto;closeTest();if(g){const t=document.getElementById(g);if(t)t.scrollIntoView();}}));}});
  if(v){T.chat.start(v,topic);}
  setTimeout(()=>$('textarea',host).focus(),50);
 }
