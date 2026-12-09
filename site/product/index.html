@@ -206,15 +206,6 @@ footer a{text-decoration:none}
 .turn.q.sam .txt{font-weight:400;line-height:1.55}
 .turn.a{display:flex;justify-content:flex-end}
 .turn.a .txt{max-width:80%;background:var(--bg);padding:10px 16px;font-weight:300}
-.w{border-radius:2px;cursor:pointer}
-.w:hover{background:rgba(244,232,110,.35)}
-.w.mk{background:var(--yel);box-decoration-break:clone}
-.w.st{text-decoration:line-through;opacity:.55}
-.w.sel{outline:1.5px solid var(--ink);outline-offset:1px}
-.pop{position:absolute;z-index:7;display:flex;background:var(--ink);box-shadow:0 10px 30px -12px rgba(0,0,0,.4)}
-.pop button{border:0;background:none;color:var(--paper);min-height:40px;padding:0 14px;cursor:pointer;font-size:var(--s)}
-.pop button+button{border-left:1px solid rgba(247,247,244,.25)}
-.pop button:hover{background:rgba(247,247,244,.12)}
 .thinking::after{content:"";display:inline-block;width:2px;height:1em;background:var(--ink);vertical-align:-.12em;animation:blink 1.1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.thinking::after{animation:none}}
@@ -254,10 +245,13 @@ footer a{text-decoration:none}
 .drawer .menu{margin-top:auto;display:flex;flex-direction:column;border-top:1px solid var(--line);padding-top:6px}
 .drawer .menu .ghost{justify-content:flex-start;padding:0;font-size:var(--m);color:var(--ink)}
 .drawer .menu .ghost[data-wipe]{font-size:var(--s);color:var(--soft)}
-.drawer .helptxt{font-size:var(--s);color:var(--soft);padding-bottom:8px}
-.review{position:absolute;inset:0;z-index:6;background:var(--paper);overflow-y:auto;padding:28px max(5vw,16px)}
-.review .wrapr{max-width:42rem;margin:0 auto;display:flex;flex-direction:column;gap:16px}
-.review ul{padding-left:1.1em}
+.drawer .helptxt{font-size:var(--s);color:var(--soft);padding-bottom:10px;display:flex;flex-direction:column;gap:6px}
+.drawer .helptxt b{font-weight:500;color:var(--ink)}
+.drawer .menu .ghost .mono{margin-left:8px}
+.seg{display:flex;box-shadow:inset 0 0 0 1px var(--line);align-self:flex-start}
+.seg button{border:0;background:none;min-height:40px;padding:0 14px;cursor:pointer;font-size:var(--s);color:var(--ink)}
+.seg button[aria-checked=true]{background:var(--yel)}
+@media(min-width:901px){.drawer .m-home,.drawer [data-hometxt]{display:none!important}}
 </style>
 
 <a class="skip" href="#main">Naar de inhoud</a>
@@ -644,7 +638,7 @@ Regels:
 - Elke beurt is kort (${v==='pam'?'hooguit 40':'hooguit 25'} woorden) en eindigt met precies één vraag.
 - Gebruik waar het kan de eigen woorden van de gebruiker.
 - Werk toe naar een conclusie. Na vier à zes vragen vraag je de gebruiker om in één zin zelf te zeggen wat hij of zij nu weet. Daarna vraag je welke ene kleine stap de gebruiker zelf kiest.
-- Heeft de gebruiker een eigen conclusie en een stap genoemd, sluit dan af met één korte zin zonder vraag, en nodig uit om met "Terugblik" het gesprek terug te lezen.
+- Heeft de gebruiker een eigen conclusie en een stap genoemd, sluit dan af met één korte zin zonder vraag.
 - Beurten van de andere gesprekspartner staan in het gesprek met hun naam tussen blokhaken, zoals [Sam]. Die zijn niet van jou.
 - Schrijf in het Nederlands. Geen opsommingstekens, geen vetgedrukte tekst, geen emoji, geen aanhalingstekens rond je antwoord.
 - Noem jezelf nooit therapeut. Bij signalen van acuut gevaar verwijs je rustig naar 113 Zelfmoordpreventie (113 of 0800-0113) of 112.
@@ -670,38 +664,16 @@ function makeChat(host,opt){
  $('form',el).addEventListener('submit',e=>{e.preventDefault();if(!send.disabled)go();});
  const userCount=c=>c.msgs.filter(m=>m.who==='a').length;
  function render(){
-  closePop();
   const c=C.conv,sw=$('.a-switch',el); if(!c){pick.hidden=false;log.hidden=true;count.hidden=true;sw.hidden=true;return;}
   pick.hidden=true;log.hidden=false;
   sw.hidden=!opt.switch||C.ended;sw.textContent='Wissel naar '+NAME[c.voice==='pam'?'sam':'pam'];
   if(opt.limit){count.hidden=false;count.textContent=`${Math.min(userCount(c),opt.limit)} van ${opt.limit}`;}
   log.innerHTML=c.msgs.map((m,i)=>{const v=m.voice||c.voice;
-   const words=(m.text||'').split(/(\s+)/).map((w,j)=>/^\s+$/.test(w)||!w?esc(w):`<span class="w${(m.mk||[]).includes(j)?' mk':''}${(m.st||[]).includes(j)?' st':''}" data-m="${i}" data-j="${j}">${esc(w)}</span>`).join('');
-   return `<div class="turn ${m.who} ${v}"${m.who==='q'?` aria-label="${NAME[v]}"`:' aria-label="Jij"'}><div class="txt${m.thinking?' thinking':''}">${words}</div></div>`;}).join('')
+   return `<div class="turn ${m.who} ${v}"${m.who==='q'?` aria-label="${NAME[v]}"`:' aria-label="Jij"'}><div class="txt${m.thinking?' thinking':''}">${esc(m.text||'')}</div></div>`;}).join('')
    +(C.ended?`<div class="endcard">${opt.endHtml}</div>`:'');
   if(C.ended&&opt.onEnd) opt.onEnd($('.endcard',log));
   sc.scrollTop=sc.scrollHeight;sync();
  }
- /* markeren en doorstrepen: pas als je op een woord tikt */
- let pop=null;
- function place(){if(!pop)return;const r=pop.w.getBoundingClientRect(),b=el.getBoundingClientRect(),pw=pop.offsetWidth;
-  let x=r.left-b.left+r.width/2-pw/2;x=Math.max(12,Math.min(x,b.width-pw-12));
-  let y=r.top-b.top-pop.offsetHeight-8;if(y<8)y=r.bottom-b.top+8;
-  pop.style.left=x+'px';pop.style.top=y+'px';}
- function closePop(){if(pop){pop.remove();pop=null;}$$('.w.sel',log).forEach(x=>x.classList.remove('sel'));}
- log.addEventListener('click',e=>{const w=e.target.closest('.w');if(!w||C.busy)return;e.stopPropagation();
-  const same=w.classList.contains('sel');closePop();if(same)return;
-  const m=C.conv.msgs[+w.dataset.m],j=+w.dataset.j,has=k=>(m[k]||[]).includes(j);
-  w.classList.add('sel');pop=document.createElement('div');pop.className='pop';pop.setAttribute('role','menu');
-  pop.innerHTML=`<button type="button" role="menuitem" data-k="mk">${has('mk')?'Markering weg':'Markeer'}</button><button type="button" role="menuitem" data-k="st">${has('st')?'Doorhalen weg':'Streep door'}</button>`;
-  el.appendChild(pop);pop.w=w;place();
-  $$('button',pop).forEach(bt=>bt.onclick=ev=>{ev.stopPropagation();const k=bt.dataset.k,o=k==='mk'?'st':'mk';m[k]=m[k]||[];const ix=m[k].indexOf(j);
-   if(ix<0){m[k].push(j);if(m[o])m[o]=m[o].filter(x=>x!==j);}else m[k].splice(ix,1);opt.save&&opt.save();render();});
-  $('button',pop).focus({preventScroll:true});
- });
- el.addEventListener('click',e=>{if(pop&&!e.target.closest('.pop'))closePop();});
- sc.addEventListener('scroll',place,{passive:true});
- el.addEventListener('keydown',e=>{if(e.key==='Escape'&&pop){e.stopPropagation();closePop();}});
  $('.a-switch',el).onclick=()=>{const c=C.conv;if(!c||C.busy)return;c.voice=c.voice==='pam'?'sam':'pam';setVoice(c.voice);ask(c,'(De andere gesprekspartner neemt het gesprek over. Begin met één korte zin dat je het overneemt en hebt meegelezen, en stel dan je vraag.)');};
  function start(v,topic){C.conv=opt.newConv(v,topic);C.ended=false;setVoice(v);render();}
  function go(){const text=ta.value.trim();if(!text)return;if(!C.conv)start(chosen,opt.topic);ta.value='';const c=C.conv;
@@ -736,7 +708,7 @@ const T={chat:null};
 function openTest(v,topic){
  const host=$('#test');host.hidden=false;document.body.style.overflow='hidden';
  T.chat=makeChat(host,{limit:6,switch:true,topic,pickH:topic?TOPICS[topic].title:'Wat speelt er?',
-  foot:'Je praat met AI. Niets wordt bewaard. Tik op een woord om het te markeren. Donkere gedachten? Bel 113.',
+  foot:'Je praat met AI. Niets wordt bewaard. Donkere gedachten? Bel 113.',
   newConv:(v,t)=>({voice:v,topic:t||null,msgs:[{who:'q',voice:v,text:INTRO[v]}]}),
   onVoice:v=>{document.body.dataset.voice=v||'';},
   close:()=>tryClose(),
@@ -753,17 +725,18 @@ function tryClose(){
  el.appendChild(d);$('[data-n]',d).onclick=()=>d.remove();$('[data-y]',d).onclick=closeTest;$('[data-n]',d).focus();
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-test]');if(!b)return;e.preventDefault();openTest(b.dataset.test||null,b.dataset.topic||null);});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#test').hidden&&!$('#test .pop'))tryClose();});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#test').hidden)tryClose();});
 
 /* ---------- het product: één scherm, bewaard in deze browser ---------- */
 const KEY='pamsam-product-v1';
 let convs=[];try{convs=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){convs=[];}
+let seintje='uit';try{seintje=localStorage.getItem(KEY+'-sein')||'uit';}catch(e){}
 const saveAll=()=>{try{localStorage.setItem(KEY,JSON.stringify(convs.slice(0,30)));}catch(e){}};
 const P={chat:null,voice:null,
  mount(){ if(this.chat)return;
   const host=$('#product');
   this.chat=makeChat(host,{title:true,switch:true,pickH:'Wat speelt er?',
-   foot:'Je praat met AI. Bewaard in deze browser. Tik op een woord om het te markeren. Donkere gedachten? Bel 113.',
+   foot:'Je praat met AI. Bewaard in deze browser. Donkere gedachten? Bel 113.',
    newConv:(v,t)=>{const c={id:Date.now().toString(36),voice:v,topic:t||null,title:'Nieuw gesprek',msgs:[{who:'q',voice:v,text:INTRO[v]}],at:Date.now()};convs.unshift(c);saveAll();return c;},
    onVoice:v=>{P.voice=v;document.body.dataset.voice=v||'';},
    save:saveAll});
@@ -774,34 +747,25 @@ const P={chat:null,voice:null,
 function drawer(el){
  const old=$('.drawer',el);if(old){old.remove();return;}
  const d=document.createElement('div');d.className='drawer';d.setAttribute('role','dialog');d.setAttribute('aria-label','Menu');
- const c=P.chat.conv,hasA=c&&c.msgs.some(m=>m.who==='a');
+ const c=P.chat.conv;
  d.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center"><span class="logo">Pam &amp; Sam</span><button class="ghost" type="button" data-x style="padding-right:0">Sluiten</button></div><button class="btn y" type="button" data-new style="align-self:flex-start;margin-top:8px">Nieuw gesprek</button>'
   +(convs.length?'<span class="mono" style="margin-top:14px">Gesprekken</span>'+convs.map((x,i)=>`<button class="item" type="button" data-i="${i}"${x===c?' aria-current="true"':''}><span class="mono">${NAME[x.voice]} · ${new Date(x.at).toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</span><br>${esc(x.title)}</button>`).join(''):'<p class="soft small" style="margin-top:14px">Nog geen gesprekken.</p>')
-  +'<div class="menu">'+(hasA?'<button class="ghost" type="button" data-rev>Terugblik</button>':'')
-  +'<button class="ghost" type="button" data-help aria-expanded="false">Hulp nodig?</button><p class="helptxt" hidden>Bij donkere gedachten: bel <span class="tel">113</span> of <span class="tel">0800&#8209;0113</span>, dag en nacht. Bij acuut gevaar: <span class="tel">112</span>. Pam en Sam zijn AI, geen&nbsp;hulpverleners.</p>'
+  +'<div class="menu"><button class="ghost m-home" type="button" data-home aria-expanded="false">Zet op je beginscherm</button><div class="helptxt" data-hometxt hidden><p><b>iPhone</b>: tik in Safari op Deel, dan op Zet op beginscherm.</p><p><b>Android</b>: tik in Chrome op het menu (⋮), dan op Toevoegen aan startscherm.</p><p>Pam &amp; Sam opent dan als een app, zonder&nbsp;adresbalk.</p></div>'
+  +'<button class="ghost" type="button" data-sein aria-expanded="false">Af en toe een seintje <span class="mono soft" data-seinval>'+seintje+'</span></button><div class="helptxt" data-seintxt hidden><p>Een korte vraag als “Hoe gaat het vandaag met je?”. Nooit iets over je&nbsp;gesprek.</p><div class="seg" role="radiogroup" aria-label="Hoe vaak">'+['Wekelijks','Dagelijks','Uit'].map(o=>`<button type="button" role="radio" aria-checked="${seintje===o.toLowerCase()}" data-o="${o.toLowerCase()}">${o}</button>`).join('')+'</div><p>Testversie: alleen je keuze wordt bewaard, er komt nog geen&nbsp;seintje.</p></div>'
+  +'<button class="ghost" type="button" data-help aria-expanded="false">Hulp nodig?</button><div class="helptxt" data-helptxt hidden><p>Bij donkere gedachten: bel <span class="tel">113</span> of <span class="tel">0800&#8209;0113</span>, dag en nacht. Bij acuut gevaar: <span class="tel">112</span>. Pam en Sam zijn AI, geen&nbsp;hulpverleners.</p></div>'
   +'<a class="ghost" href="#home">Naar de site</a><button class="ghost" type="button" data-wipe>Alles wissen</button></div>';
  el.appendChild(d);
  $('[data-x]',d).onclick=()=>d.remove();
  $('[data-new]',d).onclick=()=>{P.chat.load(null);d.remove();};
  $$('[data-i]',d).forEach(b=>b.onclick=()=>{P.chat.load(convs[+b.dataset.i]);d.remove();});
- const rv=$('[data-rev]',d);if(rv)rv.onclick=()=>{d.remove();review(el);};
- $('[data-help]',d).onclick=e=>{const t=$('.helptxt',d);t.hidden=!t.hidden;e.currentTarget.setAttribute('aria-expanded',String(!t.hidden));};
+ const tg=(b,t)=>{$(b,d).onclick=e=>{const x=$(t,d);x.hidden=!x.hidden;e.currentTarget.setAttribute('aria-expanded',String(!x.hidden));};};
+ tg('[data-home]','[data-hometxt]');tg('[data-sein]','[data-seintxt]');
+ $$('.seg button',d).forEach(b=>b.onclick=()=>{seintje=b.dataset.o;try{localStorage.setItem(KEY+'-sein',seintje);}catch(e){}$$('.seg button',d).forEach(x=>x.setAttribute('aria-checked',String(x===b)));$('[data-seinval]',d).textContent=seintje;});
+ tg('[data-help]','[data-helptxt]');
  $('a[href="#home"]',d).onclick=()=>d.remove();
  $('[data-wipe]',d).onclick=()=>{const w=$('[data-wipe]',d);if(w.dataset.sure){convs=[];saveAll();P.chat.load(null);d.remove();}else{w.dataset.sure='1';w.textContent='Zeker? Tik nog eens om alles te wissen';}};
  $('[data-new]',d).focus();
 }
-function review(el){
- const c=P.chat.conv;if(!c)return;
- const marked=[];c.msgs.forEach(m=>{const ws=(m.text||'').split(/(\s+)/);(m.mk||[]).sort((a,b)=>a-b).forEach(j=>marked.push(ws[j]));});
- const mine=c.msgs.filter(m=>m.who==='a').map(m=>m.text);
- const r=document.createElement('div');r.className='review';
- r.innerHTML=`<div class="wrapr"><span class="mono soft">Terugblik · ${esc(c.title)}</span><h2>Wat je zelf zei.</h2>
-  <h3>Gemarkeerd</h3>${marked.length?`<p>${marked.map(w=>`<span class="w mk">${esc(w)}</span>`).join(' ')}</p>`:'<p class="soft">Je hebt nog niets gemarkeerd. Tik in het gesprek op een woord om het te&nbsp;markeren.</p>'}
-  <h3>Jouw woorden</h3><ul>${mine.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
-  <p class="soft small">Wat neem je hieruit mee? Dat bepaal jij.</p><button class="btn" type="button" data-x style="align-self:flex-start">Terug naar het gesprek</button></div>`;
- el.appendChild(r);$('[data-x]',r).onclick=()=>r.remove();$('[data-x]',r).focus();
-}
-
 route();
 }
 </script>
