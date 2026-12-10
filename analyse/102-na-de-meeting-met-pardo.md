@@ -1,0 +1,29 @@
+# 102 · Na de meeting met Pardo (10 december 2026)
+
+Uit het gesprek, zoals Edu het vertelde.
+
+## Wat er besloten is
+
+- Pardo voert de nieuwe website door. Daarmee is de vormgeving af.
+- Technisch moet nog worden nagegaan wat er niet goed werkt.
+- Daarna wordt het uitgerold. Vier klanten van Pardo willen het misschien proberen.
+- Het maakt Pardo niet uit wie de klanten aanbrengt. Als het loopt, dan loopt het.
+
+## Geld en verdeling
+
+- Pardo wil geen financieel risico bij Edu leggen. Voor Edu is het nu een passieproject.
+- Gaat het lopen, dan krijgt Edu aandelen en wordt hij betaald.
+- Pardo draagt het geldrisico: hij investeert in advocaten om het waterdicht te maken, en in een marketingbureau om het te verspreiden.
+- Edu vindt het een eerlijke verdeling.
+
+## Volgende fase (volgens Edu)
+
+1. De strategie toepassen
+2. Het product helemaal waterdicht maken
+3. Registreren en bewijsvoering
+4. Groot worden
+
+## Nog open
+
+- Wat "registreren en bewijsvoering" precies inhoudt (gevraagd aan Edu).
+- De afspraak over aandelen en betaling op papier (advies, zie het gesprek van 10 december).
