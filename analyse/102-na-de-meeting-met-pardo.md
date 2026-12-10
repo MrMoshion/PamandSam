@@ -25,5 +25,7 @@ Uit het gesprek, zoals Edu het vertelde.
 
 ## Nog open
 
-- Wat "registreren en bewijsvoering" precies inhoudt (gevraagd aan Edu).
-- De afspraak over aandelen en betaling op papier (advies, zie het gesprek van 10 december).
+- Registreren en bewijsvoering betekent: vastleggen of Pam & Sam gebruikt wordt en of mensen terugkomen, en daarmee bewijs opbouwen om aan grotere bedrijven te verkopen.
+- "Als het loopt" is onderling afgesproken. De relatie is gebaseerd op vertrouwen; Pardo toonde al goodwill door een presentatie te betalen. Besluit Edu: geen punt meer.
+- Voor groei wees Pardo op Nas.com. Nog niet bekeken.
+- Vragen voor de advocaten: zie 103.
