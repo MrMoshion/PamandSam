@@ -12,7 +12,7 @@ Uit het gesprek, zoals Edu het vertelde.
 ## Geld en verdeling
 
 - Pardo wil geen financieel risico bij Edu leggen. Voor Edu is het nu een passieproject.
-- Gaat het lopen, dan krijgt Edu aandelen en wordt hij betaald.
+- Gaat het lopen, dan krijgt Edu aandelen en betaling.
 - Pardo draagt het geldrisico: hij investeert in advocaten om het waterdicht te maken, en in een marketingbureau om het te verspreiden.
 - Edu vindt het een eerlijke verdeling.
 
