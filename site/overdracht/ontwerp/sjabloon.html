@@ -1,0 +1,834 @@
+<title>Pam and Sam product</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#F1F1EE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Hanken+Grotesk:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap">
+<style>
+/* VOICE occasion, stil: zelfhulp voor wie worstelt met zichzelf
+   IDEA het register (Requiem, Emergence Vol. 6): een vel waarop wordt vastgelegd en gemarkeerd
+   PICTURE de foto's van het register; Pam en Sam als twee verlopen; de strook langs de rand
+   COLOUR grond #F1F1EE, inkt #222321, Pam lavendel→ijs, Sam ijs→mint, geel als markeerstift
+   TYPE Newsreader (koppen, Pam) + Hanken Grotesk (tekst, Sam) + Courier Prime alleen waar iets geregistreerd wordt
+   LAYOUT site in pagina's (kop links, Pam en Sam rechts); product is één scherm */
+:root{color-scheme:light;--bg:#F1F1EE;--paper:#F7F7F4;--ink:#222321;--soft:#55574F;--line:rgba(34,35,33,.16);
+  --pamG:linear-gradient(100deg,#C6C8EA,#D5D9F2 50%,#DCEAE7);--samG:linear-gradient(100deg,#DCEAE7,#CFE3DE 50%,#BFE1D3);
+  --pamV:linear-gradient(180deg,#B5B9EA,#D5D9F2 60%,#DCEAE7);--samV:linear-gradient(180deg,#DCEAE7,#BFE1D3 50%,#7FCBB0);
+  --ps:linear-gradient(90deg,#C6C8EA,#D5D9F2 40%,#CFE3DE 65%,#BFE1D3);--yel:#F4E86E;--pamB:#C9CBEB;--samB:#BFE0D3;
+  --serif:"Newsreader",Georgia,serif;--sans:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--mono:"Courier Prime",ui-monospace,monospace;
+  --s:14px;--m:18px;--l:clamp(2.375rem,4.2vw,3.875rem);--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:300 var(--m)/1.62 var(--sans);overflow-x:clip;hyphens:manual;-webkit-hyphens:manual}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+h1,h2,.big{font:300 var(--l)/1.05 var(--serif);letter-spacing:-.018em;text-wrap:balance}
+h3{font-size:var(--m);font-weight:400}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.in{max-width:1200px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(calc(5vw + 10px),26px,env(safe-area-inset-right,0px))}
+.soft{color:var(--soft)}
+.small{font-size:var(--s)}
+.mono{font-family:var(--mono);font-size:var(--s)}
+.hl{background:linear-gradient(var(--yel),var(--yel)) no-repeat 0 88%/100% 46%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.skip{position:absolute;left:16px;top:-60px;background:var(--yel);padding:10px 14px;z-index:99}
+.skip:focus{top:12px}
+
+/* strook: herkenbaarheid, boven Pam en onder Sam */
+.edge{position:fixed;top:0;bottom:0;right:0;width:10px;display:flex;flex-direction:column;gap:4px;z-index:30;pointer-events:none}
+.edge i{flex:1}.edge .ep{background:var(--pamV)}.edge .es{background:var(--samV)}
+body[data-voice=pam] .edge .es,body[data-voice=sam] .edge .ep{display:none}
+@media(max-width:760px){.edge{width:6px}}
+
+/* knoppen */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:46px;padding:0 20px;border:0;cursor:pointer;text-decoration:none;font-weight:400;white-space:nowrap;background:transparent;box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.y{background:var(--yel);box-shadow:none}
+.btn.y:hover{filter:saturate(1.25) brightness(.97)}
+.btn.pam{background:var(--pamG);box-shadow:none}.btn.sam{background:var(--samG);box-shadow:none}
+.lnk{text-decoration:none;font-weight:400;background:linear-gradient(var(--yel),var(--yel)) no-repeat 0 100%/100% 3px;padding-bottom:2px}
+.lnk:hover{background-size:100% 40%}
+
+/* menu */
+.bar{position:sticky;top:0;z-index:20;background:rgba(241,241,238,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{font:400 1.125rem var(--serif);text-decoration:none;padding:0 3px;background:var(--ps) no-repeat 0 88%/100% 40%;white-space:nowrap}
+.nav ul{display:flex;align-items:center;gap:22px;list-style:none;padding:0;font-size:var(--s)}
+.nav ul a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.nav ul a[aria-current=page]{background:linear-gradient(var(--yel),var(--yel)) no-repeat 0 72%/100% 3px}
+.nav .btn{min-height:40px;padding:0 14px}
+.menuBtn{display:none;background:none;border:0;min-height:44px;padding:0 6px;cursor:pointer;font-size:var(--s)}
+@media(max-width:900px){.nav ul li.w{display:none}.menuBtn{display:inline-flex;align-items:center}}
+.sheet{position:fixed;inset:64px 14px auto 14px;z-index:25;background:var(--paper);padding:10px;box-shadow:0 24px 60px -24px rgba(0,0,0,.3)}
+.sheet a,.sheet .langBtn{display:flex;align-items:center;min-height:48px;padding:0 12px;text-decoration:none}
+.langBtn{background:none;border:0;cursor:pointer;font:inherit;color:var(--soft);padding:0;min-height:44px}
+.sheet .langBtn{width:100%;text-align:left}
+
+/* pagina's */
+.page{animation:fade .45s var(--ease)}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.page{animation:none}}
+section{padding-block:88px}
+.head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:20px 56px;align-items:end;margin-bottom:48px}
+.head p{max-width:32em}
+.next{border-top:1px solid var(--line);padding-block:36px}
+.next .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:center}
+@media(max-width:860px){section{padding-block:60px}.head{grid-template-columns:1fr;margin-bottom:32px}}
+
+/* kop */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6vw;align-items:start;padding-block:clamp(56px,11vh,120px) 96px}
+.hero .kick{color:var(--soft);font-size:var(--s)}
+.hero h1{margin-top:22px}
+.typed{margin-top:18px;color:var(--soft)}
+.hero .lead{margin-top:22px;max-width:30em}
+.rowsNote{margin-top:6px}
+.heroNote{grid-column:1/-1;margin-top:calc(32px - 6vw)}
+@keyframes blink{50%{opacity:0}}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:40px}
+.rows{display:flex;flex-direction:column;gap:8px;padding-top:44px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:start;width:100%;border:0;text-align:left;cursor:pointer;padding:24px 22px;text-decoration:none}
+.row.pam{background:var(--pamG)}.row.sam{background:var(--samG)}
+.row:hover{filter:saturate(1.3)}
+.row b{font:400 var(--m)/1.3 var(--serif);font-size:1.5rem;font-size:var(--m)}
+.row .name{font:300 var(--l)/1 var(--serif);letter-spacing:-.02em}
+.row.sam .name{font-family:var(--sans);letter-spacing:-.035em}
+.row .d{color:var(--soft)}
+.row b{display:block}
+.row .go{grid-row:1;grid-column:2;font-size:var(--s);font-weight:400;white-space:nowrap;padding-top:8px}
+.row[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-2px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-block:40px 64px}.rows{padding-top:8px}.row{padding:20px 18px}}
+
+/* stappen op de groene muur */
+.wall{background:linear-gradient(rgba(241,241,238,.25),rgba(241,241,238,.25)),url("data:image/jpeg;base64,__MUUR__") center/cover}
+.wall .head h2{background:rgba(247,247,244,.92);padding:14px 18px;justify-self:start}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0}
+.steps li{background:rgba(247,247,244,.95);padding:30px;display:flex;flex-direction:column;gap:8px}
+.steps p{color:var(--soft)}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0}
+.topics a{display:flex;flex-direction:column;gap:12px;text-decoration:none;height:100%;background:var(--paper);padding:30px}
+.topics h3{font:400 var(--m)/1.35 var(--serif)}
+.topics a:hover .lnk{background-size:100% 40%}
+.topics p{color:var(--soft)}
+.topics .lnk{align-self:flex-start;margin-top:auto}
+@media(max-width:860px){.topics{grid-template-columns:1fr}.topics a{padding:24px 20px}}
+
+.start{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:5vw;align-items:center}
+.start img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;display:block}
+.checks{display:flex;flex-wrap:wrap;gap:8px 24px;list-style:none;padding:0;margin:22px 0 30px;color:var(--soft)}
+.quote{margin-top:22px;color:var(--soft);font-family:var(--serif);font-weight:400}
+@media(max-width:860px){.start{grid-template-columns:1fr;gap:32px}.start img{aspect-ratio:4/3}}
+
+/* aanpak */
+.voices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.voice{padding:30px;display:flex;flex-direction:column;gap:12px}
+.voice.pam{background:var(--pamG)}.voice.sam{background:var(--samG)}
+.voice .name{font:300 var(--l)/1 var(--serif)}.voice.sam .name{font-family:var(--sans);letter-spacing:-.035em}
+.voice ul{padding-left:1.1em;color:var(--soft)}
+.voice .btn{align-self:flex-start;margin-top:auto;background:rgba(247,247,244,.7);box-shadow:none}
+.principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.principles q{display:block;font:400 var(--m)/1.4 var(--serif)}
+.principles p{margin-top:10px;color:var(--soft)}
+.caren{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;align-items:start}
+.caren img{width:100%;height:auto;display:block}
+.caren .body{display:flex;flex-direction:column;gap:16px}
+.caren .body p{color:var(--soft)}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.cmp ul{list-style:none;padding:0}
+.cmp li{padding:16px 0;border-top:1px solid var(--line)}
+.cmp .us{background:var(--paper);padding:0 22px;border-right:8px solid transparent;border-image:linear-gradient(180deg,#B5B9EA,#D5D9F2 35%,#DCEAE7 55%,#BFE1D3 75%,#7FCBB0) 1}
+.cmp h3{padding:16px 0 12px}
+@media(max-width:860px){.voices,.principles,.caren,.cmp{grid-template-columns:1fr}.caren img{max-width:360px}.cmp{gap:28px}.principles{gap:28px}}
+
+/* onderwerp */
+.spread{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100svh - 72px)}
+.spread .l{position:relative;background:var(--paper);overflow:hidden}
+.spread .l img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.spread .r{padding:56px 5vw 56px;display:flex;flex-direction:column;gap:18px;justify-content:center}
+.spread .rh{display:flex;justify-content:space-between}
+.spread .r p{color:var(--soft);max-width:34em}
+.spread .rows{padding-top:12px}
+.fine{font-size:var(--s);color:var(--soft)}
+@media(max-width:860px){.spread{grid-template-columns:1fr;min-height:0}.spread .l{aspect-ratio:4/3}.spread .r{padding:36px 16px}}
+
+/* bedrijven */
+.pay{background:var(--paper);padding:26px 24px;display:flex;flex-direction:column;gap:6px}
+.pay b{font:300 var(--l)/1 var(--serif)}
+.list{list-style:none;padding:0;max-width:52rem}
+.list li{display:grid;grid-template-columns:3.5em minmax(0,1fr);gap:4px 12px;padding:20px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list li p{grid-column:2;color:var(--soft)}
+.list .mono{padding-top:3px}
+
+.reg{margin-top:18px;background:var(--paper);padding:6px 22px;max-width:52rem}
+.reg .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:14px 0;border-top:1px solid var(--line);align-items:baseline}
+.reg .r:first-child{border-top:0}
+.reg .v{font-family:var(--mono);font-size:var(--s);white-space:nowrap}
+.reg .r.no .t{text-decoration:line-through;color:var(--soft)}
+.reg .r.no .v{color:var(--soft)}
+.reg .blk{display:inline-block;height:.9em;width:5em;background:var(--ink);vertical-align:-.1em;margin-right:8px}
+.reg .note{font-size:var(--s);color:var(--soft);padding:10px 0 12px;border-top:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--yel)}
+.seen .seeSeg{display:inline-flex}
+.pilot{background:rgba(247,247,244,.95);padding:clamp(22px,4vw,36px);max-width:40rem;display:flex;flex-direction:column;gap:12px}
+.share{display:flex;flex-direction:column;gap:10px;margin-top:6px;padding-top:16px;border-top:1px solid var(--line)}
+.share .acts{align-items:center}
+button.lnk{border:0;font:inherit;color:inherit;cursor:pointer;padding:0 0 2px;text-align:left}
+.shared{display:block;margin-top:4px}
+
+/* tarieven */
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.price{display:flex;flex-direction:column;gap:8px;padding:30px;background:var(--paper)}
+.price .big{margin:4px 0}
+.price .btn{margin-top:auto;align-self:flex-start}
+.price .later{margin-top:auto}
+.safe{background:var(--paper);padding:clamp(28px,5vw,56px);border-right:8px solid transparent;border-image:linear-gradient(180deg,#B5B9EA,#D5D9F2 35%,#DCEAE7 55%,#BFE1D3 75%,#7FCBB0) 1}
+.safe .lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:28px}
+.safe ul{padding-left:1.1em;color:var(--soft);margin-top:8px}
+.tel{font-weight:500;white-space:nowrap}
+@media(max-width:860px){.prices,.safe .lists{grid-template-columns:1fr}}
+
+/* vragen */
+details{border-top:1px solid var(--line);max-width:48em}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:3.5em minmax(0,1fr) auto;gap:12px;padding-block:18px;font-weight:400}
+summary::-webkit-details-marker{display:none}
+summary .mono{color:var(--soft);padding-top:3px}
+summary::after{content:"+";color:var(--soft)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 22px calc(3.5em + 12px);color:var(--soft)}
+form.f{display:grid;gap:14px;max-width:34rem;margin-top:24px}
+form.f label{display:grid;gap:6px;font-size:var(--s);color:var(--soft)}
+form.f input,form.f textarea{font:inherit;color:var(--ink);background:var(--paper);border:1px solid rgba(34,35,33,.6);padding:12px 14px;border-radius:0}
+form.f .btn{justify-self:start}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:40px}}
+
+footer{border-top:1px solid var(--line);padding-block:40px;font-size:var(--s);color:var(--soft)}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+footer a{text-decoration:none}
+
+/* ===== het gesprek: kaal, zoals een bekende chat ===== */
+.chat{display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:var(--paper)}
+.chat .top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:8px max(calc(5vw + 10px),26px) 8px max(5vw,16px)}
+.chat .top .l,.chat .top .r{display:flex;align-items:center;gap:4px}
+.chat .who-logo{font:400 1.125rem var(--serif);padding:0 3px;background:var(--ps) no-repeat 0 88%/100% 40%}
+.chat[data-voice=pam] .who-logo{background:linear-gradient(90deg,#C6C8EA,#DCEAE7) no-repeat 0 88%/100% 40%}
+.chat[data-voice=sam] .who-logo{font-family:var(--sans);background:linear-gradient(90deg,#DCEAE7,#BFE1D3) no-repeat 0 88%/100% 40%}
+.ghost{background:none;border:0;cursor:pointer;min-height:44px;padding:0 10px;font-size:var(--s);color:var(--soft);text-decoration:none;display:inline-flex;align-items:center}
+.ghost:hover{color:var(--ink)}
+.count{font-family:var(--mono);font-size:var(--s);color:var(--soft);padding:0 6px}
+.scroll{overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
+.log{width:min(40rem,100%);margin:auto auto 0;padding:24px max(5vw,16px) 8px}
+.turn{margin-top:26px}.turn:first-child{margin-top:0}
+.turn.q .txt{max-width:36em}
+.turn.q.pam .txt{font:400 calc(var(--m) * 1.11)/1.5 var(--serif)}
+.turn.q.sam .txt{font-weight:400;line-height:1.55}
+.turn.a{display:flex;justify-content:flex-end}
+.turn.a .txt{max-width:80%;background:var(--bg);padding:10px 16px;font-weight:300}
+.thinking::after{content:"";display:inline-block;width:2px;height:1em;background:var(--ink);vertical-align:-.12em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.thinking::after{animation:none}}
+.endcard{margin-top:28px;padding:22px;background:var(--bg);display:flex;flex-direction:column;gap:12px}
+.endcard .acts{display:flex;flex-wrap:wrap;gap:10px}
+.dock{width:min(40rem,100%);margin:0 auto;padding:8px max(5vw,16px) calc(14px + env(safe-area-inset-bottom,0px))}
+.field{display:flex;align-items:flex-end;gap:8px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);padding:6px 6px 6px 16px}
+.field:focus-within{box-shadow:inset 0 0 0 1px var(--ink)}
+.field textarea{flex:1;resize:none;border:0;outline:0;background:transparent;font:inherit;font-weight:300;min-height:44px;max-height:9em;padding:9px 0 0;color:var(--ink)}
+.field textarea::placeholder{color:var(--soft)}
+.send{width:44px;height:44px;flex:none;border:0;cursor:pointer;font-size:1.25rem;line-height:1;background:var(--yel)}
+.chat[data-voice=pam] .send{background:var(--pamB)}.chat[data-voice=sam] .send{background:var(--samB)}
+.send:disabled{opacity:.35;cursor:default}
+.foot{margin-top:8px;font-size:var(--s);color:var(--soft);text-align:center}
+.status{font-size:var(--s);color:var(--soft);margin-bottom:6px}
+.status:empty{display:none}
+.pick{display:flex;flex-direction:column;gap:14px;margin:auto;width:min(40rem,100%);padding:24px max(5vw,16px)}
+.pick .rows{padding-top:6px;display:grid;grid-template-columns:1fr 1fr}
+.pick .row{padding:20px 18px}
+.pick .row .name{font-size:calc(var(--l) * .8)}
+@media(max-width:560px){.pick .rows{grid-template-columns:1fr}.pick .row{padding:14px 16px}}
+.confirm{position:absolute;left:0;right:0;bottom:0;padding:18px max(5vw,16px) calc(18px + env(safe-area-inset-bottom,0px));background:var(--bg);box-shadow:0 -20px 40px -30px rgba(0,0,0,.4);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;z-index:8}
+
+/* testgesprek: een vel over de site */
+#test{position:fixed;inset:0;z-index:40;animation:fade .35s var(--ease)}
+@media(prefers-reduced-motion:reduce){#test{animation:none}}
+
+/* product: één scherm */
+#product{position:fixed;inset:0;z-index:35;background:var(--paper)}
+#product .chat{height:100%;position:relative}
+#test .chat{height:100%;position:relative}
+.drawer{position:absolute;inset:0 auto 0 0;width:min(360px,88vw);background:var(--bg);z-index:5;padding:22px 22px 32px;overflow-y:auto;box-shadow:24px 0 60px -40px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:10px}
+.drawer h2{font-size:calc(var(--l) * .6)}
+.drawer button.item{all:unset;cursor:pointer;display:block;padding:12px 0;border-top:1px solid var(--line)}
+.drawer button.item:focus-visible{outline:2px solid var(--ink)}
+.drawer .mono{color:var(--soft)}
+.drawer .menu{margin-top:auto;display:flex;flex-direction:column;border-top:1px solid var(--line);padding-top:6px}
+.drawer .menu .ghost{justify-content:flex-start;padding:0;font-size:var(--m);color:var(--ink)}
+.drawer .menu .ghost[data-wipe]{font-size:var(--s);color:var(--soft)}
+.drawer .helptxt{font-size:var(--s);color:var(--soft);padding-bottom:10px;display:flex;flex-direction:column;gap:6px}
+.drawer .helptxt b{font-weight:500;color:var(--ink)}
+.drawer .menu .ghost .mono{margin-left:8px}
+.seg{display:flex;box-shadow:inset 0 0 0 1px var(--line);align-self:flex-start}
+.seg button{border:0;background:none;min-height:40px;padding:0 14px;cursor:pointer;font-size:var(--s);color:var(--ink)}
+.seg button[aria-checked=true]{background:var(--yel)}
+@media(min-width:901px){.drawer .m-home,.drawer [data-hometxt]{display:none!important}}
+</style>
+
+<a class="skip" href="#main">Naar de inhoud</a>
+<span class="edge" aria-hidden="true"><i class="ep"></i><i class="es"></i></span>
+
+<div id="site">
+  <div class="bar">
+    <div class="in">
+      <nav class="nav" aria-label="Hoofdmenu">
+        <a class="logo" href="#home">Pam &amp; Sam</a>
+        <ul>
+          <li class="w"><a href="#aanpak">Aanpak</a></li>
+          <li class="w"><a href="#tarieven">Tarieven</a></li>
+          <li class="w"><a href="#bedrijven">Bedrijven</a></li>
+          <li class="w"><a href="#vragen">Vragen</a></li>
+          <li class="w"><a href="#product">Inloggen</a></li>
+          <li class="w"><button class="langBtn" type="button" data-lang lang="en">English</button></li>
+          <li><button class="btn y" type="button" data-test="">Probeer gratis</button></li>
+          <li><button class="menuBtn" type="button" id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <div class="sheet" id="sheet" hidden>
+    <a href="#aanpak">Aanpak</a><a href="#tarieven">Tarieven</a><a href="#bedrijven">Bedrijven</a><a href="#vragen">Vragen</a><a href="#product">Inloggen</a><button class="langBtn" type="button" data-lang lang="en">English</button>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+  <!-- HOME -->
+  <div class="page" data-page="home">
+    <div class="in hero">
+      <div>
+        <p class="kick">Iedereen worstelt weleens met zichzelf.</p>
+        <h1>Help jezelf met Pam&nbsp;&amp;&nbsp;Sam.</h1>
+        <p class="typed">Jij komt op het&nbsp;antwoord.</p>
+        <div class="cta"><button class="btn y" type="button" data-test="">Probeer gratis</button><span class="small soft">6 vragen gratis, geen creditcard, anoniem. Gratis gesprekken bewaren we&nbsp;niet.</span></div>
+      </div>
+      <div class="rows">
+        <button class="row pam" type="button" data-test="pam"><span class="name">Pam</span><span class="go">begin →</span><span><b>Warm en empathisch</b><span class="d"> Ze geeft eerst ruimte aan wat je&nbsp;voelt.</span></span></button>
+        <button class="row sam" type="button" data-test="sam"><span class="name">Sam</span><span class="go">begin →</span><span><b style="font-family:var(--sans)">Direct en nuchter</b><span class="d"> Hij gaat zonder omweg naar de&nbsp;kern.</span></span></button>
+        <a class="small soft" href="#aanpak" style="margin-top:6px;align-self:flex-start">Wie past bij jou? Lees meer over Pam en&nbsp;Sam</a>
+      </div>
+    </div>
+
+    <section class="wall">
+      <div class="in">
+        <div class="head"><h2>Drie stappen. Niet&nbsp;meer.</h2></div>
+        <ol class="steps">
+          <li><span class="mono soft">01</span><h3>Vertel wat er speelt</h3><p>Pam of Sam stelt je gerichte vragen om de kern van je situatie te begrijpen. Geen oordeel. Geen jargon. Gewoon&nbsp;luisteren.</p></li>
+          <li><span class="mono soft">02</span><h3>Ontdek de echte vraag</h3><p>Vaak is het probleem niet wat het lijkt. We zoeken samen de oorzaak, niet het&nbsp;symptoom.</p></li>
+          <li><span class="mono soft">03</span><h3>Eén concrete stap</h3><p>Geen lange to-do-lijst. Je gaat weg met één ding dat je vandaag nog kunt&nbsp;doen.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <div class="in">
+        <div class="head"><h2>Herken je jezelf&nbsp;hierin?</h2><p class="soft">Drie onderwerpen waar mensen vaak mee binnenkomen. Je mag ook met iets heel anders&nbsp;beginnen.</p></div>
+        <ul data-anchor="onderwerpen" class="topics" id="topicCards"></ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="in start">
+        <img src="data:image/jpeg;base64,__BLOEM__" alt="" width="1400" height="1120" loading="lazy">
+        <div>
+          <h2>Klaar om te&nbsp;beginnen?</h2>
+          <p class="soft" style="margin-top:16px">Start gratis. Geen creditcard nodig. Anoniem. Altijd&nbsp;opzegbaar.</p>
+          <ul class="checks"><li>✓ Eerste 6 vragen gratis</li><li>✓ Geen creditcard</li><li>✓ Anoniem gesprek</li></ul>
+          <button class="btn y" type="button" data-test="">Probeer gratis</button>
+          <p class="quote">“I am not a product of my circumstances. I am a product of my decisions.” <span class="small">Stephen&nbsp;Covey</span></p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- AANPAK -->
+  <div class="page" data-page="aanpak" hidden>
+    <section style="padding-top:64px">
+      <div class="in">
+        <div class="head"><h1>Pam of&nbsp;Sam?</h1><p class="soft">Beide gesprekspartners zijn geïnspireerd door gesprekken met Caren. Kies wie het beste bij jou past. Je kunt later altijd&nbsp;wisselen.</p></div>
+        <div class="voices">
+          <div class="voice pam"><span class="name">Pam</span><p>Pam geeft eerst ruimte aan wat je voelt. Betrokken, zorgzaam, maar ook duidelijk. Voor mensen die behoefte hebben aan begrip én&nbsp;richting.</p>
+            <p class="soft">Kies Pam als je:</p><ul><li>het gevoel hebt dat er iets niet klopt, maar het niet kunt benoemen</li><li>moeite hebt met stilstaan bij wat je echt voelt</li><li>jezelf of je relaties beter wilt begrijpen</li><li>ergens mee zit en het eerst voor jezelf helder wilt&nbsp;krijgen</li></ul>
+            <button class="btn" type="button" data-test="pam">Begin bij Pam</button></div>
+          <div class="voice sam"><span class="name">Sam</span><p>Sam gaat snel naar de kern. Direct, nuchter, soms confronterend. Altijd goed bedoeld. Voor mensen die duidelijkheid willen zonder&nbsp;omwegen.</p>
+            <p class="soft">Kies Sam als je:</p><ul><li>een keuze moet maken maar blijft hangen</li><li>steeds dezelfde patronen herhaalt in werk of relaties</li><li>behoefte hebt aan duidelijkheid en structuur</li><li>een situatie wilt doorbreken die al te lang duurt</li></ul>
+            <button class="btn" type="button" data-test="sam">Begin bij Sam</button></div>
+        </div>
+      </div>
+    </section>
+    <section style="border-top:1px solid var(--line)">
+      <div class="in">
+        <div class="head"><h2><span class="hl">Eerlijk, ook als het ongemakkelijk&nbsp;is.</span></h2></div>
+        <div class="principles">
+          <div><q>Zonder lef verandert er&nbsp;niets.</q><p>Begrijpen waarom je vastloopt is de eerste stap. De tweede stap is er iets aan doen. Pam en Sam helpen je met&nbsp;allebei.</p></div>
+          <div><q>Zachte heelmeesters maken stinkende&nbsp;wonden.</q><p>Altijd gelijk krijgen voelt fijn, maar brengt je nergens. Pam en Sam zeggen wat je nodig hebt, niet wat je wilt&nbsp;horen.</p></div>
+        </div>
+      </div>
+    </section>
+    <section style="border-top:1px solid var(--line)">
+      <div class="in caren">
+        <img src="data:image/jpeg;base64,__CAREN__" alt="Caren Pardovitch" width="560" height="680" loading="lazy">
+        <div class="body">
+          <h2>Caren</h2><p class="mono">Adviseur bij Pam &amp; Sam</p>
+          <p>Caren Pardovitch is gespecialiseerd in stressgerelateerde thema’s rondom werk, privéleven en ingrijpende veranderingen. Zij ontwikkelde een methode voor persoonlijke ontwikkeling waarin zij NLP, Transactionele Analyse, Systemisch Werk, cognitieve gedragstherapie en creatieve coachingmethoden&nbsp;combineert.</p>
+          <p>Uit de gesprekken met Caren zijn Pam en Sam geboren. Ze geven je geen kant-en-klaar antwoord. Ze stellen de vragen die je naar het antwoord leiden dat al in jezelf zit. Een antwoord dat je zelf vindt, blijft langer bij je dan een antwoord dat je krijgt&nbsp;aangereikt.</p>
+          <p style="font-family:var(--serif);font-weight:400;color:var(--ink)">“Wat je overkomt hoeft je leven niet te bepalen, je kunt kiezen hoe je erop&nbsp;reageert.”</p>
+          <p class="small">Caren leest niet mee met&nbsp;gesprekken.</p>
+        </div>
+      </div>
+    </section>
+    <section style="border-top:1px solid var(--line)">
+      <div class="in">
+        <div class="head"><h2>Waarom niet gewoon een gratis&nbsp;chatbot?</h2></div>
+        <div class="cmp">
+          <div><h3 class="soft">Een gratis chatbot</h3><ul class="soft">
+            <li>Geeft je snel een kant-en-klaar antwoord, dat je morgen weer kwijt&nbsp;bent.</li>
+            <li>Eén neutrale assistent, voor alles en iedereen&nbsp;hetzelfde.</li>
+            <li>Glijdt steeds terug naar antwoorden geven, ook als je vraagt om mee te&nbsp;denken.</li>
+            <li>Bewaart je gesprekken op hun servers, gekoppeld aan je&nbsp;account.</li></ul></div>
+          <div class="us"><h3><span class="hl">Pam &amp; Sam</span></h3><ul>
+            <li>Stelt vragen tot jij zelf het inzicht hebt. Dat blijft&nbsp;hangen.</li>
+            <li>Twee vaste persoonlijkheden: Pam (warm en empathisch) en Sam (direct en nuchter). Jij kiest wie bij je&nbsp;past.</li>
+            <li>Houdt één vaste, bevragende aanpak vast: naar de oorzaak, niet het&nbsp;symptoom.</li>
+            <li>Niets op onze servers. Je gesprek blijft in je eigen&nbsp;browser.</li></ul></div>
+        </div>
+      </div>
+    </section>
+    <div class="next"><div class="in"><span class="soft">Verder lezen</span><a class="lnk" href="#tarieven">Tarieven en wat Pam &amp; Sam niet&nbsp;is →</a></div></div>
+  </div>
+
+  <div class="page" data-page="onderwerp" hidden><div id="topicPage"></div></div>
+
+  <!-- TARIEVEN -->
+  <div class="page" data-page="tarieven" hidden>
+    <section style="padding-top:64px">
+      <div class="in">
+        <div class="head"><h1>Transparant. Geen kleine&nbsp;lettertjes.</h1><p class="soft">Niets op onze servers, je gesprek blijft van jou. 12% van onze jaarwinst voor belasting gaat naar een goed doel voor mentale gezondheid. Elk jaar maken we bekend hoeveel en aan welk&nbsp;doel.</p></div>
+        <div class="prices">
+          <div class="price"><span class="mono soft">Kennismaking</span><span class="big">Gratis</span><p class="soft">De eerste 6 vragen aan Pam of Sam. Ontdek of het bij je past. Geen&nbsp;verplichtingen.</p><button class="btn y" type="button" data-test="">Probeer gratis</button></div>
+          <div class="price"><span class="mono soft">Per maand · flexibel</span><span class="big">€9,99</span><p class="soft">Onbeperkt praten met Pam én Sam. Opzegbaar per&nbsp;maand.</p><p class="later small soft">Kies je na de gratis&nbsp;kennismaking.</p></div>
+          <div class="price"><span class="mono soft">Per jaar · 2 maanden gratis</span><span class="big">€99,90</span><p class="soft">Hetzelfde, een heel jaar voor de prijs van tien maanden. Vooruit&nbsp;betaald.</p><p class="later small soft">Kies je na de gratis&nbsp;kennismaking.</p></div>
+        </div>
+        <p class="small soft" style="margin-top:18px">Na betaling ontvang je een toegangscode per e-mail. Daarmee log je in, en kom je in Pam &amp; Sam&nbsp;zelf.</p>
+      </div>
+    </section>
+    <section style="padding-top:0">
+      <div class="in">
+        <div class="safe">
+          <h2><span class="hl">Pam &amp; Sam is geen&nbsp;therapie.</span></h2>
+          <p class="soft" style="margin-top:18px;max-width:42em">Pam en Sam zijn AI-gesprekspartners die je helpen nadenken over je situatie. Ze stellen vragen, geven een ander perspectief en helpen je een concrete stap te zetten. Dat is iets anders dan professionele psychologische&nbsp;hulp.</p>
+          <div class="lists">
+            <div><h3>Pam &amp; Sam is goed voor</h3><ul><li>Alledaagse vraagstukken en dilemma's</li><li>Een ander perspectief op een situatie</li><li>Zakelijke en persoonlijke beslissingen</li><li>Een veilig gesprek zonder oordeel</li></ul></div>
+            <div><h3>Zoek professionele hulp bij</h3><ul><li>Ernstige depressie of angststoornissen</li><li>Trauma of PTSS</li><li>Medicatie of medische vragen</li><li>Acute crisis of gevaar</li></ul></div>
+          </div>
+          <p style="margin-top:28px">Donkere gedachten? Bel <span class="tel">113</span> of <span class="tel">0800&#8209;0113</span>, dag en nacht. Bij acuut gevaar <span class="tel">112</span>. In een ander land: findahelpline.com.</p>
+        </div>
+      </div>
+    </section>
+    <div class="next"><div class="in"><span class="soft">Nog een vraag?</span><a class="lnk" href="#vragen">Antwoorden op jouw&nbsp;vragen →</a></div></div>
+  </div>
+
+  <!-- BEDRIJVEN -->
+  <div class="page" data-page="bedrijven" hidden>
+    <div class="in hero">
+      <div>
+        <p class="kick">Voor werkgevers</p>
+        <h1>Help jezelf met Pam&nbsp;&amp;&nbsp;Sam.</h1>
+        <p class="lead">Mensen lopen vaak lang ergens mee rond voordat ze uitvallen. Pam &amp; Sam is er eerder. Probeer het zelf, over iets dat bij jou&nbsp;speelt.</p>
+      </div>
+      <div class="rows">
+        <button class="row pam" type="button" data-test="pam" data-topic="werkgever"><span class="name">Pam</span><span class="go">begin →</span><span><b>Warm en empathisch</b><span class="d"> Ze geeft eerst ruimte aan wat je&nbsp;voelt.</span></span></button>
+        <button class="row sam" type="button" data-test="sam" data-topic="werkgever"><span class="name">Sam</span><span class="go">begin →</span><span><b style="font-family:var(--sans)">Direct en nuchter</b><span class="d"> Hij gaat zonder omweg naar de&nbsp;kern.</span></span></button>
+        <p class="small soft rowsNote">6 vragen gratis. Geen account. Niets&nbsp;bewaard.</p>
+      </div>
+      <p class="small soft heroNote">20,7% van de werknemers heeft burn&#8209;outklachten. Bron: <a href="https://www.rivm.nl/mentale-gezondheid/monitor/werkenden/burn-out-klachten" target="_blank" rel="noopener" style="color:inherit">RIVM, Nationale Enquête Arbeidsomstandigheden&nbsp;2025</a></p>
+    </div>
+
+    <section id="zien" style="border-top:1px solid var(--line)">
+      <div class="in">
+        <div class="head"><h2>Geef je mensen&nbsp;hetzelfde.</h2><div><p>Wat jij net kon proberen, kan iedereen in je organisatie, wanneer het hen uitkomt. Ze praten met Pam of Sam en komen zelf op het&nbsp;antwoord.</p><p class="soft" style="margin-top:14px">Jij ziet hoe vaak het gebruikt wordt, nooit door wie. Daarom durven&nbsp;ze&nbsp;het.</p></div></div>
+        <div class="seen">
+          <div class="seg seeSeg" role="group" aria-label="Bekijk als"><button type="button" aria-pressed="true" data-as="m">Wat je medewerker krijgt</button><button type="button" aria-pressed="false" data-as="w">Wat jij ziet</button></div>
+          <div class="reg" id="seeReg"></div>
+        </div>
+        <ol class="list" style="margin-top:40px">
+          <li><span class="mono soft">01</span><h3>Vooraf te controleren</h3><p>Wat jij te zien krijgt, laten we zien voordat de pilot&nbsp;begint.</p></li>
+          <li><span class="mono soft">02</span><h3>Eén vaste prijs voor de hele organisatie</h3><p>Zodat iedereen het vrij kan&nbsp;gebruiken.</p></li>
+          <li><span class="mono soft">03</span><h3>Naast de hulp die er al is</h3><p>Pam &amp; Sam is zelfhulp, naast de bedrijfsarts en een goed gesprek met een leidinggevende. Bij zware signalen wijzen Pam en Sam de weg naar 113 of de&nbsp;huisarts.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wall">
+      <div class="in">
+        <div class="head"><h2>Een pilot van drie&nbsp;maanden.</h2></div>
+        <div class="pilot">
+          <ul class="checks" style="margin:0;flex-direction:column;gap:6px"><li>✓ Voor je medewerkers, op vrijwillige basis</li><li>✓ Een vaste prijs per organisatie, die we samen vaststellen</li><li>✓ Vooraf afgesproken wanneer het geslaagd&nbsp;is</li></ul>
+          <form class="f" id="pilotForm" style="margin-top:8px"><label>Je naam<input id="pNaam" autocomplete="name"></label><label>Je bedrijf, en hoeveel mensen er werken<input id="pBedrijf" autocomplete="organization"></label><label>Je e&#8209;mailadres<input id="pMail" type="email" autocomplete="email" required></label><button class="btn y" type="submit">Vraag een pilot aan</button><p class="small soft" id="pDone" hidden>Dank je. In deze testversie wordt niets verstuurd. Liever mailen? info@pamandsam.com</p></form>
+        </div>
+      </div>
+    </section>
+
+    <div class="next"><div class="in"><span class="soft">Werk je ergens en is dit iets voor je&nbsp;werkgever?</span><span><button class="lnk" type="button" data-share="werkgever">Stuur deze pagina door →</button><span class="small soft shared" data-shared="werkgever" aria-live="polite"></span></span></div></div>
+  </div>
+
+
+  <!-- VRAGEN -->
+  <div class="page" data-page="vragen" hidden>
+    <section style="padding-top:64px">
+      <div class="in">
+        <div class="head"><h1>Antwoorden op jouw&nbsp;vragen.</h1><p class="soft">Wat je deelt blijft vertrouwelijk. We bewaren je gesprekken niet op onze servers, en Caren leest niet&nbsp;mee.</p></div>
+        <div id="faq"></div>
+      </div>
+    </section>
+    <section style="border-top:1px solid var(--line)">
+      <div class="in two">
+        <div>
+          <h2>Stel een&nbsp;vraag.</h2>
+          <p class="soft" style="margin-top:14px">We reageren binnen 24 uur. Of mail naar info@pamandsam.com.</p>
+          <form class="f" id="contactForm"><label>Naam<input id="cNaam" autocomplete="name"></label><label>E&#8209;mailadres<input id="cMail" type="email" autocomplete="email" required></label><label>Bericht<textarea id="cMsg" rows="4" required></textarea></label><button class="btn y" type="submit">Verstuur bericht</button><p class="small soft" id="cDone" hidden>Dank je. In deze testversie wordt niets&nbsp;verstuurd.</p></form>
+        </div>
+        <div>
+          <h2>Geef het&nbsp;door.</h2>
+          <p class="soft" style="margin-top:14px">Heeft het jou geholpen? Stuur Pam &amp; Sam naar vrienden of familie. Ze krijgen een link waarmee ze meteen beginnen, met één zin: Help jezelf met Pam &amp;&nbsp;Sam.</p>
+          <p style="margin-top:22px"><button class="btn y" type="button" data-share="proef">Deel Pam &amp; Sam</button><span class="small soft shared" data-shared="proef" aria-live="polite"></span></p>
+          <p class="small" style="margin-top:10px"><button class="lnk" type="button" data-share="werkgever">Of stuur het naar je werkgever</button><span class="small soft shared" data-shared="werkgever" aria-live="polite"></span></p>
+        </div>
+      </div>
+    </section>
+  </div>
+  </main>
+
+  <footer>
+    <div class="in">
+      <span>Pam &amp; Sam · info@pamandsam.com</span>
+      <span><a href="#aanpak">Aanpak</a> · <a href="#tarieven">Tarieven</a> · <a href="#bedrijven">Bedrijven</a> · <a href="#vragen">Vragen</a></span>
+      <span class="mono">© 2026 SEC Pardo BV, Amsterdam · KVK 57637686</span>
+      <span>Testversie van Studio.Edu. Gesprekken lopen via Claude. Alles blijft in deze&nbsp;browser.</span>
+    </div>
+  </footer>
+</div>
+
+<!-- het gesprek: één sjabloon voor testgesprek en product -->
+<template id="chatTpl">
+  <div class="chat">
+    <div class="top">
+      <div class="l"><button class="ghost a-menu" type="button" hidden style="padding-left:0">Menu</button><span class="who-logo">Pam &amp; Sam</span></div>
+      <div class="r"><span class="count" hidden></span><button class="ghost a-switch" type="button" hidden>Wissel</button><button class="ghost a-close" type="button" hidden style="padding-right:0">Sluiten</button></div>
+    </div>
+    <div class="scroll">
+      <div class="pick">
+        <h1 class="pick-h">Wat speelt er?</h1>
+        <p class="soft pick-p">Kies met wie je praat. Je kunt later&nbsp;wisselen.</p>
+        <div class="rows" role="group" aria-label="Kies je gesprekspartner">
+          <button class="row pam" type="button" data-v="pam" aria-pressed="false"><span class="name">Pam</span><span class="d" style="grid-column:1/-1">Warm en&nbsp;empathisch</span></button>
+          <button class="row sam" type="button" data-v="sam" aria-pressed="false"><span class="name">Sam</span><span class="d" style="grid-column:1/-1">Direct en&nbsp;nuchter</span></button>
+        </div>
+      </div>
+      <div class="log" aria-live="polite" hidden></div>
+    </div>
+    <div class="dock">
+      <p class="status"></p>
+      <form class="field"><label class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Jouw bericht</label><textarea rows="1" placeholder="Schrijf wat er speelt."></textarea><button class="send" type="submit" disabled aria-label="Versturen">↑</button></form>
+      <p class="foot"></p>
+    </div>
+  </div>
+</template>
+
+<div id="test" hidden></div>
+<div id="product" hidden></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- inhoud ---------- */
+const TOPICS={
+ keuze:{title:'Vast in een keuze?',img:'__KEUZE__',p:'08',lead:'Sommige beslissingen overleven elke lijst met voor- en nadelen. Je denkt erover onder de douche, in de auto, om drie uur \'s nachts, en je komt geen stap verder. Dat is meestal een teken dat de echte vraag niet de vraag is die je stelt.',
+  body:'Pam en Sam blijven vragen tot je hem vindt. Geen kant-en-klaar advies dat je morgen weer kwijt bent. Alleen de vragen die je jezelf niet stelde, en één stap die je vandaag kunt zetten.',
+  fine:'Zit je er zo doorheen dat je donkere gedachten krijgt? Bel 113 of 0800‑0113, dag en nacht. Bij direct gevaar: 112. Buiten Nederland: findahelpline.com.',card:'Je hebt alle voor- en nadelen op een rij, en je komt nog steeds geen stap verder.'},
+ relatie:{title:'Spanning in je relatie?',img:'__RELATIE__',p:'20',lead:'Soms gaat het niet om de afwas of de planning. Het is dezelfde discussie in een ander jasje, of juist de stilte die blijft hangen. Je weet dat er iets speelt, maar niet precies wat.',
+  body:'Pam en Sam helpen je dat uit elkaar te halen. Wat voel jij, wat wil je eigenlijk, en wat zou je willen zeggen? Niet om te bepalen wie gelijk heeft, maar zodat jij helder hebt waar je staat voordat je het gesprek aangaat.',
+  fine:'Voel je je niet veilig thuis? Bel Veilig Thuis op 0800‑2000, gratis en dag en nacht. Bij direct gevaar: 112. Buiten Nederland: findahelpline.com.',card:'Steeds dezelfde discussie, of juist een stilte die blijft hangen.'},
+ werk:{title:'Werk wordt te veel?',img:'__WERK__',p:'32',lead:'Je lijst wordt langer, je energie korter. Je zegt ja terwijl je nee bedoelt, of je ligt \'s nachts te malen over maandag. Harder werken lost het niet op, want het probleem is zelden alleen de hoeveelheid.',
+  body:'Pam en Sam vragen door: wat kost je het meest energie, wat houd je in stand, en wat zou je morgen anders kunnen doen? Zo krijg je grip terug, één stap tegelijk.',
+  fine:'Houden klachten als uitputting of slecht slapen langer aan? Praat er ook met je huisarts of bedrijfsarts over. Bij donkere gedachten: 113 of 0800‑0113. Buiten Nederland: findahelpline.com.',card:'Je lijst wordt langer, je energie korter, en je weet niet waar je moet beginnen.'}
+};
+const FAQ=[
+ ['Is mijn gesprek echt anoniem?','In deze testversie blijft alles wat je schrijft alleen in je eigen browser. Straks geldt: wij bewaren je gesprekken niet op onze servers. Ben je gratis gebruiker, dan wordt er niets opgeslagen: sluit je het gesprek, dan is het weg. Heb je een abonnement, dan wordt je gesprek alleen in je eigen browser bewaard, en je kunt het altijd zelf wissen. Om je een antwoord te geven worden je berichten verwerkt door de AI-techniek achter Pam en Sam. Van jou kennen wij alleen je e-mailadres. Caren heeft geen toegang tot je gesprekken.'],
+ ['Wat is het verschil tussen Pam en Sam?','Pam is warm en empathisch. Ze geeft eerst ruimte aan wat je voelt voordat ze vragen stelt. Sam is direct en nuchter. Hij gaat snel naar de kern: feiten, oorzaken en concrete stappen. Beide zijn geïnspireerd door gesprekken met Caren.'],
+ ['Is dit hetzelfde als therapie?','Nee. Pam en Sam zijn AI-gesprekspartners, geen therapeuten of psychologen. Ze helpen je nadenken en een stap te zetten. Bij ernstige psychische klachten raden we altijd professionele hulp aan.'],
+ ['Wat gebeurt er na de 6 gratis vragen?','Er wordt niets afgeschreven. Je ziet de keuze tussen maandelijks en jaarlijks. Een gratis gesprek wordt niet bewaard, dus na betaling begin je een nieuw gesprek.'],
+ ['Kan ik wisselen tussen Pam en Sam?','Ja, altijd. Met de wisselknop in het gesprek schakel je direct over. De ander heeft meegelezen.'],
+ ['Hoe zeg ik mijn abonnement op?','Na het inloggen vind je onder je account de optie om op te zeggen. Op elk moment, zonder gedoe.'],
+ ['Wat als ik het niet prettig vind?','Dan zeg je het abonnement op en betaal je niets meer. De 6 gratis vragen zijn er juist om te ontdekken of het bij je past.'],
+ ['Wordt mijn gesprek opgeslagen?','Voor abonnees blijft het gesprek alleen in je eigen browser, zodat je later verder kunt. Je kunt het altijd zelf wissen. Voor gratis gebruikers wordt niets opgeslagen.'],
+ ['Kan ik praten in plaats van typen?','Ja. Als abonnee kun je spreken in plaats van typen, in hetzelfde gesprek.'],
+ ['Hoe log ik in?','Na betaling krijg je een toegangscode per e-mail. Log in met je e-mailadres en die code. Code kwijt? Dan sturen we je een nieuwe.']
+];
+const EXTRA={werkgever:{title:'Waar worstel jij mee?',rule:'De gebruiker is een werkgever die Pam & Sam zelf uitprobeert. Hij of zij praat over iets dat hem of haar zelf bezighoudt, als mens. Neem geen rol aan en praat niet over het product of over medewerkers, tenzij de gebruiker daar zelf over begint.'}};
+const topicTitle=k=>(TOPICS[k]||EXTRA[k]||{}).title;
+const SHARE={proef:{get text(){return L('Help jezelf met Pam & Sam.','Help yourself with Pam & Sam.');},get url(){return 'https://'+this.show;},get show(){return L('pamandsam.com/#proef','pamandsam.com/en/#proef');}},
+ werkgever:{get text(){return L('Misschien iets voor ons? Help jezelf met Pam & Sam.','Could this be for us? Help yourself with Pam & Sam.');},get url(){return 'https://'+this.show;},get show(){return L('pamandsam.com/#bedrijven','pamandsam.com/en/#bedrijven');}}};
+async function doShare(k){const d=SHARE[k];const outs=[...document.querySelectorAll(`[data-shared="${k}"]`)];const say=t=>outs.forEach(o=>o.textContent=t);
+ if(navigator.share){try{await navigator.share({text:d.text,url:d.url});return;}catch(e){if(e&&e.name==='AbortError')return;}}
+ try{await navigator.clipboard.writeText(d.text+' '+d.url);say(L('Gekopieerd: “'+d.text+' '+d.show+'”. Plak het in een bericht.','Copied: “'+d.text+' '+d.show+'”. Paste it into a message.'));}
+ catch(e){say(L('Stuur dit door: “'+d.text+' '+d.show+'”','Send this on: “'+d.text+' '+d.show+'”'));}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b)return;doShare(b.dataset.share);});
+const SEE={w:[['Aantal gesprekken in je organisatie','opgeteld',0],['Hoeveel gesprekken afronden','opgeteld',0],['Hoeveel mensen terugkomen','opgeteld',0],['Wie een gesprek voert','nooit',1],['Wat er gezegd wordt','nooit',1],['Wanneer iemand praat','nooit',1],['Welke afdeling','nooit',1]],
+ m:[['Praten met Pam of Sam','wanneer jij wilt',0],['Het hele gesprek','alleen jij',0],['Of je werkgever meekijkt','nee',0],['Hulp als het zwaar wordt','113, dag en nacht',0]]};
+function drawSee(k){$('#seeReg').innerHTML=SEE[k].map(([t,v,no])=>`<div class="r${no?' no':''}"><span class="t">${t}</span><span class="v">${no?'<span class="blk" aria-hidden="true"></span>':''}${v}</span></div>`).join('')+`<p class="note">${k==='w'?'De opbouw, zonder echte cijfers. Wat er precies in komt, spreken we voor de pilot&nbsp;af.':'Dit leest je medewerker bij de&nbsp;start.'}</p>`;}
+$$('.seeSeg button').forEach(b=>b.onclick=()=>{$$('.seeSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));drawSee(b.dataset.as);});
+drawSee('m');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth'});});
+const card=(k,t)=>`<li><a href="#${k}"><h3>${t.title}</h3><p>${t.card}</p><span class="lnk small">Lees meer →</span></a></li>`;
+$('#topicCards').innerHTML=Object.entries(TOPICS).map(([k,t])=>card(k,t)).join('');
+$('#faq').innerHTML=FAQ.map(([q,a],i)=>`<details${i?'':' open'}><summary><span class="mono">V${String(i+1).padStart(2,'0')}</span><span>${q}</span></summary><p>${a}</p></details>`).join('');
+function topicPage(k){const t=TOPICS[k];
+ $('#topicPage').innerHTML=`<div class="spread"><div class="l"><img src="data:image/jpeg;base64,${t.img}" alt="" width="1000" height="1250"></div><div class="r">
+  <div class="rh mono soft"><span>Onderwerp</span></div><h1>${t.title}</h1><p>${t.lead}</p><p>${t.body}</p>
+  <div class="rows"><button class="row pam" type="button" data-test="pam" data-topic="${k}"><span class="name">Pam</span><span class="go">begin →</span><span class="d">Warm en empathisch</span></button><button class="row sam" type="button" data-test="sam" data-topic="${k}"><span class="name">Sam</span><span class="go">begin →</span><span class="d">Direct en nuchter</span></button></div>
+  <p class="fine">${t.fine}</p><a class="lnk small" href="#onderwerpen" style="align-self:flex-start">← Alle onderwerpen</a></div></div>`;}
+
+/* ---------- pagina's ---------- */
+const PAGES=['home','aanpak','tarieven','bedrijven','vragen'];
+let lastSite='home';
+function route(){
+ let h=location.hash.slice(1)||'home';
+ if(h==='main'||h==='top') h='home';
+ let anchor=null; if(h==='onderwerpen'){h='home';anchor='onderwerpen';}
+ if(h==='proef'){history.replaceState(null,'',location.pathname+location.search);h='home';setTimeout(()=>openTest(null,null),0);}
+ const prod=h==='product';
+ $('#product').hidden=!prod; $('#site').hidden=prod; document.body.dataset.voice=prod&&P.voice?P.voice:'';
+ if(prod){P.mount();return;}
+ let page=h; if(TOPICS[h]){page='onderwerp';topicPage(h);} else if(!PAGES.includes(h)) page='home';
+ lastSite=h;
+ $$('.page').forEach(p=>p.hidden=p.dataset.page!==page);
+ $$('.nav ul a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+page));
+ $$('.nav ul a[aria-current]').forEach(a=>a.setAttribute('aria-current','page'));
+ $('#sheet').hidden=true; $('#menuBtn').setAttribute('aria-expanded','false');
+ scrollTo(0,0); if(page!=='home') $('#main').focus({preventScroll:true});
+ if(anchor){const t=document.querySelector('[data-anchor="'+anchor+'"]');if(t)t.closest('section').scrollIntoView();}
+}
+addEventListener('hashchange',()=>{if(typeof hashLang==='function'&&hashLang()){trAll();}route();});
+$('#menuBtn').onclick=()=>{const s=$('#sheet');s.hidden=!s.hidden;$('#menuBtn').setAttribute('aria-expanded',String(!s.hidden));};
+
+/* formulieren in de testversie */
+[['#contactForm','#cDone'],['#pilotForm','#pDone']].forEach(([f,d])=>$(f).addEventListener('submit',e=>{e.preventDefault();$(d).hidden=false;}));
+
+/* ---------- het gesprek ---------- */
+const NAME={pam:'Pam',sam:'Sam'};
+const INTRO={pam:'Hoi, ik ben Pam. Fijn dat je er bent. Even vooraf: ik geef je geen kant-en-klaar advies. Ik luister en stel je vragen die je helpen zelf helder te krijgen wat voor jou klopt. Vertel me rustig wat er speelt.',
+ sam:'Hoi, ik ben Sam. Verwacht van mij geen kant-en-klaar advies: ik stel scherpe vragen zodat jij zelf de kern vindt. Vertel me wat er speelt.'};
+const HANDOVER={pam:'Hoi, ik ben Pam. Ik neem het van Sam over en heb meegelezen.',sam:'Ik ben Sam, ik neem het over.'};
+const INTRO_EN={pam:'Hi, I’m Pam. Glad you’re here. Just so you know: I won’t give you ready-made advice. I listen and ask you questions that help you get clear on what feels right for you. Take your time and tell me what’s going on.',
+ sam:'Hi, I’m Sam. Don’t expect ready-made advice from me: I ask sharp questions so you find the core yourself. Tell me what’s going on.'};
+const HANDOVER_EN={pam:'Hi, I’m Pam. I’m taking over from Sam and I’ve been reading along.',sam:'I’m Sam, I’ll take over.'};
+const FALLBACK_EN={pam:['What affects you most about that?','What do you feel when you think about it now?','What would you like to be different?','What do you actually already know, deep down?','If you put it in one sentence: what do you take away from this?','Which small step do you choose for today?'],
+ sam:['What exactly is the problem?','What have you already tried?','What is holding you back?','What do you want, regardless of others?','What is your conclusion, in one sentence?','What is your first step?']};
+const IN=(nl,en)=>LANG==='en'?en:nl;
+const FALLBACK={pam:['Wat raakt je daar het meest aan?','Wat voel je als je daar nu aan denkt?','Wat zou je willen dat er anders was?','Wat weet je eigenlijk al, diep vanbinnen?','Als je het in één zin zou zeggen: wat neem je hieruit mee?','Welke kleine stap kies je zelf voor vandaag?'],
+ sam:['Wat is precies het probleem?','Wat heb je al geprobeerd?','Wat houdt je tegen?','Wat wil jij, los van anderen?','Wat is je conclusie, in één zin?','Wat is je eerste stap?']};
+const RULES=(v,topic)=>(v==='pam'
+ ?'Je bent Pam van Pam & Sam: een warme, empathische gesprekspartner, geïnspireerd door de methode van coach Caren Pardovitch. Je geeft eerst kort ruimte aan wat iemand voelt, daarna stel je een vraag.'
+ :'Je bent Sam van Pam & Sam: een directe, nuchtere gesprekspartner, geïnspireerd door de methode van coach Caren Pardovitch. Je gaat snel naar de kern, zonder omwegen, maar altijd goed bedoeld.')
+ +(topic&&EXTRA[topic]?'\n'+EXTRA[topic].rule:topic?`\nDe gebruiker kwam binnen via het onderwerp "${topicTitle(topic)}".`:'')+`
+Het doel: de gebruiker komt zelf op het antwoord. Jij geeft nooit advies, oplossingen, meningen of lijstjes.
+Regels:
+- Elke beurt is kort (${v==='pam'?'hooguit 40':'hooguit 25'} woorden) en eindigt met precies één vraag.
+- Gebruik waar het kan de eigen woorden van de gebruiker.
+- Werk toe naar een conclusie. Na vier à zes vragen vraag je de gebruiker om in één zin zelf te zeggen wat hij of zij nu weet. Daarna vraag je welke ene kleine stap de gebruiker zelf kiest.
+- Heeft de gebruiker een eigen conclusie en een stap genoemd, sluit dan af met één korte zin zonder vraag.
+- Beurten van de andere gesprekspartner staan in het gesprek met hun naam tussen blokhaken, zoals [Sam]. Die zijn niet van jou.
+- Schrijf in de taal waarin de gebruiker schrijft (meestal Nederlands). Geen opsommingstekens, geen vetgedrukte tekst, geen emoji, geen aanhalingstekens rond je antwoord.
+- Noem jezelf nooit therapeut. Bij signalen van acuut gevaar verwijs je rustig naar 113 Zelfmoordpreventie (113 of 0800-0113) of 112.
+- Antwoord alleen met jouw volgende beurt, zonder je naam ervoor.`;
+let sampleP=null;
+const getSample=()=>{if(!sampleP)sampleP=(window.claude&&window.claude.use)?window.claude.use('sample').catch(()=>null):Promise.resolve(null);return sampleP;};
+const clean=t=>t.replace(/\*\*?|__|#+\s/g,'').replace(/^\[?(Pam|Sam)\]?:?\s+/,'').replace(/^["“]|["”]$/g,'').trim();
+const pushTurn=(t,role,content)=>{const l=t[t.length-1];if(l&&l.role===role)l.content+='\n\n'+content;else t.push({role,content});};
+
+function makeChat(host,opt){
+ host.innerHTML='';host.appendChild($('#chatTpl').content.cloneNode(true));
+ const el=$('.chat',host),log=$('.log',el),pick=$('.pick',el),ta=$('textarea',el),send=$('.send',el),status=$('.status',el),count=$('.count',el),sc=$('.scroll',el);
+ const C={el,conv:null,busy:false,live:true,ask:0};
+ $('.foot',el).textContent=opt.foot;
+ if(opt.close){const b=$('.a-close',el);b.hidden=false;b.onclick=()=>opt.close();}
+ if(opt.pickH) $('.pick-h',el).textContent=opt.pickH;
+ let chosen=null;
+ $$('.pick .row',el).forEach(b=>b.onclick=()=>{chosen=b.dataset.v;$$('.pick .row',el).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));setVoice(chosen);ta.focus();sync();});
+ function setVoice(v){el.dataset.voice=v||'';$('.who-logo',el).textContent=v?NAME[v]:'Pam & Sam';if(opt.onVoice)opt.onVoice(v);ta.placeholder=v?`Schrijf aan ${NAME[v]} wat er speelt.`:'Kies eerst Pam of Sam.';}
+ const sync=()=>{send.disabled=C.busy||!ta.value.trim()||!(C.conv||chosen)||C.ended;ta.style.height='auto';ta.style.height=Math.min(ta.scrollHeight,180)+'px';};
+ ta.addEventListener('input',sync);
+ ta.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();if(!send.disabled)go();}});
+ $('form',el).addEventListener('submit',e=>{e.preventDefault();if(!send.disabled)go();});
+ const userCount=c=>c.msgs.filter(m=>m.who==='a').length;
+ function render(){
+  const c=C.conv,sw=$('.a-switch',el); $('form',el).hidden=false; if(!c){pick.hidden=false;log.hidden=true;count.hidden=true;sw.hidden=true;return;}
+  pick.hidden=true;log.hidden=false;
+  sw.hidden=!opt.switch||C.ended;sw.textContent='Wissel naar '+NAME[c.voice==='pam'?'sam':'pam'];
+  if(opt.limit){count.hidden=false;count.textContent=`${Math.min(userCount(c),opt.limit)} van ${opt.limit}`;}
+  log.innerHTML=c.msgs.map((m,i)=>{const v=m.voice||c.voice;
+   return `<div class="turn ${m.who} ${v}"${m.who==='q'?` aria-label="${NAME[v]}"`:' aria-label="Jij"'}><div class="txt${m.thinking?' thinking':''}">${esc(m.text||'')}</div></div>`;}).join('')
+   +(C.ended?`<div class="endcard">${opt.endHtml}</div>`:'');
+  $('form',el).hidden=!!C.ended;
+  if(C.ended&&opt.onEnd) opt.onEnd($('.endcard',log));
+  sc.scrollTop=sc.scrollHeight;sync();
+ }
+ $('.a-switch',el).onclick=()=>{const c=C.conv;if(!c||C.busy)return;c.voice=c.voice==='pam'?'sam':'pam';setVoice(c.voice);ask(c,'(De andere gesprekspartner neemt het gesprek over. Begin met één korte zin dat je het overneemt en hebt meegelezen, en stel dan je vraag.)');};
+ function start(v,topic){C.conv=opt.newConv(v,topic);C.ended=false;setVoice(v);render();}
+ function go(){const text=ta.value.trim();if(!text)return;if(!C.conv)start(chosen,opt.topic);ta.value='';const c=C.conv;
+  if(!userCount(c)&&opt.title)c.title=text.length>42?text.slice(0,42).replace(/\s+\S*$/,'')+'…':text;
+  c.msgs.push({who:'a',text});
+  if(opt.limit&&userCount(c)>=opt.limit){ask(c,null,true);}else ask(c,null);}
+ async function ask(c,extra,last){
+  const id=++C.ask;const q={who:'q',voice:c.voice,text:'',thinking:true};c.msgs.push(q);C.busy=true;status.textContent='';render();
+  const sample=C.live?await getSample():null;
+  try{ if(!sample) throw {code:'no_sample'};
+   const asked=Math.max(0,c.msgs.filter(m=>m.who==='q'&&(m.voice||c.voice)===c.voice&&m!==q).length-1);
+   const turns=[{role:'user',content:RULES(c.voice,c.topic)+`\n\nJe hebt in dit gesprek al ${asked} vragen gesteld.`+(last?'\nDit is de laatste beurt van het gratis testgesprek: stel geen nieuwe vraag meer, maar vat in één zin samen wat de gebruiker zelf heeft gezegd en nodig uit om dat mee te nemen.':'')+'\n\n(De gebruiker opent het gesprek.)'}];
+   c.msgs.slice(0,-1).forEach(m=>pushTurn(turns,m.who==='q'?'assistant':'user',m.who==='q'&&(m.voice||c.voice)!==c.voice?`[${NAME[m.voice]}] ${m.text}`:m.text));
+   if(extra)pushTurn(turns,'user',extra);
+   const {text:out}=await sample(turns,{cache:false,modelTier:'quick',onText:({text})=>{if(id!==C.ask)return;q.thinking=false;q.text=clean(text);render();}});
+   q.text=clean(out);
+  }catch(e){
+   if(!e||['no_sample','not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed'].includes(e.code))C.live=false;
+   const list=IN(FALLBACK,FALLBACK_EN)[c.voice];c.fb=c.fb||0;
+   q.text=(extra?IN(HANDOVER,HANDOVER_EN)[c.voice]+' ':'')+(last?IN('Dank je. Neem mee wat je net zelf zei; dat is van jou.','Thank you. Hold on to what you just said; it’s yours.'):list[Math.min(c.fb++,list.length-1)]);
+   status.textContent=C.live?'Dit antwoord kwam niet door. Probeer het zo nog eens.':'';
+   if(!reduce){await new Promise(r=>setTimeout(r,700));}
+  }finally{ if(id!==C.ask)return; q.thinking=false;C.busy=false;if(last)C.ended=true;opt.save&&opt.save();render();ta.focus({preventScroll:true});}
+ }
+ C.start=start;C.render=render;C.setVoice=setVoice;C.hasText=()=>!!(C.conv&&userCount(C.conv))||!!ta.value.trim();C.load=c=>{C.conv=c;C.ended=false;chosen=null;$$('.pick .row',el).forEach(x=>x.setAttribute('aria-pressed','false'));setVoice(c?c.voice:null);render();};
+ C.preset=(v)=>{if(!v)return;chosen=v;$$('.pick .row',el).forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.v===v)));setVoice(v);};
+ setVoice(null);render();return C;
+}
+
+/* ---------- testgesprek op de site ---------- */
+const T={chat:null};
+function openTest(v,topic){
+ const host=$('#test');host.hidden=false;document.body.style.overflow='hidden';
+ T.chat=makeChat(host,{limit:6,switch:true,topic,pickH:topic?topicTitle(topic):'Wat speelt er?',
+  foot:'Je praat met AI. Niets wordt bewaard. Donkere gedachten? Bel 113.',
+  newConv:(v,t)=>({voice:v,topic:t||null,msgs:[{who:'q',voice:v,text:IN(INTRO,INTRO_EN)[v]}]}),
+  onVoice:v=>{document.body.dataset.voice=v||'';},
+  close:()=>tryClose(),
+  endHtml:topic==='werkgever'
+   ?'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je dit ook voor je&nbsp;mensen?</p><div class="acts"><button class="btn y" type="button" data-close data-goto="zien">Geef je mensen hetzelfde</button><button class="btn" type="button" data-close>Sluiten</button></div>'
+   :'<b style="font-weight:500">Dit waren je 6 gratis vragen.</b><p class="soft">Dit gesprek wordt niet bewaard. Wil je verder, dan ga je naar Pam &amp; Sam zelf.</p><div class="acts"><a class="btn y" href="#tarieven" data-close>Bekijk de tarieven</a><button class="btn" type="button" data-close>Sluiten</button></div>'
+   +'<div class="share"><b style="font-weight:500">Ken je iemand die hier iets aan&nbsp;heeft?</b><p class="small soft">Je stuurt een link waarmee diegene meteen begint, met één zin: Help jezelf met Pam &amp;&nbsp;Sam.</p><div class="acts"><button class="btn" type="button" data-share="proef">Deel Pam &amp; Sam</button></div><span class="small soft shared" data-shared="proef" aria-live="polite"></span><p class="small"><button class="lnk" type="button" data-share="werkgever">Of stuur het naar je&nbsp;werkgever</button></p><span class="small soft shared" data-shared="werkgever" aria-live="polite"></span></div>',
+  onEnd:card=>{$$('[data-close]',card).forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.goto;closeTest();if(g){const t=document.getElementById(g);if(t)t.scrollIntoView();}}));}});
+ if(v){T.chat.start(v,topic);}
+ setTimeout(()=>$('textarea',host).focus(),50);
+}
+function closeTest(){const host=$('#test');host.hidden=true;host.innerHTML='';document.body.style.overflow='';document.body.dataset.voice='';T.chat=null;}
+function tryClose(){
+ if(!T.chat||!T.chat.hasText())return closeTest();
+ const el=T.chat.el;if($('.confirm',el))return;
+ const d=document.createElement('div');d.className='confirm';d.innerHTML='<span>Sluiten? Dit testgesprek wordt niet bewaard.</span><span style="display:flex;gap:10px"><button class="btn" type="button" data-n>Verder praten</button><button class="btn y" type="button" data-y>Ja, sluiten</button></span>';
+ el.appendChild(d);$('[data-n]',d).onclick=()=>d.remove();$('[data-y]',d).onclick=closeTest;$('[data-n]',d).focus();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-test]');if(!b)return;e.preventDefault();openTest(b.dataset.test||null,b.dataset.topic||null);});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#test').hidden)tryClose();});
+
+/* ---------- het product: één scherm, bewaard in deze browser ---------- */
+const KEY='pamsam-product-v1';
+let convs=[];try{convs=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){convs=[];}
+let seintje='uit';try{seintje=localStorage.getItem(KEY+'-sein')||'uit';}catch(e){}
+const saveAll=()=>{try{localStorage.setItem(KEY,JSON.stringify(convs.slice(0,30)));}catch(e){}};
+const P={chat:null,voice:null,
+ mount(){ if(this.chat)return;
+  const host=$('#product');
+  this.chat=makeChat(host,{title:true,switch:true,pickH:'Wat speelt er?',
+   foot:'Je praat met AI. Bewaard in deze browser. Donkere gedachten? Bel 113.',
+   newConv:(v,t)=>{const c={id:Date.now().toString(36),voice:v,topic:t||null,title:'Nieuw gesprek',msgs:[{who:'q',voice:v,text:IN(INTRO,INTRO_EN)[v]}],at:Date.now()};convs.unshift(c);saveAll();return c;},
+   onVoice:v=>{P.voice=v;document.body.dataset.voice=v||'';},
+   save:saveAll});
+  const el=this.chat.el,mb=$('.a-menu',el);mb.hidden=false;mb.onclick=()=>drawer(el);
+  if(convs[0]) this.chat.load(convs[0]);
+ }
+};
+function drawer(el){
+ const old=$('.drawer',el);if(old){old.remove();return;}
+ const d=document.createElement('div');d.className='drawer';d.setAttribute('role','dialog');d.setAttribute('aria-label','Menu');
+ const c=P.chat.conv;
+ d.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center"><span class="logo">Pam &amp; Sam</span><button class="ghost" type="button" data-x style="padding-right:0">Sluiten</button></div><button class="btn y" type="button" data-new style="align-self:flex-start;margin-top:8px">Nieuw gesprek</button>'
+  +(convs.length?'<span class="mono" style="margin-top:14px">Gesprekken</span>'+convs.map((x,i)=>`<button class="item" type="button" data-i="${i}"${x===c?' aria-current="true"':''}><span class="mono">${NAME[x.voice]} · ${new Date(x.at).toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</span><br>${esc(x.title)}</button>`).join(''):'<p class="soft small" style="margin-top:14px">Nog geen gesprekken.</p>')
+  +'<div class="menu"><button class="ghost m-home" type="button" data-home aria-expanded="false">Zet op je beginscherm</button><div class="helptxt" data-hometxt hidden><p><b>iPhone</b>: tik in Safari op Deel, dan op Zet op beginscherm.</p><p><b>Android</b>: tik in Chrome op het menu (⋮), dan op Toevoegen aan startscherm.</p><p>Pam &amp; Sam opent dan als een app, zonder&nbsp;adresbalk.</p></div>'
+  +'<button class="ghost" type="button" data-share="proef">Deel Pam &amp; Sam</button><span class="small soft shared" data-shared="proef" aria-live="polite"></span>'
+  +'<button class="ghost" type="button" data-sein aria-expanded="false"><span>Af en toe een seintje</span> <span class="mono soft" data-seinval>'+seintje+'</span></button><div class="helptxt" data-seintxt hidden><p>Een korte vraag als “Hoe gaat het vandaag met je?”. Nooit iets over je&nbsp;gesprek.</p><div class="seg" role="radiogroup" aria-label="Hoe vaak">'+['Wekelijks','Dagelijks','Uit'].map(o=>`<button type="button" role="radio" aria-checked="${seintje===o.toLowerCase()}" data-o="${o.toLowerCase()}">${o}</button>`).join('')+'</div><p>Testversie: alleen je keuze wordt bewaard, er komt nog geen&nbsp;seintje.</p></div>'
+  +'<button class="ghost" type="button" data-help aria-expanded="false">Hulp nodig?</button><div class="helptxt" data-helptxt hidden><p>Bij donkere gedachten: bel <span class="tel">113</span> of <span class="tel">0800&#8209;0113</span>, dag en nacht. Bij acuut gevaar: <span class="tel">112</span>. Buiten Nederland: findahelpline.com. Pam en Sam zijn AI, geen&nbsp;hulpverleners.</p></div>'
+  +'<button class="ghost" type="button" data-lang lang="'+(LANG==='en'?'nl':'en')+'">'+(LANG==='en'?'Nederlands':'English')+'</button><a class="ghost" href="#home">Naar de site</a><button class="ghost" type="button" data-wipe>Alles wissen</button></div>';
+ el.appendChild(d);
+ $('[data-x]',d).onclick=()=>d.remove();
+ $('[data-new]',d).onclick=()=>{P.chat.load(null);d.remove();};
+ $$('[data-i]',d).forEach(b=>b.onclick=()=>{P.chat.load(convs[+b.dataset.i]);d.remove();});
+ const tg=(b,t)=>{$(b,d).onclick=e=>{const x=$(t,d);x.hidden=!x.hidden;e.currentTarget.setAttribute('aria-expanded',String(!x.hidden));};};
+ tg('[data-home]','[data-hometxt]');tg('[data-sein]','[data-seintxt]');
+ $$('.seg button',d).forEach(b=>b.onclick=()=>{seintje=b.dataset.o;try{localStorage.setItem(KEY+'-sein',seintje);}catch(e){}$$('.seg button',d).forEach(x=>x.setAttribute('aria-checked',String(x===b)));$('[data-seinval]',d).textContent=seintje;});
+ tg('[data-help]','[data-helptxt]');
+ $('a[href="#home"]',d).onclick=()=>d.remove();
+ $('[data-wipe]',d).onclick=()=>{const w=$('[data-wipe]',d);if(w.dataset.sure){convs=[];saveAll();P.chat.load(null);d.remove();}else{w.dataset.sure='1';w.textContent='Zeker? Tik nog eens om alles te wissen';}};
+ $('[data-new]',d).focus();
+}
+route();
+/* ---------- taal: NL / EN ---------- */
+const EN=__ENJSON__;
+const ENRX=[[/^(\d+) van (\d+)$/,'$1 of $2']];
+const N=s=>s.replace(/\s+/g,' ').trim();
+let LANG='nl';try{LANG=localStorage.getItem('ps-lang')==='en'?'en':'nl';}catch(e){}
+const hashLang=()=>{const h=location.hash.slice(1);if(h==='en'||h==='nl'){LANG=h;try{localStorage.setItem('ps-lang',LANG);}catch(e){}history.replaceState(null,'',location.pathname+location.search+'#home');return true;}return false;};
+hashLang();
+const lookup=s=>{const k=N(s);if(!k)return null;if(Object.prototype.hasOwnProperty.call(EN,k))return EN[k];for(const [r,t] of ENRX)if(r.test(k))return k.replace(r,t);return null;};
+const hasText=el=>{for(const n of el.childNodes)if(n.nodeType===3&&n.textContent.trim())return true;return false;};
+const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT']);
+function trEl(el){
+ if(el.tagName==='SCRIPT'||el.tagName==='STYLE')return;
+ for(const a of ['aria-label','placeholder','title']){if(!el.hasAttribute(a))continue;const cur=el.getAttribute(a);
+  if(LANG==='en'){if(el['__a_'+a]===cur)continue;const t=lookup(cur);if(t!=null){el['__nla_'+a]=cur;el.setAttribute(a,t);el['__a_'+a]=t;}}
+  else if(el['__a_'+a]!==undefined){if(el['__a_'+a]===cur)el.setAttribute(a,el['__nla_'+a]);el['__a_'+a]=undefined;}}
+ if(SKIP.has(el.tagName)||el.closest('.log .turn'))return;
+ if(hasText(el)&&el.querySelector('input,textarea,select')){
+  for(const n of el.childNodes){if(n.nodeType!==3||!n.textContent.trim())continue;
+   if(LANG==='en'){if(n.__en===n.textContent)continue;const t=lookup(n.textContent);if(t!=null){n.__nl=n.textContent;n.textContent=t;n.__en=t;}}
+   else if(n.__en!==undefined){if(n.textContent===n.__en)n.textContent=n.__nl;n.__en=undefined;}}
+  return;
+ }
+ if(hasText(el)){
+  if(LANG==='en'){
+   if(el.__en!==undefined&&el.innerHTML===el.__en)return;
+   const t=lookup(el.innerHTML);
+   if(t!=null){el.__nl=el.innerHTML;el.innerHTML=t;el.__en=el.innerHTML;trAttrsBelow(el);return;}
+  }else if(el.__en!==undefined){
+   if(el.innerHTML===el.__en)el.innerHTML=el.__nl;el.__en=undefined;el.__nl=undefined;trAttrsBelow(el);return;
+  }
+ }
+ for(const c of el.children)trEl(c);
+}
+function trAttrsBelow(el){el.querySelectorAll('[aria-label],[placeholder],[title]').forEach(x=>{for(const a of ['aria-label','placeholder','title'])if(x.hasAttribute(a)){const t=LANG==='en'?lookup(x.getAttribute(a)):null;if(t!=null)x.setAttribute(a,t);}});}
+function trAttrOnly(x){for(const a of ['aria-label','placeholder','title']){if(!x.hasAttribute(a))continue;const cur=x.getAttribute(a);if(x['__a_'+a]===cur)continue;const t=lookup(cur);if(t!=null){x['__nla_'+a]=cur;x.setAttribute(a,t);x['__a_'+a]=t;}}}
+let trBusy=false;
+function trAll(){trBusy=true;document.documentElement.lang=LANG;trEl(document.body);
+ document.querySelectorAll('[data-lang]').forEach(b=>{b.textContent=LANG==='en'?'Nederlands':'English';b.setAttribute('lang',LANG==='en'?'nl':'en');});
+ obs.takeRecords();trBusy=false;}
+const obs=new MutationObserver(ms=>{if(trBusy)return;trBusy=true;
+ for(const m of ms){if(m.type==='attributes'){if(LANG==='en')trAttrOnly(m.target);continue;}const t=m.type==='characterData'?m.target.parentElement:m.target;if(!t||t.nodeType!==1)continue;
+  let up=t;while(up&&up!==document.body&&!hasText(up))up=up.parentElement;trEl(up&&up!==document.body?up:t);}
+ obs.takeRecords();trBusy=false;});
+obs.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['placeholder','aria-label','title']});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(!b)return;e.preventDefault();LANG=LANG==='en'?'nl':'en';try{localStorage.setItem('ps-lang',LANG);}catch(x){}trAll();const sh=$('#sheet');if(sh&&!sh.hidden){sh.hidden=true;$('#menuBtn').setAttribute('aria-expanded','false');}});
+const L=(nl,en)=>LANG==='en'?en:nl;
+trAll();
+}
+</script>
