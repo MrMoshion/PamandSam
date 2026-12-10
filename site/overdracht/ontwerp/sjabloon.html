@@ -579,8 +579,8 @@ const FAQ=[
 ];
 const EXTRA={werkgever:{title:'Waar worstel jij mee?',rule:'De gebruiker is een werkgever die Pam & Sam zelf uitprobeert. Hij of zij praat over iets dat hem of haar zelf bezighoudt, als mens. Neem geen rol aan en praat niet over het product of over medewerkers, tenzij de gebruiker daar zelf over begint.'}};
 const topicTitle=k=>(TOPICS[k]||EXTRA[k]||{}).title;
-const SHARE={proef:{get text(){return L('Help jezelf met Pam & Sam.','Help yourself with Pam & Sam.');},get url(){return 'https://'+this.show;},get show(){return L('pamandsam.com/#proef','pamandsam.com/en/#proef');}},
- werkgever:{get text(){return L('Misschien iets voor ons? Help jezelf met Pam & Sam.','Could this be for us? Help yourself with Pam & Sam.');},get url(){return 'https://'+this.show;},get show(){return L('pamandsam.com/#bedrijven','pamandsam.com/en/#bedrijven');}}};
+const SHARE={proef:{get text(){return L('Help jezelf met Pam & Sam.','Think it through with Pam & Sam.');},get url(){return 'https://'+this.show;},get show(){return L('pamandsam.com/#proef','pamandsam.com/en/#proef');}},
+ werkgever:{get text(){return L('Misschien iets voor ons? Help jezelf met Pam & Sam.','Could this be for us? Think it through with Pam & Sam.');},get url(){return 'https://'+this.show;},get show(){return L('pamandsam.com/#bedrijven','pamandsam.com/en/#bedrijven');}}};
 async function doShare(k){const d=SHARE[k];const outs=[...document.querySelectorAll(`[data-shared="${k}"]`)];const say=t=>outs.forEach(o=>o.textContent=t);
  if(navigator.share){try{await navigator.share({text:d.text,url:d.url});return;}catch(e){if(e&&e.name==='AbortError')return;}}
  try{await navigator.clipboard.writeText(d.text+' '+d.url);say(L('Gekopieerd: “'+d.text+' '+d.show+'”. Plak het in een bericht.','Copied: “'+d.text+' '+d.show+'”. Paste it into a message.'));}

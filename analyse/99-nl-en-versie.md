@@ -6,7 +6,7 @@
 
 - **Eén site met een schakelaar NL/EN**, geen twee losse sites.
 - **Het gesprek volgt de taal van de gebruiker**, zoals in het echte product. Pam en Sam herkennen de taal zelf.
-- **Kernzin in het Engels:** *Help yourself with Pam & Sam.*
+- **Kernzin in het Engels:** *Think it through with Pam & Sam.* (besluit Edu, 10 december 2026; eerder "Help yourself", maar dat leest in het Engels ook als "pak maar")
   - "Think it through" en "Find your own answer" komen als tweede laag in beschrijvingen, niet in de hero.
   - Onder de kop van de homepage staat: *You find your own answer.*
 

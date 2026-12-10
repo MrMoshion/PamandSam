@@ -275,8 +275,8 @@ Je hebt in dit gesprek al <n> vragen gesteld.
 
 | Knop | Tekst | Link |
 |---|---|---|
-| Deel Pam & Sam | "Help jezelf met Pam & Sam." | `https://pamandsam.com/proef/` (EN: "Help yourself with Pam & Sam." en `/en/proef/`) |
-| Of stuur het naar je werkgever / Stuur deze pagina door | "Misschien iets voor ons? Help jezelf met Pam & Sam." | `https://pamandsam.com/bedrijven/` (EN: "Could this be for us? Help yourself with Pam & Sam." en `/en/employers/`) |
+| Deel Pam & Sam | "Help jezelf met Pam & Sam." | `https://pamandsam.com/proef/` (EN: "Think it through with Pam & Sam." en `/en/proef/`) |
+| Of stuur het naar je werkgever / Stuur deze pagina door | "Misschien iets voor ons? Help jezelf met Pam & Sam." | `https://pamandsam.com/bedrijven/` (EN: "Could this be for us? Think it through with Pam & Sam." en `/en/employers/`) |
 
 **Werking:**
 1. Probeer eerst `navigator.share({text, url})`. Op een telefoon opent dan het deelmenu.
