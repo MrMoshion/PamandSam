@@ -28,3 +28,17 @@
 **Nog niet verwerkt: uitkomsten van het gesprek met Pardo.** Het e-mailadres voor de proef, het seintje, wat de werkgever te zien krijgt en het cadeau staan als open beslissingen in hoofdstuk 11.
 
 **Aanname:** de site is met de hand gebouwd en heeft geen CMS. De code kon niet worden ingezien. Daarom begint de overdracht met een stap die de code in kaart brengt.
+
+## Notitie van Edu (10 december 2026, letterlijk)
+
+"We moeten het kunnen automatiseren, het toevoegen van e-mailadressen voor accounts."
+
+Dit staat als open punt 5 in hoofdstuk 11 van de overdracht. Daar staat ook een kanttekening over privacy bij werkgevers, met twee manieren die het automatisch maken zonder dat de werkgever weet wie een account heeft: het werkadres en een bedrijfscode.
+
+## Engelse kernzin
+
+*Think it through with Pam & Sam.* Overwogen: "Think it over". Advies: "through" houden, omdat "I'll think it over" in het Engels ook een beleefde manier is om iets uit te stellen. Ook na deze vergelijking blijft het "through", tot Edu anders beslist.
+
+## Uitleg als pdf (10 december 2026)
+
+Voor Pardo is er nu een uitleg van drie pagina's: `site/overdracht/uitleg/Overdracht-Pam-en-Sam-uitleg.pdf`. Daarin staat wat hij krijgt, wat er verandert, hoe hij het in tien stappen invoert (back-up, testkopie, zip in de projectmap, opdracht aan Claude Code, stap voor stap testen, live zetten bij TransIP, controle), waar hij op let en wat nog te beslissen is (vijf punten, met accounts automatisch aanmaken). De pdf zit ook in `site/offline/Pam-en-Sam-overdracht.zip`.

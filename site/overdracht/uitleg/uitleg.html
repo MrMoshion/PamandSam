@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Overdracht Pam &amp; Sam</title>
+<style>
+@font-face{font-family:"Hanken Grotesk";font-weight:300 500;src:url(hanken.woff2) format("woff2")}
+@page{size:A4;margin:22mm 20mm 22mm 20mm}
+:root{--ink:#262626;--soft:#5c5c5c;--l:24pt;--m:11pt;--s:9pt}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff}
+body{font:300 var(--m)/1.55 "Hanken Grotesk",Arial,sans-serif;color:var(--ink);hyphens:manual;-webkit-hyphens:manual}
+h1,h2{font-weight:300;font-size:var(--l);line-height:1.15;margin:0;letter-spacing:-.01em}
+h1{margin-bottom:8mm}
+h2{margin:12mm 0 5mm;break-after:avoid}
+p{margin:0 0 3.2mm;max-width:150mm}
+b{font-weight:500}
+ol,ul{margin:0 0 3.2mm;padding-left:6mm;max-width:150mm}
+li{margin:0 0 2mm;padding-left:1mm}
+li::marker{color:var(--soft)}
+.soft{color:var(--soft)}
+.small{font-size:var(--s)}
+.prompt{margin:3mm 0 4mm;padding:4mm 5mm;background:#f4f4f2;max-width:150mm;break-inside:avoid}
+.files p{margin-bottom:1.6mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8mm;max-width:170mm}
+.two h3{font-size:var(--m);font-weight:500;margin:0 0 2mm}
+.avoid{break-inside:avoid}
+.end{margin-top:14mm}
+</style>
+</head>
+<body>
+
+<h1>Overdracht Pam&nbsp;&amp;&nbsp;Sam</h1>
+<p>Pardo, hierin staat het nieuwe ontwerp van pamandsam.com, klaar voor je Claude Code. Je leest wat je krijgt, wat er verandert en hoe je het stap voor stap invoert. Je huidige site en je abonnees merken daar niets van tot het nieuwe ontwerp goed&nbsp;werkt.</p>
+<p>Claude Code doet het bouwen. Jij kijkt mee, test en&nbsp;beslist.</p>
+
+<h2>Wat je krijgt</h2>
+<div class="files">
+<p><b>Pam-en-Sam-overdracht.zip</b>, met daarin de map <b>overdracht</b>:</p>
+<ul>
+<li><b>OVERDRACHT.md</b>: de werkinstructie voor Claude Code. Daarin staan alles over vormgeving, pagina's, het gesprek en delen, plus een controlelijst en de punten die nog open&nbsp;staan.</li>
+<li><b>ontwerp/index.html</b>: het klikbare ontwerp. Open het in je browser, dan zie je hoe het eruit moet zien. Het gesprek stelt daar vaste voorbeeldvragen, want de echte AI-koppeling zit in jouw&nbsp;site.</li>
+<li><b>ontwerp/sjabloon.html</b>, <b>ontwerp/en.json</b> en <b>ontwerp/img</b>: de bron voor de opmaak, de Engelse teksten en de zes&nbsp;foto's.</li>
+</ul>
+<p>Dit document zit er ook in, onder <b>uitleg</b>.</p>
+</div>
+
+<h2>Wat er verandert</h2>
+<div class="two">
+<div>
+<h3>Nieuw of anders</h3>
+<ul>
+<li>Losse pagina's: home, aanpak, tarieven, bedrijven, vragen, proef</li>
+<li>Nieuwe vormgeving, vooral in de&nbsp;CSS</li>
+<li>Kernzin: Help jezelf met Pam &amp; Sam. In het Engels: Think it through with Pam &amp;&nbsp;Sam.</li>
+<li>Proef: één teller voor Pam en Sam samen, en na 6 vragen een eindkaart in plaats van het&nbsp;betaalvenster</li>
+<li>Een nieuwe pagina voor werkgevers: /bedrijven</li>
+<li>Delen met één knop, en een link die meteen een gesprek opent: /proef</li>
+<li>Hulpnummers op elke pagina, met findahelpline.com voor wie in het buitenland&nbsp;woont</li>
+<li>Weg: de introvideo, "Deel jouw ervaring" en het woord "begeleiding"</li>
+</ul>
+</div>
+<div>
+<h3>Blijft werken zoals nu</h3>
+<ul>
+<li>Inloggen per mail</li>
+<li>Stripe en het klantportaal</li>
+<li>De koppeling met Anthropic via Cloudflare</li>
+<li>De cookiebanner</li>
+<li>De focusmodus en de app op het beginscherm</li>
+<li>Privacy en voorwaarden</li>
+<li>De Engelse versie onder /en</li>
+</ul>
+</div>
+</div>
+
+<h2>Zo voer je het in</h2>
+<ol>
+<li><b>Maak een back-up</b> van je live site: de bestanden en de database bij&nbsp;TransIP.</li>
+<li><b>Maak een testkopie</b> op een eigen adres, bijvoorbeeld test.pamandsam.com, met een kopie van de site. Weet je niet precies hoe dat in TransIP werkt, vraag het dan aan Claude Code. Zet Stripe op de testkopie in de testmodus als dat&nbsp;kan.</li>
+<li><b>Pak de zip uit in de map van je site-project.</b> Dan ziet Claude Code zowel je code als de map&nbsp;overdracht.</li>
+<li class="avoid"><b>Open Claude Code in die map en geef deze opdracht:</b>
+<div class="prompt">Lees overdracht/OVERDRACHT.md helemaal. Voer de stappen in hoofdstuk 4 één voor één uit in mijn bestaande site. Begin met stap 1 en laat me de uitkomst zien voordat je iets verandert. Werk eerst op een testkopie, nooit direct op de live&nbsp;site.</div></li>
+<li><b>Claude Code brengt eerst je site in kaart</b>, zonder iets te veranderen. Lees wat het terugmeldt: hoe je site gebouwd is, waar de CSS staat, en hoe het gesprek, inloggen en Stripe&nbsp;lopen.</li>
+<li><b>Daarna werkt het stap voor stap.</b> Na elke stap bekijk je de testkopie op je telefoon en je computer. Pas als het goed is, ga je naar de volgende&nbsp;stap.</li>
+<li><b>Lees de nieuwe gespreksregels goed.</b> Claude Code voegt ze samen met wat er nu op je server staat en laat je het verschil zien. Dit is de kern van Pam &amp; Sam: geen advies, één vraag per beurt, en jij komt zelf op het&nbsp;antwoord.</li>
+<li><b>Laat Claude Code de controlelijst aflopen</b> op de testkopie. Die staat in hoofdstuk 10 van&nbsp;OVERDRACHT.md.</li>
+<li><b>Zet het live</b>: upload de bestanden naar TransIP, zoals je nu ook doet. Kies een rustig&nbsp;moment.</li>
+<li><b>Controleer de live site.</b> Laat Claude Code de controlelijst nog een keer aflopen. Doe daarna zelf één keer een proefgesprek, log in, en open de betaalpagina, om te zien of alles&nbsp;werkt.</li>
+</ol>
+
+<h2>Waar je op let</h2>
+<ul>
+<li><b>Je abonnees.</b> Inloggen en betalen moeten blijven werken. Daarom alles eerst op de&nbsp;testkopie.</li>
+<li><b>De teller van 6 vragen</b> houdt ook de server bij. Anders zet iemand hem terug met een nieuwe&nbsp;browser.</li>
+<li><b>Van een proefgesprek wordt niets bewaard</b>, ook niet in logbestanden. Gesprekken kunnen over gezondheid gaan, en zulke gegevens zijn onder de AVG (artikel 9) extra&nbsp;beschermd.</li>
+<li><b>De API-sleutel blijft op de server</b>, zoals nu. Hij komt nooit in de&nbsp;webpagina.</li>
+<li><b>Oude links blijven werken</b>, zoals /?start=keuze en /#tarieven. Claude Code laat ze doorwijzen naar de nieuwe&nbsp;pagina's.</li>
+</ul>
+
+<h2>Nog te beslissen</h2>
+<p>Deze punten bouwt Claude Code pas als ze beslist zijn. Tot die tijd blijft het zoals het&nbsp;nu&nbsp;is.</p>
+<ol>
+<li><b>E-mailadres voor de proef.</b> Nu vul je dat in voordat je begint. Het ontwerp gaat uit van geen extra&nbsp;stappen.</li>
+<li><b>Seintje</b> (wekelijks, dagelijks of uit). Past dat bij een merk dat je nooit&nbsp;najaagt?</li>
+<li><b>Wat de werkgever te zien krijgt</b> in de pilot: alleen opgetelde aantallen, nooit wie of wat. Hoe dat geteld wordt zonder gesprekken te bewaren, moet nog worden&nbsp;uitgewerkt.</li>
+<li><b>Accounts automatisch aanmaken.</b> Het toevoegen van e-mailadressen moet automatisch kunnen. Levert een werkgever de adressen aan, dan weet hij wie een account heeft. Aanmelden met het werkadres of met een bedrijfscode voorkomt&nbsp;dat.</li>
+<li><b>Cadeau "Geef iemand een maand".</b> Een idee, nog niet&nbsp;bouwen.</li>
+</ol>
+
+<p class="end soft small">Studio.Edu · 10 december 2026. Vragen over het ontwerp: Edu. De klikbare versie staat ook online; Edu deelt de&nbsp;link.</p>
+
+</body>
+</html>

@@ -346,6 +346,11 @@ Bouw deze punten pas als ze beslist zijn. Tot die tijd blijft het zoals het nu i
 2. **Seintje** (wekelijks, dagelijks of uit). Dit botst mogelijk met de regel dat het merk je nooit najaagt. Bouw het niet tot het besloten is.
 3. **Wat de werkgever te zien krijgt in de pilot:** opgetelde aantallen per organisatie, nooit wie of wat. Hoe dat technisch wordt geteld zonder gesprekken te bewaren, moet nog worden uitgewerkt. Laat het register op de pagina staan zoals het is; dat is de belofte.
 4. **Cadeau "Geef iemand een maand":** een idee, nog niet bouwen.
+5. **Accounts automatisch aanmaken.** Edu noteerde op 10 december 2026: "We moeten het kunnen automatiseren, het toevoegen van e-mailadressen voor accounts." Hoe precies, moet nog worden uitgewerkt.
+   - **Let op bij werkgevers:** levert de werkgever de e-mailadressen aan, dan weet hij wie een account heeft. Dat botst met de belofte "Jij ziet hoe vaak, nooit door wie".
+   - Twee manieren die ook automatisch zijn, maar de werkgever buiten beeld houden:
+     - **Werkadres:** wie zich aanmeldt met een @bedrijf.nl-adres, valt vanzelf onder de pilot.
+     - **Bedrijfscode:** de werkgever deelt één code, en medewerkers vullen die zelf in.
 
 ---
 
