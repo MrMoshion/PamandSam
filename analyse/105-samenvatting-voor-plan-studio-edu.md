@@ -16,7 +16,7 @@ Studio.Edu gaf Pam & Sam, een zelfhulpdienst met twee AI-gesprekspartners, een s
 ## Wat Studio.Edu deed
 
 1. **Strategie en positionering.** Van "AI-tool" naar zelfhulp. Kernzin: *Help jezelf met Pam & Sam* (Engels: *Think it through with Pam & Sam*). Twee soorten klanten: particulieren en werkgevers.
-2. **Merk.** Drie sporen onderzocht (de kamer, Couture, het register), schetsen vóór vorm. Gekozen: een rustige kamer met een eigen letter en kleur voor Pam en voor Sam.
+2. **Merk.** Drie sporen onderzocht (de kamer, Couture, het register), schetsen vóór vorm. Gekozen: het register, een vel waarop je iets vastlegt en markeert. Pam en Sam zijn elk een eigen kleurverloop; geel is de markeerstift.
 3. **Regels voor het product.** Geduldig (geen meldingen), aandachtig, onvoorwaardelijk (geen scores of beloningen). Van de proef wordt niets bewaard.
 4. **Website.** Losse pagina's, een gratis proef van 6 vragen zonder account, een pagina voor werkgevers, delen met één knop, Nederlands en Engels.
 5. **Overdracht.** Een werkinstructie voor de bouw met Claude Code, een uitleg als pdf en een controlelijst.
