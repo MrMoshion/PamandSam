@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Bedrijvenpagina Pam &amp; Sam</title>
+<style>
+@font-face{font-family:"Hanken Grotesk";font-weight:300 500;src:url(hanken.woff2) format("woff2")}
+@page{size:A4;margin:22mm 20mm 22mm 20mm}
+:root{--ink:#262626;--soft:#5c5c5c;--l:24pt;--m:11pt;--s:9pt}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff}
+body{font:300 var(--m)/1.55 "Hanken Grotesk",Arial,sans-serif;color:var(--ink);hyphens:manual;-webkit-hyphens:manual}
+h1,h2{font-weight:300;font-size:var(--l);line-height:1.15;margin:0;letter-spacing:-.01em}
+h1{margin-bottom:8mm}
+h2{margin:12mm 0 5mm;break-after:avoid}
+p{margin:0 0 3.2mm;max-width:150mm}
+b{font-weight:500}
+ol,ul{margin:0 0 3.2mm;padding-left:6mm;max-width:150mm}
+li{margin:0 0 2mm;padding-left:1mm}
+li::marker{color:var(--soft)}
+.soft{color:var(--soft)}
+.small{font-size:var(--s)}
+.prompt{margin:3mm 0 4mm;padding:4mm 5mm;background:#f4f4f2;max-width:150mm;break-inside:avoid}
+.files p{margin-bottom:1.6mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8mm;max-width:170mm}
+.two h3{font-size:var(--m);font-weight:500;margin:0 0 2mm}
+.avoid{break-inside:avoid}
+.end{margin-top:14mm}
+</style>
+</head>
+<body>
+<h1>De bedrijvenpagina en de&nbsp;foto's</h1>
+<p>Pardo, op de site ontbreken nog twee dingen uit het ontwerp: de pagina voor werkgevers en vijf foto's. Juist de bedrijvenpagina is nu nodig voor de eerste klanten. In deze zip zit alles om ze toe te voegen. Claude Code doet het bouwen, jij kijkt mee en&nbsp;test.</p>
+
+<h2>Wat je krijgt</h2>
+<ul>
+<li><b>OPDRACHT-BEDRIJVEN.md</b>: de werkinstructie voor Claude Code, in zes stappen, met een&nbsp;controlelijst.</li>
+<li><b>ontwerp/index.html</b>: het klikbare ontwerp. Open het in je browser en klik op Bedrijven, dan zie je hoe het eruit moet&nbsp;zien.</li>
+<li><b>ontwerp/sjabloon.html</b> en <b>ontwerp/en.json</b>: de bron voor de opmaak en de Engelse&nbsp;teksten.</li>
+<li><b>fotos</b>: muur, bloem, keuze, relatie en werk. De foto van Caren staat al&nbsp;live.</li>
+</ul>
+
+<h2>Wat er op de site komt</h2>
+<ul>
+<li>Een pagina <b>/bedrijven/</b>, in het Engels <b>/en/employers/</b>, met "Bedrijven" in het menu en de&nbsp;footer.</li>
+<li>Een werkgever probeert Pam of Sam zelf, over iets dat bij hem of haar speelt. Na 6 vragen volgt de uitnodiging: "Geef je mensen&nbsp;hetzelfde."</li>
+<li>Het register laat zien wat een medewerker krijgt en wat de werkgever ziet: alleen aantallen, nooit wie of&nbsp;wat.</li>
+<li>Een formulier voor een pilot van drie maanden, dat mailt naar&nbsp;info@pamandsam.com.</li>
+<li>Een knop om de pagina door te sturen naar een&nbsp;werkgever.</li>
+<li>De foto's op home, bij de pilot en op de drie&nbsp;onderwerppagina's.</li>
+</ul>
+
+<h2 style="break-before:page;margin-top:0">Zo voer je het in</h2>
+<ol>
+<li><b>Werk op de testkopie</b>, zoals bij de eerste&nbsp;overdracht.</li>
+<li><b>Pak de zip uit in de map van je site-project.</b></li>
+<li class="avoid"><b>Open Claude Code in die map en geef deze opdracht:</b>
+<div class="prompt">Lees overdracht-bedrijven/OPDRACHT-BEDRIJVEN.md. Bouw eerst op de testkopie. Laat me na elke stap zien wat je hebt gedaan voordat je verder gaat. Verander niets aan inloggen, betalen of het gesprek, behalve wat hier&nbsp;staat.</div></li>
+<li><b>Bekijk na elke stap de testkopie</b> op je telefoon en je&nbsp;computer.</li>
+<li><b>Doe zelf één proefgesprek vanaf /bedrijven/</b> en stuur één keer het formulier. Komt de mail&nbsp;aan?</li>
+<li><b>Laat Claude Code de controlelijst aflopen</b> en zet het daarna live, zoals je nu ook&nbsp;doet.</li>
+</ol>
+
+<h2>Waar je op let</h2>
+<ul>
+<li><b>Van het proefgesprek wordt niets bewaard</b>, ook niet vanaf deze&nbsp;pagina.</li>
+<li><b>Aanvragen voor een pilot</b> hoeven niet in een database. Een mail naar info@pamandsam.com is&nbsp;genoeg.</li>
+<li><b>De tekst na het versturen</b> is nu: "We nemen binnen twee werkdagen contact op." Pas de termijn aan naar wat je kunt&nbsp;waarmaken.</li>
+</ul>
+
+<p class="end soft small">Studio.Edu · 15 december 2026. Vragen over het ontwerp:&nbsp;Edu.</p>
+</body></html>
